@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run before Jekyll. The browser never sends queries to this build process.
+# Rebuild the committed, offline search bundle on an explicit refresh.
 set -euo pipefail
 APP_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WEBSITE_ROOT="$(cd "$APP_ROOT/../.." && pwd)"
@@ -19,8 +19,9 @@ export EECS245_OCR="$APP_ROOT/scripts/ocr-cache"
 cd "$APP_ROOT"
 python3 scripts/ocr_cache.py
 python3 scripts/build_search_index.py
+cp "$WEBSITE_ROOT"/assets/course-search/data/{embedding-manifest.json,vectors.f32} public/data/
 npm run embed
 npm test
 npm run build -- --embedded
 mkdir -p "$WEBSITE_ROOT/assets/course-search"
-cp -R dist/. "$WEBSITE_ROOT/assets/course-search/"
+rsync -a --delete dist/ "$WEBSITE_ROOT/assets/course-search/"

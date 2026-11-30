@@ -1,0 +1,2314 @@
+{
+  "metadata": {
+    "builtAt": "2026-11-25T04:31:45.972347+00:00",
+    "releaseMetadata": "first addition in committed public repository history",
+    "commits": {
+      "notes": "5656c1181b04a272156a90ddd9ea74ec6c9c80c0",
+      "website": "56804faf9d3c611ac4b8c64bcbe81c7dcfcafe0a",
+      "exams": "ef80973d628133d529f555d0ddca367eb090340c"
+    },
+    "documents": 160,
+    "records": 7355,
+    "ocrPages": 427,
+    "recordings": {
+      "published": 22,
+      "available": 18,
+      "recordings": [
+        {
+          "recordingId": "2iFFo0",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/2iFFo0",
+          "title": "Lecture 1 \u00b7 Introduction",
+          "lectureDate": "2026-09-01",
+          "releaseAt": "2026-09-01T12:39:40-04:00",
+          "schedulePath": "_modules/week-01.md",
+          "scheduleSha256": "6a18175c7e9f1e6b851db686e09b939e26455a45483eb38360256a7d2cc76a7d",
+          "status": "available",
+          "reason": "",
+          "cues": 1748,
+          "passages": 236,
+          "firstCaptionAt": 0.0,
+          "lastCaptionAt": 5095.8
+        },
+        {
+          "recordingId": "ucCtbs",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/ucCtbs",
+          "title": "Lecture 2 \u00b7 Models and Loss Functions",
+          "lectureDate": "2026-09-03",
+          "releaseAt": "2026-09-03T12:55:19-04:00",
+          "schedulePath": "_modules/week-01.md",
+          "scheduleSha256": "6a18175c7e9f1e6b851db686e09b939e26455a45483eb38360256a7d2cc76a7d",
+          "status": "available",
+          "reason": "",
+          "cues": 1550,
+          "passages": 236,
+          "firstCaptionAt": 0.0,
+          "lastCaptionAt": 5094.73
+        },
+        {
+          "recordingId": "LjkRDo",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/LjkRDo",
+          "title": "Lecture 3 \u00b7 Empirical Risk and Simple Linear Regression",
+          "lectureDate": "2026-09-08",
+          "releaseAt": "2026-09-08T12:42:59-04:00",
+          "schedulePath": "_modules/week-02.md",
+          "scheduleSha256": "8d5ca2f9d44c9b40d5d704503639514852b1cb486842294e9f494c7141d90cb3",
+          "status": "available",
+          "reason": "",
+          "cues": 1476,
+          "passages": 248,
+          "firstCaptionAt": 0.0,
+          "lastCaptionAt": 5099.98
+        },
+        {
+          "recordingId": "4HnruF",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/4HnruF",
+          "title": "Lecture 4 \u00b7 Simple Linear Regression",
+          "lectureDate": "2026-09-10",
+          "releaseAt": "2026-09-10T13:55:46-04:00",
+          "schedulePath": "_modules/week-02.md",
+          "scheduleSha256": "8d5ca2f9d44c9b40d5d704503639514852b1cb486842294e9f494c7141d90cb3",
+          "status": "available",
+          "reason": "",
+          "cues": 1602,
+          "passages": 223,
+          "firstCaptionAt": 0.0,
+          "lastCaptionAt": 5101.06
+        },
+        {
+          "recordingId": "LjgJEj",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/LjgJEj",
+          "title": "Lecture 5 \u00b7 Correlation; Introduction to Vectors",
+          "lectureDate": "2026-09-15",
+          "releaseAt": "2026-09-15T12:46:59-04:00",
+          "schedulePath": "_modules/week-03.md",
+          "scheduleSha256": "987f4eabcadcc6276c277d2c880f75857176c2ecffb03155e3f1db560ff63241",
+          "status": "available",
+          "reason": "",
+          "cues": 1626,
+          "passages": 243,
+          "firstCaptionAt": 5.26,
+          "lastCaptionAt": 5101.69
+        },
+        {
+          "recordingId": "pxmGkJ",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/pxmGkJ",
+          "title": "Lecture 6 \u00b7 Linear Combinations and the Dot Product",
+          "lectureDate": "2026-09-17",
+          "releaseAt": "2026-09-17T12:46:56-04:00",
+          "schedulePath": "_modules/week-03.md",
+          "scheduleSha256": "987f4eabcadcc6276c277d2c880f75857176c2ecffb03155e3f1db560ff63241",
+          "status": "available",
+          "reason": "",
+          "cues": 1544,
+          "passages": 254,
+          "firstCaptionAt": 2.58,
+          "lastCaptionAt": 5098.33
+        },
+        {
+          "recordingId": "iTspdc",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/iTspdc",
+          "title": "Lecture 7 \u00b7 Projections",
+          "lectureDate": "2026-09-22",
+          "releaseAt": "2026-09-22T12:56:41-04:00",
+          "schedulePath": "_modules/week-04.md",
+          "scheduleSha256": "82d2a0d7aa42d85a7c178a381bfad6f498d3ec48b52f63f8dcd21829c13a143a",
+          "status": "available",
+          "reason": "",
+          "cues": 1576,
+          "passages": 257,
+          "firstCaptionAt": 3.06,
+          "lastCaptionAt": 5086.39
+        },
+        {
+          "recordingId": "GmG377",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/GmG377",
+          "title": "Lecture 8 \u00b7 Span",
+          "lectureDate": "2026-09-24",
+          "releaseAt": "2026-09-24T12:41:53-04:00",
+          "schedulePath": "_modules/week-04.md",
+          "scheduleSha256": "82d2a0d7aa42d85a7c178a381bfad6f498d3ec48b52f63f8dcd21829c13a143a",
+          "status": "available",
+          "reason": "",
+          "cues": 1551,
+          "passages": 252,
+          "firstCaptionAt": 5.78,
+          "lastCaptionAt": 5078.07
+        },
+        {
+          "recordingId": "aXwfnZ",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/aXwfnZ",
+          "title": "Lecture 9 \u00b7 Planes and Linear Independence",
+          "lectureDate": "2026-09-29",
+          "releaseAt": "2026-09-29T12:56:06-04:00",
+          "schedulePath": "_modules/week-05.md",
+          "scheduleSha256": "c2f93438842eeff0988239ae04381c7595097f4be412419b84dfb1a0df6b587a",
+          "status": "available",
+          "reason": "",
+          "cues": 1671,
+          "passages": 253,
+          "firstCaptionAt": 0.68,
+          "lastCaptionAt": 5100.5
+        },
+        {
+          "recordingId": "M56qPQ",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/M56qPQ",
+          "title": "Lecture 10 \u00b7 Subspaces",
+          "lectureDate": "2026-10-01",
+          "releaseAt": "2026-10-01T12:33:19-04:00",
+          "schedulePath": "_modules/week-05.md",
+          "scheduleSha256": "c2f93438842eeff0988239ae04381c7595097f4be412419b84dfb1a0df6b587a",
+          "status": "available",
+          "reason": "",
+          "cues": 1626,
+          "passages": 243,
+          "firstCaptionAt": 0.0,
+          "lastCaptionAt": 5095.97
+        },
+        {
+          "recordingId": "Ejw7gL",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/Ejw7gL",
+          "title": "Lecture 11 \u00b7 Matrices",
+          "lectureDate": "2026-10-08",
+          "releaseAt": "2026-10-08T12:41:25-04:00",
+          "schedulePath": "_modules/week-06.md",
+          "scheduleSha256": "2abfc52d5c91c4cfa5977b542f3dc27bde6b42efc52e309c6d0090df8108329d",
+          "status": "available",
+          "reason": "",
+          "cues": 1592,
+          "passages": 236,
+          "firstCaptionAt": 0.0,
+          "lastCaptionAt": 5088.77
+        },
+        {
+          "recordingId": "CBFPLW",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/CBFPLW",
+          "title": "Lecture 12 \u00b7 Rank and Column Space",
+          "lectureDate": "2026-10-13",
+          "releaseAt": "2026-10-13T12:55:08-04:00",
+          "schedulePath": "_modules/week-07.md",
+          "scheduleSha256": "6326e9eb9a82a676e4bc272d7ed661c177f26afc1097a9ffa8447bf27529c1cb",
+          "status": "available",
+          "reason": "",
+          "cues": 1561,
+          "passages": 229,
+          "firstCaptionAt": 0.0,
+          "lastCaptionAt": 5095.93
+        },
+        {
+          "recordingId": "grOzS3",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/grOzS3",
+          "title": "Lecture 13 \u00b7 Null Space and the Rank-Nullity Theorem",
+          "lectureDate": "2026-10-15",
+          "releaseAt": "2026-10-15T13:13:58-04:00",
+          "schedulePath": "_modules/week-07.md",
+          "scheduleSha256": "6326e9eb9a82a676e4bc272d7ed661c177f26afc1097a9ffa8447bf27529c1cb",
+          "status": "available",
+          "reason": "",
+          "cues": 1593,
+          "passages": 260,
+          "firstCaptionAt": 0.0,
+          "lastCaptionAt": 5100.7
+        },
+        {
+          "recordingId": "cdyCZq",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/cdyCZq",
+          "title": "Lecture 14 \u00b7 Inverses and Linear Transformations",
+          "lectureDate": "2026-10-22",
+          "releaseAt": "2026-10-22T12:28:25-04:00",
+          "schedulePath": "_modules/week-08.md",
+          "scheduleSha256": "79e80adb0aff9b63506dd89b3a5fccd00d4abf21653a87ca95b408317d480540",
+          "status": "available",
+          "reason": "",
+          "cues": 1568,
+          "passages": 229,
+          "firstCaptionAt": 0.0,
+          "lastCaptionAt": 5100.48
+        },
+        {
+          "recordingId": "FXT5Zc",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/FXT5Zc",
+          "title": "Lecture 15 \u00b7 Inverses; Projecting onto the Column Space",
+          "lectureDate": "2026-10-27",
+          "releaseAt": "2026-10-27T13:00:59-04:00",
+          "schedulePath": "_modules/week-09.md",
+          "scheduleSha256": "802c318075b22be40203c34b204abda29fa577167b5a2f1e8ed9746b2491ed36",
+          "status": "available",
+          "reason": "",
+          "cues": 1515,
+          "passages": 243,
+          "firstCaptionAt": 2.34,
+          "lastCaptionAt": 5098.99
+        },
+        {
+          "recordingId": "7qCAru",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/7qCAru",
+          "title": "Lecture 16 \u00b7 Projecting onto the Column Space; Regression",
+          "lectureDate": "2026-10-29",
+          "releaseAt": "2026-10-29T13:11:48-04:00",
+          "schedulePath": "_modules/week-09.md",
+          "scheduleSha256": "802c318075b22be40203c34b204abda29fa577167b5a2f1e8ed9746b2491ed36",
+          "status": "available",
+          "reason": "",
+          "cues": 1412,
+          "passages": 223,
+          "firstCaptionAt": 10.7,
+          "lastCaptionAt": 5098.14
+        },
+        {
+          "recordingId": "yEWEsu",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/yEWEsu",
+          "title": "Lecture 17 \u00b7 Multiple Linear Regression; Gradients",
+          "lectureDate": "2026-11-03",
+          "releaseAt": "2026-11-03T13:09:39-05:00",
+          "schedulePath": "_modules/week-10.md",
+          "scheduleSha256": "0f719a0c0d9153020401e9856f3d2ba56f163e7eab3aeaacdf0794c7f5f8724a",
+          "status": "available",
+          "reason": "",
+          "cues": 1438,
+          "passages": 231,
+          "firstCaptionAt": 4.62,
+          "lastCaptionAt": 5091.03
+        },
+        {
+          "recordingId": "6ZdZV8",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/6ZdZV8",
+          "title": "Lecture 18 \u00b7 Gradients and Gradient Descent",
+          "lectureDate": "2026-11-05",
+          "releaseAt": "2026-11-05T20:52:24-05:00",
+          "schedulePath": "_modules/week-10.md",
+          "scheduleSha256": "0f719a0c0d9153020401e9856f3d2ba56f163e7eab3aeaacdf0794c7f5f8724a",
+          "status": "available",
+          "reason": "",
+          "cues": 1522,
+          "passages": 240,
+          "firstCaptionAt": 6.56,
+          "lastCaptionAt": 5101.83
+        },
+        {
+          "recordingId": "6Z3J0j",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/6Z3J0j",
+          "title": "Lecture 19 \u00b7 Gradient Descent and Convexity",
+          "lectureDate": "2026-11-10",
+          "releaseAt": "2026-11-10T12:45:43-05:00",
+          "schedulePath": "_modules/week-11.md",
+          "scheduleSha256": "eedb71415d78785d123e6c79aae50021197df6795f3385dbbdc5899e14493030",
+          "status": "missing",
+          "reason": "Caption export not cached"
+        },
+        {
+          "recordingId": "Tkf8eX",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/Tkf8eX",
+          "title": "Lecture 20 \u00b7 Eigenvalues and Eigenvectors",
+          "lectureDate": "2026-11-12",
+          "releaseAt": "2026-11-12T12:48:03-05:00",
+          "schedulePath": "_modules/week-11.md",
+          "scheduleSha256": "eedb71415d78785d123e6c79aae50021197df6795f3385dbbdc5899e14493030",
+          "status": "missing",
+          "reason": "Caption export not cached"
+        },
+        {
+          "recordingId": "jVzGFO",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/jVzGFO",
+          "title": "Lecture 21 \u00b7 Eigenvalues and Eigenvectors, Continued",
+          "lectureDate": "2026-11-19",
+          "releaseAt": "2026-11-19T13:28:19-05:00",
+          "schedulePath": "_modules/week-12.md",
+          "scheduleSha256": "405bd86aa46b7e39879c087a0ad27555f7fe91e0da91504964cc1fbbb7c195fc",
+          "status": "missing",
+          "reason": "Caption export not cached"
+        },
+        {
+          "recordingId": "hU6gi2",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/hU6gi2",
+          "title": "Lecture 22 \u00b7 Adjacency Matrices and Diagonalization",
+          "lectureDate": "2026-11-24",
+          "releaseAt": "2026-11-24T12:54:21-05:00",
+          "schedulePath": "_modules/week-13.md",
+          "scheduleSha256": "b6f3bd39bedc8a740a73649613ff35f1ae3db5c1c98f1163def2db6248512bbe",
+          "status": "missing",
+          "reason": "Caption export not cached"
+        }
+      ]
+    },
+    "categories": {
+      "Notes": 1391,
+      "Lecture PDFs": 376,
+      "Lecture recordings": 4336,
+      "Homeworks": 385,
+      "Labs": 238,
+      "Past exams": 587,
+      "Other videos": 42
+    },
+    "errors": []
+  },
+  "sources": [
+    {
+      "repo": "notes",
+      "path": "01_introduction_to_supervised_learning/01-what-is-machine-learning.ipynb",
+      "sha256": "b45ea3944e46eee501107ee3c344f16a448cb00fd3e0f5df308f84c9851a9961",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "01_introduction_to_supervised_learning/02-squared-loss-constant-model.ipynb",
+      "sha256": "aa8965656af600a56a9615671c4ca7505a4d37daf2076f580fa2301897aeaa56",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "01_introduction_to_supervised_learning/03-absolute-loss.ipynb",
+      "sha256": "0004a0f26570472723a94276ed86d08339857cdb5f4a0e1d4313ceae8e0ce251",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "01_introduction_to_supervised_learning/04-comparing-loss-functions.ipynb",
+      "sha256": "7a00545899853bd424e37308e9b1096b04a230545b3c8b4d2d2921f58803f36d",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "02_simple_linear_regression/01-overview.ipynb",
+      "sha256": "ab42e8a6130195fc73c55ead0ed9a008fcdd2729fbc062f0b0758e847c56f9cb",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "02_simple_linear_regression/02-partial-derivatives.ipynb",
+      "sha256": "55e2bd63246bc4a0586a5d1af1f12268eca654a665d215249de11fef6fddea87",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "02_simple_linear_regression/03-finding-optimal-parameters.ipynb",
+      "sha256": "522957f1feff67fd925d4a8edf2520b5da458af94e7e1cbcfd629d2f4fd590fb",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "02_simple_linear_regression/04-correlation.ipynb",
+      "sha256": "b107adafa2e6e49429331297a0a24b43ce96106486e55fca17eb080f8dec7db4",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "02_simple_linear_regression/05-least-squares.ipynb",
+      "sha256": "a9fe84690455bcbae63f27d70b9ae5b8a72710cd96e349e7f7568e56e7eb754d",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "03_vectors/01-vectors-and-linear-combinations.ipynb",
+      "sha256": "1984a3ed65078798d68cdf040567fd755a5b164e58b3a4041f1abb5745e9529b",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "03_vectors/02-norms.ipynb",
+      "sha256": "f5d0319cdcab250ac6fd0be5bb43e1d06b947634a558f45f2638b12347a9bd63",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "03_vectors/03-dot-product.ipynb",
+      "sha256": "6484165153d81fe563d97de4ad0e63d5ca44dafdac1f404f3b72d9443e222dd4",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "03_vectors/04-projecting-onto-a-single-vector.ipynb",
+      "sha256": "3f77a04720c91679558911084053bef4ac61747a0ce8af757f91c8671d843410",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "04_linear_independence/01-span.ipynb",
+      "sha256": "8b28b100d28cf8e12ab9884fe2930312c2c886162699f71539e277412d0ef18e",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "04_linear_independence/02-linear-independence.ipynb",
+      "sha256": "e2bb5e5a65215b9986809afb5031f9217923235703f0c053a20ab4b262acbf21",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "04_linear_independence/03-vector-spaces-basis-dimension.ipynb",
+      "sha256": "ddaa6712cd145d2205d99746523256b135adfab2800a2995266ba17262481c0b",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "04_linear_independence/04-lines-planes-hyperplanes.ipynb",
+      "sha256": "8419521d510e7b24ebadf6d62948ac1b85f784dc17a5b36ad7a33998e19ad340",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "05_matrices/01-matrix-operations.ipynb",
+      "sha256": "9d323261f975aa0c1f3e0719a5bb0d6523d2e4c800556364f1c8d7dcec868c53",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "05_matrices/02-special-matrices.ipynb",
+      "sha256": "a82b5bc400941dadb970eb18ca33ecec6725063341c226a4eacb3d63cab534ff",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "05_matrices/03-rank-and-column-space.ipynb",
+      "sha256": "ad525300ab16a2cc1fd131ba50d549d1d8e9fa0f23cc0c0526b5eceb4027f37e",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "05_matrices/04-null-space-rank-nullity.ipynb",
+      "sha256": "1cdff68eecaacdec8ee3d0102611617304fd9be93b2c45e3308b5b50bc90b42a",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "06_linear_transformations_and_projections/01-linear-transformations.ipynb",
+      "sha256": "59e4b64d2277c654302b0d6a3509ff3f24dec143541d7acf485d4a2aaef913cf",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "06_linear_transformations_and_projections/02-inverses.ipynb",
+      "sha256": "8aa8e089e3bfba8a4e0a0fc1a2c1718f8d7ab828c107d41af7448f5ef1eff9ab",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "06_linear_transformations_and_projections/03-projecting-onto-column-space.ipynb",
+      "sha256": "1fd09dc4c7b8eec04f60a48f78a864d03e34564544a0740f7d97d22dd2633530",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "06_linear_transformations_and_projections/04-complete-solution.ipynb",
+      "sha256": "b00accbbef3e5dd06ec959bd650dbfc326c7c5362386af97e8b0b6e99abd6cc0",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "06_linear_transformations_and_projections/05-gram-schmidt-process.ipynb",
+      "sha256": "ce1b8c66c023984809470f32716fdb19af17cdbb9ea83d8e126c2d0052ad4e03",
+      "releaseAt": "2026-03-14T15:59:45-04:00"
+    },
+    {
+      "repo": "notes",
+      "path": "07_regression_using_linear_algebra/01-regression-using-linear-algebra.ipynb",
+      "sha256": "3c211bf8df43d6c2875ab4adee6743ff7ee98ea6c5999cadb5a4ef9674fbe785",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "07_regression_using_linear_algebra/02-multiple-linear-regression.ipynb",
+      "sha256": "3fee654c4b2cbb557971452832cecf5078a5825c3e39d84e49ad607f9fd42a73",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "08_gradients/01-gradient-vector.ipynb",
+      "sha256": "1ffb44464bb562d6dc592e49654ade97fdb07ed43fdd86c9e38b55c7875aa225",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "08_gradients/02-gradients-matrix-vector-operations.ipynb",
+      "sha256": "9d2c62c3744c57816e6823de445ddb0bbee1838768a9b17e5ea288502889d30b",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "08_gradients/03-gradient-descent.ipynb",
+      "sha256": "99929b3309f7da8fda2a11c5d9d0f2411aaf058f83acf1cd5ca15cf502bd3ffe",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "08_gradients/04-gradient-descent-erm.ipynb",
+      "sha256": "f942013703fdb337c471f662f800970f86d9222747bc105c104d7a508c467acb",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "08_gradients/05-convexity.ipynb",
+      "sha256": "a3947602cc515970f8e00f7c96cdfa8b9813746b7240a928b05beef40aba9587",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "09_eigenvalues_and_eigenvectors/01-eigenvalues-eigenvectors.ipynb",
+      "sha256": "a7e0dcf10009eb62a168e3e9e4d24be08d23cff6b45e83efea3d51a96036e38c",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "09_eigenvalues_and_eigenvectors/02-characteristic-polynomial.ipynb",
+      "sha256": "53269b83a0e996f3bbfb670507303f6bec4b70ee044d40fe343157635b3c81a0",
+      "releaseAt": "2026-04-01T00:42:33+02:00"
+    },
+    {
+      "repo": "notes",
+      "path": "09_eigenvalues_and_eigenvectors/03-markov-chains-adjacency-matrices.ipynb",
+      "sha256": "84b0c480e0cdd8e371ca9353cff1224b7b0d0b064a03aeb469b2cedef96a1cdd",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "09_eigenvalues_and_eigenvectors/04-multiplicities-diagonalization.ipynb",
+      "sha256": "9cc1dd1788ccbd3e88473ec701a0abd322d1171d013f29abd8117c839549bbba",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "09_eigenvalues_and_eigenvectors/05-symmetric-matrices-spectral-theorem.ipynb",
+      "sha256": "099db0190af04b3d6919a78f1f2d947d9c26b7f30a6fa7fd54b52868baece04c",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "09_eigenvalues_and_eigenvectors/06-rayleigh-quotient.ipynb",
+      "sha256": "dc88a931dbb179c92e98cde40adb2e993d962d434523a1be83a382c371144731",
+      "releaseAt": "2026-04-01T00:42:33+02:00"
+    },
+    {
+      "repo": "notes",
+      "path": "10_singular_value_decomposition/01-computing-svd.ipynb",
+      "sha256": "b8296982e0a7c6acac961ca8ede2c3c84aaf22ee6b64f495c93b0e919021cd66",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "10_singular_value_decomposition/02-low-rank-approximation.ipynb",
+      "sha256": "10051621ffa654621fc232586ffea51db24d992b8664242b6949e23ae533c1dd",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "10_singular_value_decomposition/03-best-direction.ipynb",
+      "sha256": "5fbecaf65f67e1698168b6b0759cfe95e5b8b7f347ad06727557572923acf89a",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "10_singular_value_decomposition/04-principal-components-analysis.ipynb",
+      "sha256": "35d01c716772d4af124741d17d6342d50fe28af2ee9969648ef81ee8021449bb",
+      "releaseAt": "2026-01-05T00:58:10-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "10_singular_value_decomposition/05-conclusion.ipynb",
+      "sha256": "6b4e53c974b5abaae40cdba36ca76bbc3915ce0cde9122d8bc5f189eaf82e06d",
+      "releaseAt": "2026-04-20T11:50:13-04:00"
+    },
+    {
+      "repo": "notes",
+      "path": "00_math_foundations/01-summation.ipynb",
+      "sha256": "2fd3c0b56efbfb1711e5919cea99e463dd73ab0c404eff8402e8cfe8362224b3",
+      "releaseAt": "2026-01-05T21:55:02-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "00_math_foundations/02-derivatives.ipynb",
+      "sha256": "f8a096597f8611c975019aef2c9c2411831deaae2841ce79ccab8a2eb5d18206",
+      "releaseAt": "2026-01-05T21:55:02-05:00"
+    },
+    {
+      "repo": "notes",
+      "path": "00_math_foundations/03-sets-and-set-operations.ipynb",
+      "sha256": "291c6b9b6545709733c7dd1674ac9d4f00a46e52e8331d5064a5f406fd3fac41",
+      "releaseAt": "2026-09-07T21:42:29-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/homeworks/hw01/index.md",
+      "sha256": "2c46503805325c8203708a550388d17717f6b400f9fb4e15caddf55b287e0388",
+      "releaseAt": "2026-05-06T19:38:59-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/homeworks/hw02/index.md",
+      "sha256": "b1d6ba8955134ea104716220ab9e276a72dfcc23c8a705b298405cd292a707bc",
+      "releaseAt": "2026-05-06T19:22:36-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/homeworks/hw03/index.md",
+      "sha256": "f31db2cabb3f257a42a1952a65b7eed72f1bcfa973fb5b5754d822f47af89b28",
+      "releaseAt": "2026-05-08T00:46:45-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/homeworks/hw04/index.md",
+      "sha256": "dc0e30efe476db9573005973e3a2cce56889eb67083a7602e08c4b86749af632",
+      "releaseAt": "2026-05-16T11:59:18-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/homeworks/hw05/index.md",
+      "sha256": "93a8295f1c5070acdd5886859dedacecf9274d8e6d0cdfcca8244e3f614f43ea",
+      "releaseAt": "2026-05-16T11:59:18-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/homeworks/hw06/index.md",
+      "sha256": "1a1215b577f7efe65cb75a0599662af4b994b58f9020a00cf775912cfbc0c929",
+      "releaseAt": "2026-05-25T02:35:27-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/homeworks/hw07/index.md",
+      "sha256": "05a5015b730965936f8889e7a523b45785a55a459e3cfe33b07d86576319a49e",
+      "releaseAt": "2026-06-01T00:05:03-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/homeworks/hw08/index.md",
+      "sha256": "79fbd4c9e97ced44bff80c9a1775f9b49fca7961325f954cfc4759c65287f96e",
+      "releaseAt": "2026-06-01T00:05:03-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/homeworks/hw09/index.md",
+      "sha256": "6b948a66b773e1b65c15fbf1c5c69bfd7724177562d5198d49b4f6c0e8e651c0",
+      "releaseAt": "2026-06-09T21:24:39-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/homeworks/hw10/index.md",
+      "sha256": "39d83c5a88844e394a04f362fc5ab0e07f13a5a78d92cb9fe8e2152e7515befa",
+      "releaseAt": "2026-06-14T16:36:18-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/labs/lab01/index.md",
+      "sha256": "bc6f5747deff16c2f6c80673195985cb544f4ab0d0e95ef5e9d929d7bfb5c9d0",
+      "releaseAt": "2026-05-06T19:38:59-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/labs/lab02/index.md",
+      "sha256": "ab400e2347090f3d518527098e2dc1f001ee0de993948e57da34ababc14b566b",
+      "releaseAt": "2026-05-07T00:15:24-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/labs/lab03/index.md",
+      "sha256": "d3ff984fa897e14986e88f683d0589b5e5a6ceeeb5bf4fb8154c80cb7a1dbd43",
+      "releaseAt": "2026-05-07T00:15:24-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/labs/lab04/index.md",
+      "sha256": "fa594bc5754e88da926b0e396b5b801406955abe0b357e556046347315215ca0",
+      "releaseAt": "2026-05-16T11:59:18-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/labs/lab05/index.md",
+      "sha256": "c45b8bf71a2cdfaa3f9effaa20667488b88f8d0b5d3989172c64f2ce42202e5f",
+      "releaseAt": "2026-05-16T11:59:18-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/labs/lab06/index.md",
+      "sha256": "7b7c312da6088a3b72373dfa08325c17e176fdf209b44a1a24c1f1475edf94d5",
+      "releaseAt": "2026-05-25T02:35:27-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/labs/lab07/index.md",
+      "sha256": "b368e12369b968ac473ee9deda4ae53a3f988e14a011317f3dc54a0eac8e6667",
+      "releaseAt": "2026-06-01T00:05:03-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/labs/lab08/index.md",
+      "sha256": "c959718f5c4a5add7ae149cd3c9fcc0d46f97692f190871b2b67943c4d37ba7d",
+      "releaseAt": "2026-06-01T00:05:03-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/labs/lab09/index.md",
+      "sha256": "11e99bb6de186f2822b801f901808e31d57ad1667e0ec76f3c21967da22987d5",
+      "releaseAt": "2026-06-01T15:42:35-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/labs/lab10/index.md",
+      "sha256": "189e143186665818dd8213ce2be2eba35e0d344667ce457d18ddc0c1419bb612",
+      "releaseAt": "2026-06-14T16:36:18-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q01/config.yml",
+      "sha256": "abcca9b5b274ae33f62d2c71b72b14295e2b73f50e9264c981a98cd8f24179b5",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q01/src.md",
+      "sha256": "f95d412e4d2e2ab597531e01dea6c91cf9e64363aba2bb514e6286b21935c330",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q02/config.yml",
+      "sha256": "304ffc84c8add9482b0afdcc17cf9e9844dd920f20ad037633ab16335a882ed3",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q02/src.md",
+      "sha256": "a0b51d58f0cb962d26b5a0dabda98e140d651f79092e7e23e244f1c068838720",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q03/config.yml",
+      "sha256": "2ce73cb2309b9b072ca3b09f9c5d74e79aa1d65c0e9dd2c3ad7ea01493a3820c",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q03/src.md",
+      "sha256": "8a6c28bd88a99c7b1a6a1befd83250e41d243091ca056910133e45cb9e7563f6",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q04/config.yml",
+      "sha256": "84d662d594aa909c508c3cf1ef8517c78c740bee64186359ba08cabba61b0e2f",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q04/src.md",
+      "sha256": "3d277d49c5fff958c5d14aa8ed789b8da8f1ec8dda35fcb712a244f52ebcbada",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q05/config.yml",
+      "sha256": "25c96a8d1e266cc08abad606209735a5698ce8d4866af9bdc85a0d38f00d5b15",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q05/src.md",
+      "sha256": "6d8ad4113c912a7cbf0dc87ce2cdad86ed524328579852b357e0cb5dd685629d",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q06/config.yml",
+      "sha256": "c8b9f5a46367668beb824c5a9fb8584946ca1b132cc4b0e7de712fd045f980ec",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q06/src.md",
+      "sha256": "d5e9d7f961f03c0e8cc29f2d6dc6ca3c3ba0808431b1d4b27db09e0bbed93dcd",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q07/config.yml",
+      "sha256": "3828041fe164601a28e2745b99cd036b6859a760647ea9bd5216da03d0979dce",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q07/src.md",
+      "sha256": "e0c9a45ed10e5675cec47e5c65d82612292c2a722cc91eb8b8477ffcb08a1af5",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q08/config.yml",
+      "sha256": "b34a74f7d6ab9866eea4235c6eff6675b55c6697dcaad43007349d6502173852",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q08/src.md",
+      "sha256": "2aa56f3a648c5b0435ed3d67844d4b80a790fae9e3ccc594c1e0be7fba725401",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q09/config.yml",
+      "sha256": "ee21b925cb79e6c6c88242fa862eb68a4dcc0d685dd94caebe5e59057bae72da",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q09/src.md",
+      "sha256": "2290de0a321664a95bfa0a3348c6ad1de65839104cbcb92564b39c77c4070ccf",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q10/config.yml",
+      "sha256": "959e9954572cf3ed7bac2e6ff2eb986578d4f8baaa41150ba74cdbc92ca77569",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q10/src.md",
+      "sha256": "514652bdaf0fffe7feb5d2cf6c2034ce681e8ea56916a4bdda1270c49a198319",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q11/config.yml",
+      "sha256": "6fe68294dad8e40216935f76d59ed9d203dcce24cfee245a3c8878a0c17efcce",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q11/src.md",
+      "sha256": "27db3dc98f13e000cf7c4fa6506d51b220c3a2cb178cd569670ff20df0fe8cc1",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q12/config.yml",
+      "sha256": "da6c877c61ae610c9ba84b41028235e1a8908175cf5ce2808400c4a7ab2c3282",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q12/src.md",
+      "sha256": "d6ced2a1216786d0e6a9dd54b9db90061aaa8561a428fdb753bd2630802f0252",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q13/config.yml",
+      "sha256": "8824d30be7504ae937041cf0ddf2f60478e813e3de9b99ff65393a56dcdc676e",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-final/q13/src.md",
+      "sha256": "e1a62c848d97bd3be01e3b716239802c52bc2394ebd54b282924f6cb5b3faeba",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q01/config.yml",
+      "sha256": "bf1aa233821a3a08f85fe3c0f18985682bd512aca867c8c0e384002585734181",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q01/src.md",
+      "sha256": "eef0cfcbde853a42bf9816d1754b7bb53b615ff21a75191c1cfa1b51e8e213cc",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q02/config.yml",
+      "sha256": "f959bc8284ef765e4c68881ccc20ad3a43e2672c7d9c9cfe7a43e2ea849dcc01",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q02/src.md",
+      "sha256": "73c17e321294ae02609ed49a7708e889a63c45a14f5ea6a908e17cada8a3fd0c",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q03/config.yml",
+      "sha256": "09f78f4375aa2d01097ea7324094613f400fcc2c640ec09f11749f7591a64079",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q03/src.md",
+      "sha256": "b92564eee2c3c351b66f426d8562403e380fb9ef44e942f20144597a0ed21374",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q04/config.yml",
+      "sha256": "8fd07cbab563a96f575da0ebf992b8528f0dfb08e6896c10703ba09776b0a13c",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q04/src.md",
+      "sha256": "f06037fac32af5a67c8bfbdf914619b2b64ecfc6856e814370bd63e5371948c3",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q05/config.yml",
+      "sha256": "dcb46cb04eb97de306916008204f67c7c6535e4c5e39fb0dff1c5468a633a5f5",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q05/src.md",
+      "sha256": "febf43403b3954578f4bcfcb401f336637f27b0638d6e12d714c4a2035edb7a0",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q06/config.yml",
+      "sha256": "9389a4a5fb0737e403f94450d0c250c246ad8b0e05fd322a4b503891d1bb75ae",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q06/src.md",
+      "sha256": "a1088677e85c4e8743f8be558e447305130edea0f0ef8366c0f62280e2bb8e2c",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q07/config.yml",
+      "sha256": "c78f58b5aad71eddb7da1d7538aa222b28b4615eb2ccbe4900bb1929eb829017",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q07/src.md",
+      "sha256": "420f4cb2ace74895177e766ad49885f5470d64b1bdb29d1787b58c638ee7143d",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q08/config.yml",
+      "sha256": "8c5b0b3e12506dcab5f5109ac7cc936c416caed5d6487b7037bf3dceb72dfd07",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt1/q08/src.md",
+      "sha256": "0a68c2d7189cdc8d8dd6123028aa0be4f2e9cc64fd7f0f2f3ccfda2dccfcf239",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q01/config.yml",
+      "sha256": "7d862a4087ea71eff2c311b205fea8f212b40b7ec4ddd7082b209e3124edecfe",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q01/src.md",
+      "sha256": "edf592967c2b354a2ad2753ec32fc07b3d61834939b54a45845befbe8823c3da",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q02/config.yml",
+      "sha256": "245e1acc2d35a899a100563ebabea37e55374cd59b0e4a6a5740ebef8ed3cdfc",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q02/src.md",
+      "sha256": "13ddd0099cdd70d06fd23b29e45dfd161a4b729ab112bd5412ae981e1eae3ed2",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q03/config.yml",
+      "sha256": "6e022fb69698d4fc638e920a98a29afe082713f50b1d0d2f3322f9e8a82ea36b",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q03/src.md",
+      "sha256": "6fa12007639cf6191843ee166de13836fcedea24555194d44e5c0c869ad1e26a",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q04/config.yml",
+      "sha256": "003f0aed7f42f220af4642fb829fcc64f01021fc7d10434b5e42562352e09046",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q04/src.md",
+      "sha256": "b58ff9696be27e941863fa8c740dafd46dec2158862a6268d3bc7afc998f765a",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q05/config.yml",
+      "sha256": "21dddf0e5be5a59bc19a48f4be4ff15d5897e87e52d3d1bf8ea742857d041e82",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q05/src.md",
+      "sha256": "a60abf3a08bc2e32314fe107f0bb97b8a0fbe0149870244b903e6bd7660523e3",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q06/config.yml",
+      "sha256": "82516f5e27e0822d9c09aad81ba342b9f1a67c8de0514e595c4fd8bd7dcb5150",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q06/src.md",
+      "sha256": "5ef804a3b3e647d73e3e00d9738ab02b553c8be42b76a7f42dbe279caa747ac6",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q07/config.yml",
+      "sha256": "99175ee2791738ece2d43b551779a391658bd291e12f9c5ec906d1e412cbbc56",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa25-mt2/q07/src.md",
+      "sha256": "4f2e4a3b98952a755374ad7b1d92efc95f319f44518885aaf7631dd83394ab70",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q01/config.yml",
+      "sha256": "d722888f996b444331ff5eb460e40984f1199fe48240fe61ecca55fcd4c3e6a0",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q01/src.md",
+      "sha256": "e25348d956e9b3e13942bc491b3d0fc4df14aed1ecb5b8344552e7d4a63ffc8a",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q02/config.yml",
+      "sha256": "7c1ddbedd6f0ea3d12778eb91047ef48fceedaae501125f18ea8f010c6d71fc1",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q02/src.md",
+      "sha256": "f373ab7fb396425bdf101f284f7f14ef614771ea6090790baf9db8be14681f4c",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q03/config.yml",
+      "sha256": "2cedaa3083844edc5d0e5c19627bc7c959aa46a9b469e9074244ce2f78f70159",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q03/src.md",
+      "sha256": "feeb76c4e8ef1ebdf9262fe98230453578c5755e21c6b00596fbdd31a06025fa",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q04/config.yml",
+      "sha256": "ec32ec97f30f0df5083bd4af367c958a120db2b8776cce66b8714ca623b0b17a",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q04/src.md",
+      "sha256": "0c5e86a590d6c5f7bdbb9845054b70e7f028baa6a450839eac8c45d5863e75bb",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q05/config.yml",
+      "sha256": "1767f3f829f3931c7f3a76f8973593787871d92ed1e9db9a93bf99a6c620150b",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q05/src.md",
+      "sha256": "b6c33e99ff51eb9f6037ba4f8f86f182d228ffc9943813b0b0de5977df47a069",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q06/config.yml",
+      "sha256": "f1c11e28c285563b97ebdd2f0b005a9448d357574c76fdbbdd99dd921e397b07",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q06/src.md",
+      "sha256": "e8ea0a49f65faf01efcff49c187063be19d241c5a52d81dad3e427fb649c8e42",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q07/config.yml",
+      "sha256": "83287a15e9077d77ec9e774cf8d9f6668cbb0065c9fccb0b6a62ac97471d4edf",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q07/src.md",
+      "sha256": "16a608b4eb1a08137de47942c6ec7084d35e676817a5a286d1c5439ffc863cbb",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q08/config.yml",
+      "sha256": "5d4da924459fce86c9050bb9290cd92358f0188ba8be1c0517b1d2b255e98cfb",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt1/q08/src.md",
+      "sha256": "a52e6460e570582ca336a7206304c1534fa0e0d4cf985072c3a5d9ad5128a587",
+      "releaseAt": "2026-10-07T16:41:34-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q01/config.yml",
+      "sha256": "497a7ac8489b6fdc9e03c8c27cbe5ecc11c06e525224ae0b33ed6a82bcc59f17",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q01/src.md",
+      "sha256": "b8faa1c30c3f92716d0d18dc43079ece87877e5cc298c5aa62123ca190386ae7",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q02/config.yml",
+      "sha256": "32706e307aead1d1f6401cae15f95945151b3e335b41c12f6ac6c5da9e02907f",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q02/src.md",
+      "sha256": "a47fd77f6e701550ff79a8eac7e786a7feb9de046a9389c827b7c10cffb88abf",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q03/config.yml",
+      "sha256": "3adc2515ff083864b175177a57d4cfed95edd711f07e0430f47afc269d11e26b",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q03/src.md",
+      "sha256": "71400bc4831b24aaa85098ae13ef47aaea5437ff8661548d8cd8d7e324dae153",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q04/config.yml",
+      "sha256": "826f02b4ab12a7191640936fc43eea2ace3dc4ccbfe893b923b355647df3e3e0",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q04/src.md",
+      "sha256": "a4fb73a6e77cf9a305d3ac40ed7a1aa771a01086f16c4b539f9db5194a6354a8",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q05/config.yml",
+      "sha256": "8be71bc50a3491b43b3664f5ff5c374daf2008de15acd2a56fdff62286545af9",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q05/src.md",
+      "sha256": "183426e94cbafe93fb14367bea1bea9ded5533e69e8250846e1d3ccceb45112a",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q06/config.yml",
+      "sha256": "ba3cfb5e903d0e86b3e8bec447b887defc05b83039b8b8076b51f300302c43b4",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q06/src.md",
+      "sha256": "63135aca21dd7b79c1172822912da1523d7b4fba9ad2d2f7e4a9d87aad4a66e8",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q07/config.yml",
+      "sha256": "975d7f238824d989651266cb5309bc6b4b2b83d134add141eca99d4178081e34",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/fa26-mt2/q07/src.md",
+      "sha256": "48989eeb75ec437ff4d45410a47e65e42c458c53094189ee23fe857de46e6c8d",
+      "releaseAt": "2026-11-18T18:55:49-05:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q01/config.yml",
+      "sha256": "cce66d1f5a4bdc69c1e5f43737d0a03f3921a391c3918625638adac32ce37722",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q01/src.md",
+      "sha256": "d8283c1cdbd863327a6431bf1d890d39a06559bba65f2cdb1c14d253ea725c13",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q02/config.yml",
+      "sha256": "401ff3936ae9768b45a5b9767d8ce930636ad03bdc1de1a7f75c3292d3a6c6bc",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q02/src.md",
+      "sha256": "b3f2333be271391e42c8ee7f5bea35e8747d6c089ca6121b8d4c7fe47cfb5464",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q03/config.yml",
+      "sha256": "4137f647823a42930e5b4fd316c0af62299bb7f2353db1077e93983b5f768f9a",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q03/src.md",
+      "sha256": "6ca93b21de82903ff49197b589c8f7641898b2b43b0adb8f1c9fe769d756d227",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q04/config.yml",
+      "sha256": "92e845a0bb4a4ee0e418260aa94b6d0933b8ad2760996fdbb7aff61cf0540a54",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q04/src.md",
+      "sha256": "fce59c2b4eead267b23fa8b558e22bfde8a496e13ddb9b9f6ccd3caf630cf0e8",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q05/config.yml",
+      "sha256": "3901cee66667c82453c4db3a4c964512f96d44c9ad3a3cde5ab4ee0272a04eed",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q05/src.md",
+      "sha256": "bb5577cc322748aac5d7f03454896732ce00f1f427f3849c73124b4e3ebea311",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q06/config.yml",
+      "sha256": "c77dd22cb248630fae00fc1d58787c220845e4371488168105be8c09da3e4675",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q06/src.md",
+      "sha256": "de134b61cfc691f46a7f530b0c224a9855c9a7416754ba06e94eaffbaf0d695b",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q07/config.yml",
+      "sha256": "6d4cefa677401e9d9f4b6e9843defad98e556e57c0962e93101e7b1c5df61a88",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q07/src.md",
+      "sha256": "377286622597833062c5050019d78fd92a45f7a4eb13a5ded38b3994aff805b2",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q08/config.yml",
+      "sha256": "07ad166ce3ec4b4bae859af7b771f2eb5652070449b649a198a6a5e8f527cc9a",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q08/src.md",
+      "sha256": "009333346d3a712b107d0b2996b7cdd846c3cb9bde83356af312a3c21c93902a",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q09/config.yml",
+      "sha256": "5e1b918b8669c458fcf930567fde8d7863ce1791a04d232397f83365e5db9f4e",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q09/src.md",
+      "sha256": "de2d441e552d8f04335249b1bcae8f12c5766bfe8c5c612d9a5ba410e2260f02",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q10/config.yml",
+      "sha256": "4f18e4a757c9a17d0525b8821900fc5c95d231fea097989b52ade947db2d79f6",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q10/src.md",
+      "sha256": "b1a9586ca7a095445bf7dbb68b9015f046a6d794880619fe38cc7ed48618fccf",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q11/config.yml",
+      "sha256": "7e312d0b060665ba0ed54fbca7a9533e56e4b6b237d13d7b3a72b8c54c7813cf",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q11/src.md",
+      "sha256": "55d4cf2f102682fbbdb4c1daffe7ea6363d2e432446ce7edef4bf54340d9e8e9",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q12/config.yml",
+      "sha256": "79f1e0fd47d06b91263c0590d83e7185418de8461b4a29eb2a2bcbf980ea2999",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q12/src.md",
+      "sha256": "2c2cdc3b944ff571e68a4b2dbb4153ca0b593b07cfa872179399237029fbb86b",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q13/config.yml",
+      "sha256": "c8a30199f9f43dbf43f87b2240ad698a06c8b7babe8129f71a4456b425eb42fd",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q13/src.md",
+      "sha256": "d50f779e90f919d9919cd80d5d8f6fb0a3048889a9d244bfe2cf7da9813e963d",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q14/config.yml",
+      "sha256": "8824d30be7504ae937041cf0ddf2f60478e813e3de9b99ff65393a56dcdc676e",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-final/q14/src.md",
+      "sha256": "c6f7a3106904e8da2f7067bd47a1f37757e4c1e3a92f5351537993c0598b7fc3",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q01/config.yml",
+      "sha256": "0381470a6e5ff7d37371f36781e13fb3a40fb55ee96a6f4e7aa2685b5b8c511d",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q01/src.md",
+      "sha256": "86571704bc953896232df1030ec454f9b5147ddee1e825aca49b5b5602c68b0d",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q02/config.yml",
+      "sha256": "05c9d1dffa77c92d8bba8f1b4fcfeb450bf42a48d21ceef8eb4c168c1a9a8194",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q02/src.md",
+      "sha256": "f5370c7b4f22a44fb209f49481d4e8ce4437200c18e0d4565ee27f2e02682efb",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q03/config.yml",
+      "sha256": "fb05b69c03e372689617dcd0f31494490aba28f39ca621bc67f3f94264fdff19",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q03/src.md",
+      "sha256": "b77f8b3e9703c1fc94925f441b23671b7f58df0bbac2f8723e009ff07f672c0b",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q04/config.yml",
+      "sha256": "ebb0c4d2057c16bffbd1359307989f83821a5d5275c20edc4e0212eb151e20fa",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q04/src.md",
+      "sha256": "dba1e1530fc508f4913cac4026c2c0c8e3d5e96715ed62d41ef32914fdedf4cf",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q05/config.yml",
+      "sha256": "11673dc897572991a3a747948f480edf66d39fbef88b87034833da79d72867b5",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q05/src.md",
+      "sha256": "65b08bcd200bea54226a1db2eb89c0b88ac63bcf3e94d7455ba863b886ad27c4",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q06/config.yml",
+      "sha256": "6d16d52d59f4bff76a4f51f98fac04400cc43d4d921fff5578313913b0c6a822",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q06/src.md",
+      "sha256": "3c7d1a290fe65397d8409c488011e35943a0474575d42a8ee7cc2ed6478f2ac3",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q07/config.yml",
+      "sha256": "a54efa4f2d8cbc0d9adcd43a783044105bac65294a97d793e00d23ef421fceab",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q07/src.md",
+      "sha256": "8c0103895153b030947c48e57880d8aee66a31d8bfee1cd13ce7a4f85410d39b",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q08/config.yml",
+      "sha256": "8c17c00d88cb26f7ab9c0e5210c93de7854c1317bfd2e00bba54048b9a992830",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q08/src.md",
+      "sha256": "286778d421c839216c239262a5a33cb3f39b41d6dfacc8d2abe9dcbe443f661b",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q09/config.yml",
+      "sha256": "0e3b5c38d0a73a40177d749b807b19d20cf673bc7d5beab8a3a441dacfacb22a",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt1/q09/src.md",
+      "sha256": "2b00d6332c2735019ca6a5cc1c25c5cf99606fc160846a60e8ec073fe8e6e078",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q01/config.yml",
+      "sha256": "133c2fc3d618e21cf1158d297c904c62b92e3dc4f0f17a3fd00a7ebc84d95719",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q01/src.md",
+      "sha256": "b3a634052be1ef4c778cfa653769ab302f535b01540f8e8135747c75f5fa19d1",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q02/config.yml",
+      "sha256": "4bfc64a549ee2c657d8cfcc3df0c4655a3c5427d62fa811dd512c650a56a8b3f",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q02/src.md",
+      "sha256": "adb9590115b3000df5562456bcf7d30a8650fd39628a5a3e15ae3cab2bf597aa",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q03/config.yml",
+      "sha256": "18bd039f89965a50a725c30086cfec7b0e25d497467d718ffd2977f0b14cd223",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q03/src.md",
+      "sha256": "955343e35f3d4015e0b935bd6e0094fa82a12aa357638b85b6c5125444f136f6",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q04/config.yml",
+      "sha256": "155796407784a0b3ed1929f004dc98e4b594d4d49be577596505d6d44926a8c9",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q04/src.md",
+      "sha256": "9b4eac8485f8028e4074f0b21c3babe09305f93c5d2232fcb75eca717b7e2d6a",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q05/config.yml",
+      "sha256": "8bfcfd6d7cccb9d7bbd90d1d993fea7701a6cf40b94827a3d98624942dea09b7",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q05/src.md",
+      "sha256": "3129393b0dd0a8a4fc3d9abe0920e36bab03c367b7ecd937fd1dec3312fe8ee9",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q06/config.yml",
+      "sha256": "adf25d968d3ac04ff8bd46a6ac08e66d193533cb4336045110a735f81bbc2f36",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q06/src.md",
+      "sha256": "d5f1ae4a7c29bbf8d97122962adad7f9f67fcf60fdddd9b2ff8a7a724db1978c",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q07/config.yml",
+      "sha256": "603af3bb0236b140ce07e490c120993d74fe3e800755276eb813013b1d1bc03f",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/sp26-mt2/q07/src.md",
+      "sha256": "003712aa28509bcac9cf6dcc3f1da9ef00441bf47600cd739881dc07b76f2473",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q01/config.yml",
+      "sha256": "a50eb5558fd4a5e68a3db46ea64a1a8e9f2dc864109a83d2cf6e6701ed643e4d",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q01/src.md",
+      "sha256": "23007461c2b4908e7d92a8999fb3b67241000b73beb75df50f7b6a6b6efc1651",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q02/config.yml",
+      "sha256": "eb3cae99b2757ada4c5d989699048b43dab1a3213447810ef1d644b1ec608318",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q02/src.md",
+      "sha256": "6b38baf382c77235e5e928449eae7f64b1645737358af905657c8f76edd46d24",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q03/config.yml",
+      "sha256": "e6a28f5e6c7b5099bf9a7c2cdf5e58bc561dca8fc38a280d3f22d0751db9abfe",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q03/src.md",
+      "sha256": "9ba067f2d29df0dab6f828e4feaa74fcf416af5f3faff947a14b1e763fb0ca19",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q04/config.yml",
+      "sha256": "04b884aa08fe3cb2224fe210e528a85ff7754e3743ecbda4d587d70cb93ee9de",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q04/src.md",
+      "sha256": "0fd36f01bc847e4e6c0436cf2636b1cf83e76a4191a284ec375511281c9840a1",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q05/config.yml",
+      "sha256": "a80b40bf273fcefb8288aabac1bd9e3f9df34fb379ed899d6df748620ed6f553",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q05/src.md",
+      "sha256": "aac7e8cdb5b874f50f9d5651934a217bed6958244bb2869faf27be9f0f313712",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q06/config.yml",
+      "sha256": "6241a291d166998cff9da75e3fa942d5926e66a9799ade5bb11dee89fbe586b4",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q06/src.md",
+      "sha256": "6625fd2799b9a956dc03213465611c710aac6e851a8ee8ac583ee69af5ca6c90",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q07/config.yml",
+      "sha256": "fd66fcbe913b302d81df311a73a42cffefc81f98c1db51c9b940d953aea42948",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q07/src.md",
+      "sha256": "227e34dd1a875595dee1f987d9cc3e347bfb76fbe84e4cfcd802ec77d292ed0e",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q08/config.yml",
+      "sha256": "8a1f1e8aba91d5921d2722c23cad16e1a08b122e9244a98e89c829efb9f6e1e7",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q08/src.md",
+      "sha256": "3bb1e5ca19e4ae3e6fc05ad1cc4fb653889f5e95fbb178da50208456c67f0537",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q09/config.yml",
+      "sha256": "23936d48a0a0dbdf8bbae271bbae2e9114376d9aaef9ee35866b0b3c6a015a78",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q09/src.md",
+      "sha256": "5d1067dd3c98776a68ad19e7985d7f7db8ecf2289a3921e4c4e50efd6de216e7",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q10/config.yml",
+      "sha256": "566d85b3b8d1aa369252d58a94ca520a51b7ecb3987cf1ceb2849d5ff3670ddd",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q10/src.md",
+      "sha256": "d4291aa1d2e12e9ccd6f3ca77900b799f2d5309e9175e6537827aa7299c1d769",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q11/config.yml",
+      "sha256": "9b7a6b5033ec240148672c9de91303899155620c95060408536e39c7d0e11d42",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q11/src.md",
+      "sha256": "fc588081a8d59e52836e44d13c990eb7f46f28278c5b64a2ab600b27a79fbb72",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q12/config.yml",
+      "sha256": "de09025f134826571352c4bb164a2936415c9fd83994231f030c7ae481dde6ce",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q12/src.md",
+      "sha256": "94cd0e5ad333a158941f01b8937a39a8f1554afd48387dda4574b16a3c55724e",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q13/config.yml",
+      "sha256": "8824d30be7504ae937041cf0ddf2f60478e813e3de9b99ff65393a56dcdc676e",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-final/q13/src.md",
+      "sha256": "5ba7d2d48c708a5d19f3ffb330823e1b23ae5096740d60114c9e3209d70205c0",
+      "releaseAt": "2026-09-18T14:45:46-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q01/config.yml",
+      "sha256": "e590bbc26f00a8321925fef8491f926910601c004678da474a355a752a7225da",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q01/src.md",
+      "sha256": "ce2318a4f99f42ff484d3a15eb2ee892969ef408bdee297237fc444389eb9c65",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q02/config.yml",
+      "sha256": "764695a10239a067c10c7c938385e4e76332c253ae280d38a62d354900b142e9",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q02/src.md",
+      "sha256": "f5e6d88e13fa49b2707d7294b10c6ae1ae0d2404858c372c3643f77608e4b748",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q03/config.yml",
+      "sha256": "b74e9ee9ee81dbacf8b5b14f766c9c2a76cdf00cb2cfcd4b59fcf41099f8c032",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q03/src.md",
+      "sha256": "187b18cb3a4107857eff0fdde33bd1e53c34ebd8857e7256906e303461cf2fa0",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q04/config.yml",
+      "sha256": "dc865c26883819e09a05390569f959e449e29a839c275c7a9cf8875a221385f2",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q04/src.md",
+      "sha256": "5b5892b18762bfddd357eb5af4ace72ade3679e1b731b69d778bb5f6fc2402e5",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q05/config.yml",
+      "sha256": "8712bab935802027267b0cd1b63cf308e4ff51e3c99d309951c2bf438843c31d",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q05/src.md",
+      "sha256": "dad87d55db681b2c755ff985ee2424cf4bef24633ca8c042fd5823f73f9148ec",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q06/config.yml",
+      "sha256": "36d41ce8c3fb1cf797f80fb9425cb9076d770d2ef48570a56ae1f638b4e979d1",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q06/src.md",
+      "sha256": "e40b534415680dfd008e3a19f38f4b5acc790938be878770b4e951b59e3419c0",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q07/config.yml",
+      "sha256": "3daa6162f107f01cdd4897c0d7eb88f19131c07ac1629e8bb2b38735712e4e51",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt1/q07/src.md",
+      "sha256": "c25589a55eedc80dfd1514b0db72d8fe46f238a08de85c826e43ce8292cb20d7",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q01/config.yml",
+      "sha256": "06abf75542c78c4bab641fc5258958c43841c0dd511a2d5a3570ded747980172",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q01/src.md",
+      "sha256": "bf45b6196eae3d9933b6e48e4cf949056da7f867e950d3338c771f9e6426c7f4",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q02/config.yml",
+      "sha256": "4c47368d0829a4a64c613882ed2d83613f6eb7d253d11415774600617a243e59",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q02/src.md",
+      "sha256": "65d5082370aacc90bb75c173e496b283c0296e30cdc7b117156f9c54b2e9c671",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q03/config.yml",
+      "sha256": "999d358c99caa3c52b2b8c894d82da368e0da2682e8cd8dc63a54bb3d91b8c29",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q03/src.md",
+      "sha256": "bccac9aba7a91ea6d4a7ebec2fa7e0444b833201e6bd08a0ef243c43dc6af20d",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q04/config.yml",
+      "sha256": "f5625adcc5915c474e47f1cb6b1b10039bad1a7b3314441b7f03bc97921e9774",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q04/src.md",
+      "sha256": "26b023ffba6874241ac03837aad420f5d353fdafe8cd1e55877b33b33b1ff022",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q05/config.yml",
+      "sha256": "61797e6ea53f5f31287153a84843295e20fb90994d83a87dbb9d8bb201a2acb8",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q05/src.md",
+      "sha256": "ea8ed7f90f9abdbbb6839d235501b214baf5b96c756ceb1db9f7bcc4e1fba8d9",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q06/config.yml",
+      "sha256": "406d94f746fadaee35797258daa1e6ade902bb3dad1e3804756e68386992170f",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q06/src.md",
+      "sha256": "fa1deb18351783087bf509a50b2efaeb65a5f03904bf55502f954f9b37d3948e",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q07/config.yml",
+      "sha256": "fbe5dc1b98a28040d4668ffe3f3945105e2fae126bba1b4383e05d51bc5ff4be",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q07/src.md",
+      "sha256": "f493b5855ded7b8726796d774d19b63df0c52f440f909efc5c56d25f5ff68798",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q08/config.yml",
+      "sha256": "35374557d2bb244d57ea29ccf8a27df8564483a8db8aa551e484704b2398c62a",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "exams",
+      "path": "src/wn26-mt2/q08/src.md",
+      "sha256": "1587edf7dc765c5e67ad887297fccd855a12aa2b9211593f7abd852c27801960",
+      "releaseAt": "2026-09-18T14:45:47-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec01-filled.pdf",
+      "sha256": "0ea95363d1c15155a3ab2a35b406ba9d8ae80041c6d08c0feee52f9cf60e5d77",
+      "releaseAt": "2026-01-07T13:20:55-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec02-filled.pdf",
+      "sha256": "e063cb5af060e4192e3f090b788121926c7d8ec9b0bce219e98955820622e878",
+      "releaseAt": "2026-01-12T13:21:34-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec03-filled.pdf",
+      "sha256": "19ce44a78bdea2ea39c51f690c02e460453b653089b6342f80139ad23ba9d261",
+      "releaseAt": "2026-01-14T13:22:00-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec04-filled.pdf",
+      "sha256": "1f51d170b2d6835d9a72f0425a88b823e024f8b4dd34236b9efe0431d173b331",
+      "releaseAt": "2026-01-02T21:53:25-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec05-filled.pdf",
+      "sha256": "7897f4202ad778a3e4fd7554c736b42af0ff747a1dbfa3408b47d66d58af8992",
+      "releaseAt": "2026-01-26T13:22:05-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec06-filled.pdf",
+      "sha256": "7c84046d2bffd3b4bc92cee6bb98ec7bdca1ee653c3f499a656bf3094034dd5d",
+      "releaseAt": "2026-01-28T13:22:03-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec07-filled.pdf",
+      "sha256": "834c95115019f168f8d653de1f4506488216987b9a6d79068f44181f7f9d179d",
+      "releaseAt": "2026-01-02T21:44:37-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec08-filled.pdf",
+      "sha256": "a6e50ee6781f90fb789a0ea2cf7bb5bdd0739b7b8c640e1df55c386f6ef5da8a",
+      "releaseAt": "2026-02-04T14:32:06-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec09-filled.pdf",
+      "sha256": "4687dd5debe930cc972cfd641961b7bf97f2ab7eca27f97c07dfa85e7ab29a98",
+      "releaseAt": "2026-01-02T21:36:34-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec10-filled.pdf",
+      "sha256": "d016449752089d25d9045589ca03c755a9932913c5c7cb1ca25096111fac2b20",
+      "releaseAt": "2026-01-02T20:26:22-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec11-filled.pdf",
+      "sha256": "59cfa70df82330fc617834eea60e94a09f8a4d6f89ed59f114e08753cb80dfbb",
+      "releaseAt": "2026-01-02T20:56:02-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec12-filled.pdf",
+      "sha256": "07ed52afe0a0612e7d03b85cbfaff4c1851abf882faff7ca0edc8247aa7b8bfc",
+      "releaseAt": "2026-01-02T20:29:05-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec13-filled.pdf",
+      "sha256": "25086829cc179a6a537d878a0934e7c246c84340f8103fbedcb6a43037c32a41",
+      "releaseAt": "2026-01-02T20:48:13-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec14-filled.pdf",
+      "sha256": "13a60e748716448bd2d9edafbc7db9e5c45802ea7ab927ba60b31c876b3f69b5",
+      "releaseAt": "2026-03-09T13:21:44-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec15-filled.pdf",
+      "sha256": "7cabb86ec0556bb6a6140227d53d6462d8a25928462bc6c2490a5bf7aa910b0f",
+      "releaseAt": "2026-03-11T13:22:28-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec16-filled.pdf",
+      "sha256": "6b9eac77bfd09148c8b9065ac224821f44643c9b40db0a1dc84c04d70613d947",
+      "releaseAt": "2026-03-16T14:38:51-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec17-filled.pdf",
+      "sha256": "40a23c197cd4ecdee249ffebad0e4b9fbcad8afd0effbeb20d35d96a252150e5",
+      "releaseAt": "2026-03-18T13:23:10-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec18-filled.pdf",
+      "sha256": "ca86ccf737be22dfbea4c452153db4ae9950d9cb327dd387072206ebb75b43ba",
+      "releaseAt": "2026-03-23T13:23:59-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec19-filled.pdf",
+      "sha256": "8d1403a4fd6c139e0d01b5f2dab507eb00ed86894b7a7fc60379a6763ab00e52",
+      "releaseAt": "2026-01-02T20:36:19-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec20-filled.pdf",
+      "sha256": "35a57a792cd6ef304de8cec13dc9916135e7a26c20ed48216bedc92fe91fc9c7",
+      "releaseAt": "2026-04-02T21:13:39-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec21-filled.pdf",
+      "sha256": "c08bbe9ce29145c3872ec55ac12a5aac5676ae83bed7d04396bfbf1ecbc57f18",
+      "releaseAt": "2026-01-02T21:06:48-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec22-filled.pdf",
+      "sha256": "cc12f6245b7c9654fb64ba25bc8b7de80841f8bcfacb757fdd145c2ec774d058",
+      "releaseAt": "2026-04-08T13:25:47-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/2iFFo0",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/captions/i5bxzrl4yfn5ax843mh/534667",
+      "method": "Authorized Chrome instructor Captions page: original Whisper WebVTT textarea export",
+      "importedAt": "2026-10-02T16:51:15.486501+00:00",
+      "sha256": "24462245a4047dab46cae9ffdd4e69ddf3e62ab5b996de549438e95685301c9b",
+      "path": "tools/course-search/scripts/caption-cache/2iFFo0.vtt",
+      "schedulePath": "_modules/week-01.md",
+      "scheduleSha256": "6a18175c7e9f1e6b851db686e09b939e26455a45483eb38360256a7d2cc76a7d",
+      "releaseAt": "2026-09-01T12:39:40-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/ucCtbs",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/captions/i5bxzrl4yfn5ax843mh/536006",
+      "method": "Authorized Chrome instructor Captions page: original Whisper WebVTT textarea export",
+      "importedAt": "2026-10-02T16:51:14.829804+00:00",
+      "sha256": "fb83f3ef76d356039ba1f8eaea012e14388f880df2ef5641c706b17c75b4f7c6",
+      "path": "tools/course-search/scripts/caption-cache/ucCtbs.vtt",
+      "schedulePath": "_modules/week-01.md",
+      "scheduleSha256": "6a18175c7e9f1e6b851db686e09b939e26455a45483eb38360256a7d2cc76a7d",
+      "releaseAt": "2026-09-03T12:55:19-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/LjkRDo",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/captions/i5bxzrl4yfn5ax843mh/536985",
+      "method": "Authorized Chrome instructor Captions page: original Whisper WebVTT textarea export",
+      "importedAt": "2026-10-02T16:51:16.143198+00:00",
+      "sha256": "41728a4a392db6cce78e622c6e5d47c2d33ba943fe76640b9f738f5716670a7f",
+      "path": "tools/course-search/scripts/caption-cache/LjkRDo.vtt",
+      "schedulePath": "_modules/week-02.md",
+      "scheduleSha256": "8d5ca2f9d44c9b40d5d704503639514852b1cb486842294e9f494c7141d90cb3",
+      "releaseAt": "2026-09-08T12:42:59-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/4HnruF",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/captions/i5bxzrl4yfn5ax843mh/538394",
+      "method": "Authorized Chrome instructor Captions page: original Whisper WebVTT textarea export",
+      "importedAt": "2026-10-02T16:51:16.793451+00:00",
+      "sha256": "3d35ae42eef596b9e7706e73f91f771cafe1e146c42df238d52cc428563ab1a8",
+      "path": "tools/course-search/scripts/caption-cache/4HnruF.vtt",
+      "schedulePath": "_modules/week-02.md",
+      "scheduleSha256": "8d5ca2f9d44c9b40d5d704503639514852b1cb486842294e9f494c7141d90cb3",
+      "releaseAt": "2026-09-10T13:55:46-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/LjgJEj",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/captions/i5bxzrl4yfn5ax843mh/540077",
+      "method": "Authorized Chrome instructor Captions page: original Whisper WebVTT textarea export",
+      "importedAt": "2026-10-02T16:51:17.451018+00:00",
+      "sha256": "4d8dc682b6e805e1f0fba966aa98e189a06cba1cf352c2e60a239eb7f8b934f6",
+      "path": "tools/course-search/scripts/caption-cache/LjgJEj.vtt",
+      "schedulePath": "_modules/week-03.md",
+      "scheduleSha256": "987f4eabcadcc6276c277d2c880f75857176c2ecffb03155e3f1db560ff63241",
+      "releaseAt": "2026-09-15T12:46:59-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/pxmGkJ",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/captions/i5bxzrl4yfn5ax843mh/541527",
+      "method": "Authorized Chrome instructor Captions page: original Whisper WebVTT textarea export",
+      "importedAt": "2026-10-02T16:51:18.108599+00:00",
+      "sha256": "46f401c9e6fc0a25199a04437acea4a995b65eca25c68e7a10911ff7dc934243",
+      "path": "tools/course-search/scripts/caption-cache/pxmGkJ.vtt",
+      "schedulePath": "_modules/week-03.md",
+      "scheduleSha256": "987f4eabcadcc6276c277d2c880f75857176c2ecffb03155e3f1db560ff63241",
+      "releaseAt": "2026-09-17T12:46:56-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/iTspdc",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/captions/i5bxzrl4yfn5ax843mh/543293",
+      "method": "Authorized Chrome instructor Captions page: original Whisper WebVTT textarea export",
+      "importedAt": "2026-10-02T16:51:18.764131+00:00",
+      "sha256": "39547500a8cd3c5e879d7529cccc221dd14e3c25ca78f02a37428a6e1026b96c",
+      "path": "tools/course-search/scripts/caption-cache/iTspdc.vtt",
+      "schedulePath": "_modules/week-04.md",
+      "scheduleSha256": "82d2a0d7aa42d85a7c178a381bfad6f498d3ec48b52f63f8dcd21829c13a143a",
+      "releaseAt": "2026-09-22T12:56:41-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/GmG377",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/captions/i5bxzrl4yfn5ax843mh/544717",
+      "method": "Authorized Chrome instructor Captions page: original Whisper WebVTT textarea export",
+      "importedAt": "2026-10-02T16:51:19.421564+00:00",
+      "sha256": "696bbea83efd320634d6c090ce4cc62a4986c5240e989f898709a3c152e08378",
+      "path": "tools/course-search/scripts/caption-cache/GmG377.vtt",
+      "schedulePath": "_modules/week-04.md",
+      "scheduleSha256": "82d2a0d7aa42d85a7c178a381bfad6f498d3ec48b52f63f8dcd21829c13a143a",
+      "releaseAt": "2026-09-24T12:41:53-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/aXwfnZ",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/captions/i5bxzrl4yfn5ax843mh/546404",
+      "method": "Authorized Chrome instructor Captions page: original Whisper WebVTT textarea export",
+      "importedAt": "2026-10-02T16:51:20.077519+00:00",
+      "sha256": "6ac21fec344a72655824c7b91ade7009fa4ac5efe207b6db70491c550ffdc174",
+      "path": "tools/course-search/scripts/caption-cache/aXwfnZ.vtt",
+      "schedulePath": "_modules/week-05.md",
+      "scheduleSha256": "c2f93438842eeff0988239ae04381c7595097f4be412419b84dfb1a0df6b587a",
+      "releaseAt": "2026-09-29T12:56:06-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/M56qPQ",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/captions/i5bxzrl4yfn5ax843mh/547795",
+      "method": "Authorized Chrome instructor Captions page: original Whisper WebVTT textarea export",
+      "importedAt": "2026-10-02T16:51:20.735468+00:00",
+      "sha256": "524953d8c6c78a2bd66ca80dd1c370fbaacc1e302ad5dc24086d93e74244546c",
+      "path": "tools/course-search/scripts/caption-cache/M56qPQ.vtt",
+      "schedulePath": "_modules/week-05.md",
+      "scheduleSha256": "c2f93438842eeff0988239ae04381c7595097f4be412419b84dfb1a0df6b587a",
+      "releaseAt": "2026-10-01T12:33:19-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/Ejw7gL",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/player/api/webvtt/?rk=Ejw7gL",
+      "method": "Public player WebVTT track export; verified against visible Lecture 11 transcript",
+      "importedAt": "2026-10-09T04:55:32.470660+00:00",
+      "sha256": "3181c228db83d79bf5ed2f9ee07ef4f631b7a42af4d2b699be648b04d92b6730",
+      "path": "tools/course-search/scripts/caption-cache/Ejw7gL.vtt",
+      "schedulePath": "_modules/week-06.md",
+      "scheduleSha256": "2abfc52d5c91c4cfa5977b542f3dc27bde6b42efc52e309c6d0090df8108329d",
+      "releaseAt": "2026-10-08T12:41:25-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/CBFPLW",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/player/api/webvtt/?rk=CBFPLW",
+      "method": "Authorized direct CAEN WebVTT caption-track export",
+      "importedAt": "2026-10-14T01:30:04.869389+00:00",
+      "sha256": "f70cce8f7971a4a1401022f3100ba071bc25759363b06a7524de5c6c48480b48",
+      "path": "tools/course-search/scripts/caption-cache/CBFPLW.vtt",
+      "schedulePath": "_modules/week-07.md",
+      "scheduleSha256": "6326e9eb9a82a676e4bc272d7ed661c177f26afc1097a9ffa8447bf27529c1cb",
+      "releaseAt": "2026-10-13T12:55:08-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/grOzS3",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/player/api/webvtt/?rk=grOzS3",
+      "method": "Authenticated recording poster caption-track export",
+      "importedAt": "2026-10-28T01:29:52.287724+00:00",
+      "sha256": "2def00ddcddcb2753748f14ba3e3b62b86a035718bb44b8308ceb5693add23c4",
+      "path": "tools/course-search/scripts/caption-cache/grOzS3.vtt",
+      "schedulePath": "_modules/week-07.md",
+      "scheduleSha256": "6326e9eb9a82a676e4bc272d7ed661c177f26afc1097a9ffa8447bf27529c1cb",
+      "releaseAt": "2026-10-15T13:13:58-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/cdyCZq",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/player/api/webvtt/?rk=cdyCZq",
+      "method": "Authenticated recording poster caption-track export",
+      "importedAt": "2026-10-28T01:29:52.517693+00:00",
+      "sha256": "a098a0e50133edc6f85572811e5689ecf46c91f8f39c45bcf4b6beeef9f312c7",
+      "path": "tools/course-search/scripts/caption-cache/cdyCZq.vtt",
+      "schedulePath": "_modules/week-08.md",
+      "scheduleSha256": "79e80adb0aff9b63506dd89b3a5fccd00d4abf21653a87ca95b408317d480540",
+      "releaseAt": "2026-10-22T12:28:25-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/FXT5Zc",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/player/api/webvtt/?rk=FXT5Zc",
+      "method": "Authenticated recording poster caption-track export",
+      "importedAt": "2026-10-28T01:29:52.668248+00:00",
+      "sha256": "c4b3a9a300aa455af66e48d65c14f48544a022366a3fd6b4fd34baf3f92ae92c",
+      "path": "tools/course-search/scripts/caption-cache/FXT5Zc.vtt",
+      "schedulePath": "_modules/week-09.md",
+      "scheduleSha256": "802c318075b22be40203c34b204abda29fa577167b5a2f1e8ed9746b2491ed36",
+      "releaseAt": "2026-10-27T13:00:59-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/7qCAru",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/player/api/webvtt/?rk=7qCAru",
+      "method": "Authenticated recording poster caption-track export",
+      "importedAt": "2026-11-06T03:37:30.585651+00:00",
+      "sha256": "6887a7d570a1252de0d2092daa002f087d2c38a1c7fb8cfee55b83b23c4df857",
+      "path": "tools/course-search/scripts/caption-cache/7qCAru.vtt",
+      "schedulePath": "_modules/week-09.md",
+      "scheduleSha256": "802c318075b22be40203c34b204abda29fa577167b5a2f1e8ed9746b2491ed36",
+      "releaseAt": "2026-10-29T13:11:48-04:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/yEWEsu",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/player/api/webvtt/?rk=yEWEsu",
+      "method": "Authenticated recording poster caption-track export",
+      "importedAt": "2026-11-06T03:37:30.725733+00:00",
+      "sha256": "1036f9e26055591e3bbba4b03ab10ec91f406b26620932460ef6a23e5214fe74",
+      "path": "tools/course-search/scripts/caption-cache/yEWEsu.vtt",
+      "schedulePath": "_modules/week-10.md",
+      "scheduleSha256": "0f719a0c0d9153020401e9856f3d2ba56f163e7eab3aeaacdf0794c7f5f8724a",
+      "releaseAt": "2026-11-03T13:09:39-05:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/6ZdZV8",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/player/api/webvtt/?rk=6ZdZV8",
+      "method": "Authenticated recording poster caption-track export",
+      "importedAt": "2026-11-06T03:37:30.864079+00:00",
+      "sha256": "8ed67d5416f81276e68efbb46a23c9511bc01268409ea00f269328e67678a526",
+      "path": "tools/course-search/scripts/caption-cache/6ZdZV8.vtt",
+      "schedulePath": "_modules/week-10.md",
+      "scheduleSha256": "0f719a0c0d9153020401e9856f3d2ba56f163e7eab3aeaacdf0794c7f5f8724a",
+      "releaseAt": "2026-11-05T20:52:24-05:00"
+    },
+    {
+      "repo": "website",
+      "path": "_data/other-videos.json",
+      "sha256": "9c55b4f77c03ed0894e02f5e6b7c1f00fd60a86f8b7aab94980414aab9a9da6d",
+      "releaseAt": "2026-10-05T13:34:54-04:00"
+    }
+  ]
+}
