@@ -13,7 +13,7 @@ days:
         reading2_text: Ch. 9.5
         reading3: https://notes.eecs245.org/singular-value-decomposition/computing-svd/
         reading3_text: Ch. 10.1
-        live_notes: https://share.goodnotes.com/s/hfdQYH5YHSF6nAqLZSThTv
+        live_notes: resources/lecture-pdfs/lec23-filled.pdf
   - date: "2026-12-02"
     events:
       - name: LAB 11
