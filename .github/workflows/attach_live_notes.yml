@@ -7,7 +7,16 @@ on:
   workflow_dispatch:
     inputs:
       lecture:
+        description: Lecture number
         required: true
+      goodnotes_url:
+        description: Goodnotes share URL (leave blank to attach an uploaded PDF)
+        type: string
+        required: false
+
+concurrency:
+  group: attach-live-lecture-notes
+  queue: max
 
 jobs:
   attach-notes:
@@ -34,6 +43,7 @@ jobs:
         run: python .github/scripts/attach_live_notes.py
         env:
           LECTURE_INPUT: ${{ github.event.inputs.lecture || '' }}
+          GOODNOTES_URL: ${{ inputs.goodnotes_url }}
 
       - name: Commit changes
         run: |
@@ -45,4 +55,5 @@ jobs:
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
           git commit -m "Attach live notes for lecture"
+          git pull --rebase origin main
           git push

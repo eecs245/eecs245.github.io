@@ -5,6 +5,7 @@ import shutil
 import subprocess
 from glob import glob
 from io import StringIO
+from urllib.parse import unquote, urlsplit
 
 from ruamel.yaml import YAML
 from ruamel.yaml.constructor import DuplicateKeyError
@@ -144,7 +145,25 @@ def collect_requests():
     return [requests[key] for key in sorted(requests)]
 
 
-def update_modules(lecture: int, pdf_path: str):
+def is_goodnotes_link(value):
+    if not isinstance(value, str) or re.search(r'[\s\x00-\x1f\x7f<>"\\]', value):
+        return False
+    try:
+        url = urlsplit(value)
+        host = url.hostname or ""
+        return (
+            url.scheme == "https"
+            and (host == "goodnotes.com" or host.endswith(".goodnotes.com"))
+            and url.username is None
+            and url.port in (None, 443)
+            and bool(url.path.strip("/"))
+            and not unquote(url.path).lower().endswith(".pdf")
+        )
+    except ValueError:
+        return False
+
+
+def update_modules(lecture: int, notes_link: str, *, goodnotes=False):
     module_files = sorted(glob(f"{MODULES_DIR}/week-*.md"))
     found = False
     changed_files = []
@@ -163,6 +182,8 @@ def update_modules(lecture: int, pdf_path: str):
         try:
             doc = ryaml.load(yaml_text) or {}
         except DuplicateKeyError:
+            if goodnotes:
+                raise
             tolerant_yaml = YAML()
             tolerant_yaml.preserve_quotes = True
             tolerant_yaml.allow_duplicate_keys = True
@@ -176,8 +197,11 @@ def update_modules(lecture: int, pdf_path: str):
 
                 name = (event.get("name") or "").strip()
                 if re.fullmatch(rf"LEC\s*0*{lecture}\b", name, re.IGNORECASE):
-                    if event.get("live_notes") != pdf_path:
-                        event["live_notes"] = pdf_path
+                    current = event.get("live_notes")
+                    if goodnotes and current and not is_goodnotes_link(current):
+                        print(f"Lecture {lecture} already has a PDF or other notes link. Skipped.")
+                    elif current != notes_link:
+                        event["live_notes"] = notes_link
                         modified = True
                     found = True
 
@@ -194,6 +218,20 @@ def update_modules(lecture: int, pdf_path: str):
 
 
 def main():
+    goodnotes_url = os.getenv("GOODNOTES_URL", "")
+    if goodnotes_url:
+        goodnotes_url = goodnotes_url.strip()
+        if not is_goodnotes_link(goodnotes_url):
+            raise ValueError("Provide an HTTPS Goodnotes document share URL.")
+        lecture_input = os.getenv("LECTURE_INPUT", "").strip()
+        match = re.fullmatch(r"(?:lec(?:ture)?\s*)?(\d+)", lecture_input, re.IGNORECASE)
+        if not match:
+            raise ValueError("Provide a lecture number with the Goodnotes URL.")
+        lecture = int(match.group(1))
+        if update_modules(lecture, goodnotes_url, goodnotes=True):
+            print(f"Updated the Goodnotes link for lecture {lecture}.")
+        return
+
     requests = collect_requests()
     if not requests:
         lec = infer_lecture_from_recent_pdf()

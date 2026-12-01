@@ -103,7 +103,7 @@
                 {%- endcapture -%}
                 {%- if reading_count > 0 -%}<button type="button" class="btn btn-info btn-sm expandable-code-btn" onclick="toggleExpandableLinks(this)" data-target-id="reading-links-{{ page.weekNumber }}-{{ forloop.index0 }}-{{ forloop.parentloop.index0 }}" aria-expanded="false" aria-controls="reading-links-{{ page.weekNumber }}-{{ forloop.index0 }}-{{ forloop.parentloop.index0 }}">📕 Readings ▼</button>{%- endif -%}
                 {%- if event.live_notes -%}
-                <small><a href="{{ event.live_notes }}" class="btn btn-info btn-sm">📝 In-Class Notes</a></small>
+                <small><a href="{{ event.live_notes | escape }}" class="btn btn-info btn-sm">📝 In-Class Notes</a></small>
                 {%- endif -%}
                 {%- if event.html -%}
                 <a href="{{ event.html }}" class="btn btn-info btn-sm">📝 filled html</a>
