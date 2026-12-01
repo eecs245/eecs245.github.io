@@ -1,0 +1,5637 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.140
+Actually my,
+
+00:00:01.140 --> 00:00:03.240
+the guy in the review session
+this weekend was saying that
+
+00:00:03.240 --> 00:00:04.620
+it's very helpful,
+
+00:00:04.620 --> 00:00:10.060
+but I don't have the time to go
+do that right now.
+
+00:00:10.060 --> 00:00:12.310
+Like, big lecture.
+
+00:00:13.540 --> 00:00:15.300
+Or it can be multiple choice,
+
+00:00:15.300 --> 00:00:16.300
+but.
+
+00:00:17.060 --> 00:00:18.900
+That's a little better about
+this.
+
+00:00:18.900 --> 00:00:21.150
+We heard 492.
+
+00:00:21.700 --> 00:00:22.880
+Like, it's like,
+
+00:00:22.880 --> 00:00:25.130
+it's like actually.
+
+00:00:25.800 --> 00:00:26.940
+But like, my thing is,
+
+00:00:26.940 --> 00:00:28.820
+I'm trying to prioritize this a
+little bit.
+
+00:00:28.820 --> 00:00:30.820
+So yeah.
+
+00:00:31.120 --> 00:00:32.560
+It's like we have this thing
+called a green.
+
+00:00:32.560 --> 00:00:36.180
+It's like I'm more in the
+opposite direction.
+
+00:00:36.180 --> 00:00:37.080
+Two minutes,
+
+00:00:37.080 --> 00:00:40.830
+which is better than three.
+
+00:00:46.320 --> 00:00:49.040
+It's basically like a cinnabola.
+
+00:00:49.040 --> 00:00:51.060
+Like I'm a little confused about
+that.
+
+00:00:51.060 --> 00:00:52.340
+We are.
+
+00:00:52.340 --> 00:00:53.340
+Yeah.
+
+00:00:53.360 --> 00:00:56.360
+So that'd be green.
+
+00:01:09.100 --> 00:01:11.840
+All right, we'll get started.
+
+00:01:11.840 --> 00:01:13.440
+Welcome back everyone.
+
+00:01:13.440 --> 00:01:15.420
+Okay, before we talk about
+regular class stuff, another
+
+00:01:15.420 --> 00:01:17.120
+random thing to tell you about.
+
+00:01:17.120 --> 00:01:19.860
+So my wife and I went on like a
+mini honeymoon over the weekend
+
+00:01:19.860 --> 00:01:23.780
+to New York and this is not
+really related to that.
+
+00:01:23.780 --> 00:01:26.360
+So I went to the Apple Store to
+test out the new touch screen
+
+00:01:26.360 --> 00:01:27.380
+MacBook Pro.
+
+00:01:27.380 --> 00:01:30.560
+And the default thing I do in
+testing out a new computer is
+
+00:01:30.560 --> 00:01:32.380
+just go to eeks245.org,
+OK?
+
+00:01:32.380 --> 00:01:34.840
+Again, this is in New York,
+nothing to do with Michigan.
+
+00:01:34.840 --> 00:01:37.260
+And so I go in the search bar
+and start typing eeks and look
+
+00:01:37.260 --> 00:01:39.300
+at all the suggestions.
+
+00:01:39.300 --> 00:01:41.660
+It suggests specific classes at
+Michigan.
+
+00:01:41.660 --> 00:01:43.920
+But again, this is just like the
+computer at the Apple Store in
+
+00:01:43.920 --> 00:01:44.500
+New York.
+
+00:01:44.500 --> 00:01:47.280
+Doesn't know anything about me
+or anything like that.
+
+00:01:47.280 --> 00:01:49.880
+And it's like suggesting
+eeks280,
+
+00:01:49.880 --> 00:01:51.180
+183, 370.
+I mean like the bigger, more
+
+00:01:51.180 --> 00:01:53.380
+popular classes.
+And I thought that was like kind
+
+00:01:53.380 --> 00:01:55.960
+of freaky and so like one
+thought was like oh, how did it
+
+00:01:55.960 --> 00:01:58.800
+know? It's me, but I obviously
+it doesn't I'm pretty sure it's
+
+00:01:58.800 --> 00:02:01.220
+just that there are so many
+Michigan grads and not that many
+
+00:02:01.220 --> 00:02:04.120
+schools with a program or a
+department called EECS Like the
+
+00:02:04.120 --> 00:02:08.060
+other big ones that come to mind
+like MIT and Berkeley don't have
+
+00:02:08.060 --> 00:02:10.260
+as many people in New York
+
+00:02:10.260 --> 00:02:13.520
+That went relative to the number
+of Michigan grads that there are
+
+00:02:13.520 --> 00:02:15.300
+but I just thought that was like
+kind of crazy I didn't expect to
+
+00:02:15.300 --> 00:02:18.360
+see that on a random computer
+far away
+
+00:02:18.360 --> 00:02:19.360
+anyways
+
+00:02:19.380 --> 00:02:22.800
+As far as announcements go,
+Homework 8 is due on Sunday.
+
+00:02:22.800 --> 00:02:25.140
+Remember, you can't use slip
+days on it and that's because we
+
+00:02:25.140 --> 00:02:29.620
+want to release solutions to it
+ASAP because Midterm 2 is on
+
+00:02:29.620 --> 00:02:30.400
+Tuesday,
+
+00:02:30.400 --> 00:02:31.900
+a week from today.
+
+00:02:31.900 --> 00:02:35.320
+So I sent out a logistics post
+on Ed about this last night,
+
+00:02:35.320 --> 00:02:37.660
+so make sure to take a look at
+that.
+
+00:02:37.660 --> 00:02:40.820
+The high-level details you need
+to know is that it's from 7 to 9
+
+00:02:40.820 --> 00:02:42.500
+p.m.
+in 1013 Dow.
+
+00:02:42.660 --> 00:02:45.840
+If you have accommodations or
+some alternate arrangement, I
+
+00:02:45.840 --> 00:02:48.200
+shared with you a calendar
+invite earlier in the semester
+
+00:02:48.200 --> 00:02:49.980
+so look for that.
+
+00:02:49.980 --> 00:02:50.840
+What's in scope?
+
+00:02:50.840 --> 00:02:54.440
+The midterm is not cumulative so
+it covers everything we've
+
+00:02:54.440 --> 00:02:57.420
+introduced since midterm one
+including today's lecture but
+
+00:02:57.420 --> 00:03:00.920
+Thursday's lecture is not in
+scope for the midterm but it'll
+
+00:03:00.920 --> 00:03:02.920
+be in scope for the final.
+
+00:03:02.920 --> 00:03:06.460
+You can bring two handwritten
+note sheets so you can bring the
+
+00:03:06.460 --> 00:03:09.440
+one you took to midterm one and
+then an additional one or you
+
+00:03:09.440 --> 00:03:12.920
+can make two new ones if you
+would like and And all of the
+
+00:03:12.920 --> 00:03:17.440
+past exams that we have are
+available at exams.eeks245.org.
+
+00:03:17.760 --> 00:03:21.200
+We're not going to do a live
+in-person practice exam just
+
+00:03:21.200 --> 00:03:23.440
+because it seems like it's hard
+to find a time that a lot of
+
+00:03:23.440 --> 00:03:24.920
+people can come to.
+
+00:03:24.920 --> 00:03:26.080
+Friday evening,
+
+00:03:26.080 --> 00:03:28.220
+not as many people tend to be
+free.
+
+00:03:28.220 --> 00:03:31.040
+So instead we're just adding
+lots of office hours leading up
+
+00:03:31.040 --> 00:03:33.620
+to the exam, including some Zoom
+office hours I added over the
+
+00:03:33.620 --> 00:03:34.360
+weekend,
+
+00:03:34.360 --> 00:03:36.460
+and a bunch on Monday as well.
+
+00:03:36.460 --> 00:03:40.680
+So take a look at those.
+And my advice is when you are
+
+00:03:40.680 --> 00:03:43.720
+doing one of these past midterm
+twos,
+
+00:03:43.720 --> 00:03:46.640
+you want to try and take it as
+if it's a real exam.
+
+00:03:46.640 --> 00:03:49.200
+What that means is you should
+give yourself two hours,
+
+00:03:49.200 --> 00:03:50.900
+not listen to music,
+
+00:03:50.900 --> 00:03:53.480
+not use the internet or search
+anything up,
+
+00:03:53.480 --> 00:03:54.480
+time yourself,
+
+00:03:54.480 --> 00:03:56.760
+and like pretend like you're
+actually taking the exam,
+
+00:03:56.760 --> 00:04:00.800
+because that's how you will
+practice things like skimming
+
+00:04:00.800 --> 00:04:03.660
+through every question first
+before you actually write
+
+00:04:03.660 --> 00:04:05.960
+anything.
+And, like, doing the questions
+
+00:04:05.960 --> 00:04:06.960
+you,
+
+00:04:07.320 --> 00:04:10.360
+rather than doing question one
+first and then two, then three,
+
+00:04:10.360 --> 00:04:14.040
+you should do the questions you
+find easiest first and then
+
+00:04:14.040 --> 00:04:14.880
+start, like,
+
+00:04:14.880 --> 00:04:17.360
+subconsciously thinking about
+the harder questions at the back
+
+00:04:17.360 --> 00:04:18.640
+of your mind so that,
+
+00:04:18.640 --> 00:04:21.540
+you know, later in the exam
+period you can go back to them
+
+00:04:21.540 --> 00:04:23.180
+and have some idea of how to
+solve them.
+
+00:04:23.180 --> 00:04:25.120
+Okay, these are, like, the kinds
+of things you need to practice
+
+00:04:25.120 --> 00:04:28.340
+while getting ready for an exam.
+You can't just look at the past
+
+00:04:28.340 --> 00:04:29.840
+exam questions,
+
+00:04:29.880 --> 00:04:31.780
+think for two minutes and then
+look at the solution and say,
+
+00:04:31.780 --> 00:04:32.880
+okay, I would have gotten that.
+
+00:04:32.880 --> 00:04:35.380
+No, you wouldn't have.
+You have to practice it as if
+
+00:04:35.380 --> 00:04:37.820
+it's a real exam, okay?
+
+00:04:37.820 --> 00:04:41.280
+And so we have several past
+exams for this use one of them
+
+00:04:41.280 --> 00:04:45.380
+relatively early on into your
+studying to like do this process
+
+00:04:45.380 --> 00:04:46.340
+and
+
+00:04:46.340 --> 00:04:50.160
+Identify the topics that you
+need further studying on and
+
+00:04:50.160 --> 00:04:53.840
+then go revisit the relevant
+labs Homeworks course notes
+
+00:04:53.840 --> 00:04:56.960
+activities in the course notes
+and sort of rinse and repeat
+
+00:04:56.960 --> 00:05:00.140
+Okay, and we have plenty of
+office hours
+
+00:05:00.140 --> 00:05:05.340
+Support you through this.
+Yeah Do you think it's better to
+
+00:05:05.340 --> 00:05:09.860
+do these practice midterms over
+going back and redoing labs and
+
+00:05:09.860 --> 00:05:12.860
+whole works and stuff?
+
+00:05:12.960 --> 00:05:16.380
+I think the way I would think
+about it is if you've been
+
+00:05:16.380 --> 00:05:19.520
+keeping up with lecture and you
+have a grasp of everything that
+
+00:05:19.520 --> 00:05:20.880
+we've done so far,
+
+00:05:20.880 --> 00:05:25.160
+start early on on the weekend or
+whatever by doing one of these
+
+00:05:25.160 --> 00:05:28.320
+and then based on what this
+tells you about your
+
+00:05:28.320 --> 00:05:30.060
+understanding of the material,
+
+00:05:30.060 --> 00:05:35.880
+maybe you are really good at the
+
+00:05:35.880 --> 00:05:38.900
+convexity, grow with us today,
+but like gradient descent stuff
+
+00:05:38.900 --> 00:05:41.860
+and the gradient mechanics, but
+need some reviewing of
+
+00:05:41.860 --> 00:05:44.040
+projections and linear
+regression.
+
+00:05:44.040 --> 00:05:48.440
+That will tell you to go and
+look at the relevant labs and
+
+00:05:48.440 --> 00:05:50.980
+relevant homework questions.
+We do those, and then we read
+
+00:05:50.980 --> 00:05:53.160
+through the course notes for
+those topics and see if there
+
+00:05:53.160 --> 00:05:55.600
+are activities there that you
+hadn't seen before or
+
+00:05:55.600 --> 00:05:57.300
+explanations there you hadn't
+seen before.
+
+00:05:57.300 --> 00:05:59.700
+And then you know once you
+strengthen your understanding of
+
+00:05:59.700 --> 00:06:01.200
+those things
+
+00:06:01.360 --> 00:06:05.120
+Then go and do another passive
+midterm to and then see if that
+
+00:06:05.120 --> 00:06:07.840
+tells you what to do as well.
+So like I wouldn't
+
+00:06:07.840 --> 00:06:10.480
+You know start the weekend
+assuming the weekend is when you
+
+00:06:10.480 --> 00:06:12.320
+start studying.
+I wouldn't start by saying, okay
+
+00:06:12.320 --> 00:06:14.980
+I need to go through every lab
+first before I do anything.
+
+00:06:14.980 --> 00:06:19.320
+I would use one of these as a
+diagnostic first
+
+00:06:19.320 --> 00:06:23.820
+What other questions do we have
+about the exam
+
+00:06:24.480 --> 00:06:25.820
+OK, awesome.
+And remember, we have our
+
+00:06:25.820 --> 00:06:27.980
+redemption policy as well.
+
+00:06:27.980 --> 00:06:32.000
+So if you do better on the
+midterm two questions that are
+
+00:06:32.000 --> 00:06:33.980
+on the final exam,
+
+00:06:33.980 --> 00:06:36.560
+midterm two related questions,
+they won't be the exact same,
+
+00:06:36.560 --> 00:06:39.740
+than you did on the original
+midterm two, then your score can
+
+00:06:39.740 --> 00:06:40.740
+be boosted.
+
+00:06:40.740 --> 00:06:41.180
+OK?
+
+00:06:41.180 --> 00:06:44.500
+So that doesn't mean don't study
+for midterm two because you can
+
+00:06:44.500 --> 00:06:46.220
+make it up later.
+Because you can't make all of it
+
+00:06:46.220 --> 00:06:48.480
+up.
+You can only make up half of the
+
+00:06:48.480 --> 00:06:50.400
+difference.
+will replace your score with the
+
+00:06:50.400 --> 00:06:51.840
+average of the two.
+
+00:06:51.840 --> 00:06:56.780
+But it does give you a fallback
+in case things don't go as you
+
+00:06:56.780 --> 00:06:59.300
+may have planned next Tuesday.
+
+00:06:59.300 --> 00:07:02.020
+I was just looking at the course
+notes, and I know for chapter
+
+00:07:02.020 --> 00:07:03.900
+one through four, there's like a
+summary.
+
+00:07:03.900 --> 00:07:05.520
+Yeah, yeah.
+So I'm working on summaries for
+
+00:07:05.520 --> 00:07:06.840
+five to eight.
+I'm going to try and have them
+
+00:07:06.840 --> 00:07:08.640
+up by tomorrow as well.
+
+00:07:08.640 --> 00:07:12.160
+And I'll mention in class and on
+Ed once those exist.
+
+00:07:12.160 --> 00:07:13.160
+Yeah.
+Thanks for the reminder.
+
+00:07:13.340 --> 00:07:15.160
+She treats stuff to be like pen
+and paper.
+
+00:07:15.160 --> 00:07:18.040
+Pen and paper, handwritten,
+
+00:07:18.040 --> 00:07:18.900
+double-sided,
+
+00:07:18.900 --> 00:07:20.240
+yeah.
+So you can't write on an iPad or
+
+00:07:20.240 --> 00:07:22.340
+print it out.
+Same rules as midterm one.
+
+00:07:22.340 --> 00:07:24.120
+But you can bring your midterm
+one,
+
+00:07:24.120 --> 00:07:27.780
+no cheat if you want to.
+Or you can make two new ones.
+
+00:07:27.780 --> 00:07:30.030
+Any other questions?
+
+00:07:30.600 --> 00:07:31.260
+OK,
+
+00:07:31.260 --> 00:07:32.660
+awesome.
+And remember just to take a look
+
+00:07:32.660 --> 00:07:35.000
+at the logistics post on Ed
+because there are a few more
+
+00:07:35.000 --> 00:07:37.060
+important details there.
+
+00:07:37.060 --> 00:07:40.500
+The plan for today is to start
+by recapping gradient descent.
+
+00:07:40.500 --> 00:07:42.700
+What was it all about? What
+kinds of problems does it help
+
+00:07:42.700 --> 00:07:45.940
+us solve? We will see how
+gradient descent can be used in
+
+00:07:45.940 --> 00:07:50.480
+the context of finding optimal
+model parameters For linear
+
+00:07:50.480 --> 00:07:54.820
+regression and then we will talk
+about an idea that relates to
+
+00:07:54.820 --> 00:07:58.320
+gradient descent and describes
+the types of functions that play
+
+00:07:58.320 --> 00:08:02.000
+well with gradient descent and
+those are Convex functions.
+
+00:08:02.000 --> 00:08:04.760
+So you've heard of the idea of
+convexity before this is
+
+00:08:04.760 --> 00:08:08.340
+something that comes up in
+Single variable calculus calc 1
+
+00:08:08.340 --> 00:08:11.280
+but we will look at a more
+general definition that doesn't
+
+00:08:11.280 --> 00:08:13.260
+require any understanding
+
+00:08:13.260 --> 00:08:15.240
+or existence of a derivative,
+
+00:08:15.240 --> 00:08:19.560
+and then see how that more
+general definition tells us
+
+00:08:19.560 --> 00:08:23.310
+that certain functions will work
+nicely with gradient descent.
+
+00:08:24.040 --> 00:08:24.840
+OK,
+
+00:08:24.840 --> 00:08:27.180
+so can you recall for me,
+
+00:08:27.180 --> 00:08:31.680
+what is the goal of gradient
+descent?
+
+00:08:36.660 --> 00:08:40.320
+What is the point of gradient
+descent?
+
+00:08:40.320 --> 00:08:42.320
+What do we use it to do?
+
+00:08:42.320 --> 00:08:46.820
+Yeah? Do you like the finding
+steepest increase function?
+
+00:08:46.820 --> 00:08:49.400
+So that is like a thing that we
+will use.
+
+00:08:49.400 --> 00:08:51.000
+Gradient descent uses that.
+
+00:08:51.000 --> 00:08:54.160
+Gradient descent uses the
+direction of steepest decrease.
+
+00:08:54.260 --> 00:08:57.380
+But what do we use it to do?
+
+00:08:57.380 --> 00:08:57.960
+Yeah?
+
+00:08:57.960 --> 00:09:00.240
+We tend to get the smallest
+value of the function.
+
+00:09:00.240 --> 00:09:01.920
+Exactly.
+Our goal is to minimize a
+
+00:09:01.920 --> 00:09:02.920
+function.
+
+00:09:06.140 --> 00:09:10.840
+So minimize the function f of x.
+And in general,
+
+00:09:10.840 --> 00:09:13.010
+x can be a vector,
+
+00:09:13.010 --> 00:09:19.010
+but the output of f of x should
+be a scalar.
+
+00:09:29.540 --> 00:09:33.080
+And gradient descent, as the
+name suggests, uses the gradient
+
+00:09:33.080 --> 00:09:35.220
+of the function.
+
+00:09:35.220 --> 00:09:37.860
+Now, we don't always need
+gradient descent.
+
+00:09:37.860 --> 00:09:39.480
+Right? In some cases,
+
+00:09:39.480 --> 00:09:41.280
+we can find the gradient.
+
+00:09:41.280 --> 00:09:45.030
+And then, to minimize the
+function, what could we do?
+
+00:09:46.680 --> 00:09:49.080
+Before we learned about gradient
+descent, we still learned how to
+
+00:09:49.080 --> 00:09:51.000
+use the gradient to minimize
+functions.
+
+00:09:51.000 --> 00:09:54.140
+What did we do there?
+
+00:09:54.140 --> 00:09:56.680
+Simpler than gradient descent.
+
+00:09:56.680 --> 00:09:59.560
+Yeah? It means the derivative
+and things.
+
+00:09:59.560 --> 00:10:01.560
+Good.
+Or even with the gradient, there
+
+00:10:01.560 --> 00:10:04.600
+were cases where we took the
+gradient, set it equal to 0, and
+
+00:10:04.600 --> 00:10:05.940
+solved.
+For a linear regression,
+
+00:10:06.460 --> 00:10:09.100
+we didn't need gradient descent,
+
+00:10:09.100 --> 00:10:10.920
+we took the gradient,
+
+00:10:10.920 --> 00:10:15.180
+set that equal to 0, and solved
+for where the gradient was 0.
+
+00:10:15.180 --> 00:10:18.700
+So why might we need gradient
+descent?
+
+00:10:18.700 --> 00:10:21.720
+The setting we should think
+about here is functions where we
+
+00:10:21.720 --> 00:10:25.560
+can find the gradient, but we
+can't solve on paper for where
+
+00:10:25.560 --> 00:10:28.220
+the gradient is equal to 0.
+
+00:10:28.220 --> 00:10:30.660
+That's the distinction to have
+in your mind.
+
+00:10:30.660 --> 00:10:35.910
+What we did before, and let me
+pull up for this.
+
+00:10:37.040 --> 00:10:41.380
+This was back on Thursday.
+
+00:10:42.120 --> 00:10:46.620
+On Thursday we took the gradient
+of mean squared error.
+
+00:10:47.840 --> 00:10:50.090
+That was this.
+
+00:10:50.460 --> 00:10:56.060
+We set that equal to zero and
+solved for the optimal
+
+00:10:56.060 --> 00:10:58.860
+parameter vector in multiple
+linear regression.
+
+00:10:58.860 --> 00:11:00.840
+This was not gradient descent.
+
+00:11:00.840 --> 00:11:03.380
+This was just taking the
+gradient and setting it equal to
+
+00:11:03.380 --> 00:11:04.200
+0,
+
+00:11:04.200 --> 00:11:09.180
+which was the sort of
+multivariate calculus analog of
+
+00:11:09.180 --> 00:11:11.780
+taking the derivative and
+setting it equal to 0.
+
+00:11:11.780 --> 00:11:14.820
+The kind of function I'm
+interested in now is one where
+
+00:11:14.820 --> 00:11:18.600
+setting the gradient equal to 0
+doesn't give us an equation that
+
+00:11:18.600 --> 00:11:22.500
+we can neatly solve for the
+optimal parameter or the
+
+00:11:22.500 --> 00:11:23.500
+minimizer.
+
+00:11:24.100 --> 00:11:28.080
+So we're thinking about
+functions where we can find the
+
+00:11:28.080 --> 00:11:31.830
+gradient, but can't solve for
+where it's 0.
+
+00:11:50.540 --> 00:11:56.280
+And so gradient descent uses
+what's called an
+
+00:11:56.280 --> 00:11:57.780
+update rule,
+
+00:11:58.380 --> 00:12:04.160
+which tells us how we
+iteratively update our
+
+00:12:04.160 --> 00:12:08.660
+guess for the minimizer of the
+function.
+
+00:12:08.880 --> 00:12:11.920
+And recall, on Thursday, we
+described what this was.
+
+00:12:11.920 --> 00:12:17.620
+We said our guess for the
+minimizing x at
+
+00:12:17.620 --> 00:12:22.640
+iteration t plus 1 was equal to
+the old
+
+00:12:22.640 --> 00:12:28.380
+guess adjusted
+
+00:12:28.380 --> 00:12:31.040
+in some way.
+And so what comes after here?
+
+00:12:32.000 --> 00:12:35.660
+How do we update our old guess
+to get our new guess with
+
+00:12:35.660 --> 00:12:37.160
+gradient descent?
+
+00:12:38.040 --> 00:12:41.040
+What did we do?
+
+00:12:47.460 --> 00:12:50.680
+What was the whole idea here?
+
+00:12:50.680 --> 00:12:52.640
+We did that x of t.
+
+00:12:52.640 --> 00:12:54.890
+Good, we subtracted
+
+00:12:58.240 --> 00:13:00.360
+from the old guess,
+
+00:13:00.360 --> 00:13:03.280
+the gradient vector at that old
+guess.
+
+00:13:03.280 --> 00:13:06.260
+What was the reasoning there?
+
+00:13:06.260 --> 00:13:08.600
+Why is that what we were doing
+here?
+
+00:13:08.600 --> 00:13:10.460
+This is not fully complete,
+we're missing something.
+
+00:13:10.460 --> 00:13:16.140
+But why was negative the
+gradient a factor here?
+
+00:13:16.460 --> 00:13:18.760
+Yeah? The gradient is the
+direction of steepest descent.
+
+00:13:18.760 --> 00:13:21.000
+So if you want to go lower, you
+have to go the opposite
+
+00:13:21.000 --> 00:13:21.680
+direction.
+
+00:13:21.680 --> 00:13:24.440
+Exactly.
+The whole idea here was to
+
+00:13:24.440 --> 00:13:28.920
+iteratively update our guess for
+where the minimizer of the
+
+00:13:28.920 --> 00:13:30.040
+function was.
+
+00:13:30.040 --> 00:13:31.080
+How did we do that?
+
+00:13:31.080 --> 00:13:34.200
+If we were at a guess for where
+the minimizer was,
+
+00:13:34.200 --> 00:13:37.100
+we can find the gradient there.
+If it's really close to 0, that
+
+00:13:37.100 --> 00:13:39.320
+means we are likely at a
+minimizer.
+
+00:13:39.320 --> 00:13:41.060
+If it's not,
+
+00:13:41.060 --> 00:13:44.360
+well, the gradient vector tells
+us the direction along which the
+
+00:13:44.360 --> 00:13:45.960
+function is increasing the
+quickest.
+
+00:13:45.960 --> 00:13:47.700
+So if we're trying to minimize
+the function,
+
+00:13:47.700 --> 00:13:50.220
+we should go opposite the
+direction of the gradient,
+
+00:13:50.220 --> 00:13:53.340
+Because that'll tell us how to
+go down at that point.
+
+00:13:53.340 --> 00:13:55.520
+Okay, and then we go down a
+little bit and then we update
+
+00:13:55.520 --> 00:13:57.020
+our guess
+
+00:13:57.040 --> 00:13:59.440
+There was another factor here.
+
+00:13:59.440 --> 00:14:03.440
+What was it called? And what
+symbol did we use for it?
+
+00:14:03.440 --> 00:14:04.440
+Yeah,
+
+00:14:05.120 --> 00:14:09.620
+yeah, the learning rate or step
+size good
+
+00:14:26.060 --> 00:14:29.660
+And note that we had to also
+
+00:14:29.660 --> 00:14:41.600
+choose
+
+00:14:41.600 --> 00:14:46.100
+an initial guess in addition to
+this learning rate or step size,
+
+00:14:46.420 --> 00:14:47.420
+OK?
+
+00:14:56.340 --> 00:14:58.860
+So let's go to chapter 3 in the
+notes,
+
+00:14:58.860 --> 00:15:00.100
+or sorry, 8.3
+in the notes.
+
+00:15:00.100 --> 00:15:03.740
+And there are several examples
+of this in action.
+
+00:15:03.740 --> 00:15:06.380
+So the ones we didn't play with
+in class
+
+00:15:06.380 --> 00:15:08.840
+were these single variable
+examples.
+
+00:15:08.840 --> 00:15:10.900
+We can test them out here.
+
+00:15:10.900 --> 00:15:14.520
+So here I have some function
+that is scalar to scalar, so the
+
+00:15:14.520 --> 00:15:18.300
+X in gradient descent here is
+just a single scalar rather than
+
+00:15:18.300 --> 00:15:19.800
+a vector.
+
+00:15:19.900 --> 00:15:22.560
+And you can see the two things I
+had to choose at the start.
+
+00:15:22.560 --> 00:15:25.820
+The initial guess and the step
+size.
+
+00:15:25.820 --> 00:15:30.320
+And when I play the animation
+you can see
+
+00:15:33.750 --> 00:15:38.250
+it nicely slides to the true
+global minimizer,
+
+00:15:38.890 --> 00:15:39.890
+OK?
+
+00:15:40.190 --> 00:15:42.490
+But it took a while.
+
+00:15:42.490 --> 00:15:46.770
+What if I start over here with
+an initial guess of 1.1
+
+00:15:46.770 --> 00:15:48.230
+instead of 0?
+
+00:15:48.230 --> 00:15:50.480
+What happens there?
+
+00:15:52.090 --> 00:15:53.410
+What happened there?
+
+00:15:53.410 --> 00:15:55.930
+You reached a local minimum.
+Yeah, I reached a local minimum
+
+00:15:55.930 --> 00:15:58.730
+rather than a global minimum.
+And that's because this function
+
+00:15:58.730 --> 00:16:01.630
+has local minimums.
+
+00:16:02.130 --> 00:16:03.630
+And now gradient descent,
+
+00:16:03.630 --> 00:16:07.290
+you can think of it as being a
+technique that finds local
+
+00:16:07.290 --> 00:16:10.470
+minimums.
+Nothing about this update rule
+
+00:16:10.470 --> 00:16:14.350
+forces the place where we
+converge to be a global minimum.
+
+00:16:14.870 --> 00:16:16.090
+And I guess I should write that
+here.
+
+00:16:16.090 --> 00:16:17.230
+We talked about this on
+Thursday.
+
+00:16:17.230 --> 00:16:22.480
+But when do we converge, or when
+do we terminate?
+
+00:16:23.810 --> 00:16:27.370
+How do we know that we're at the
+minimizer or close enough to it
+
+00:16:27.370 --> 00:16:30.570
+that we can stop doing this
+because this is the kind of
+
+00:16:30.570 --> 00:16:32.610
+thing you'd implement in like a
+for loop.
+
+00:16:32.610 --> 00:16:33.570
+When do you stop?
+
+00:16:33.570 --> 00:16:37.010
+When the length of the gradient
+vector is under a certain delta
+
+00:16:37.010 --> 00:16:38.010
+value.
+
+00:16:38.130 --> 00:16:42.210
+Yeah, we stop once the gradient
+vector
+
+00:16:42.210 --> 00:16:45.030
+is close enough to the zero
+vector that we're comfortable
+
+00:16:45.030 --> 00:16:48.510
+that we've found basically the
+minimizer.
+
+00:16:48.510 --> 00:16:51.650
+Now the reason we don't have as
+our termination condition that
+
+00:16:51.650 --> 00:16:55.370
+the gradient vector is exactly
+the zero vector
+
+00:16:55.370 --> 00:16:59.610
+is because it may take forever
+for it to actually be precisely
+
+00:16:59.610 --> 00:17:00.610
+equal to 0,
+
+00:17:00.610 --> 00:17:02.010
+0, 0, 0,
+
+00:17:02.010 --> 00:17:03.870
+0.
+But it could maybe get to 0.001
+
+00:17:03.870 --> 00:17:05.370
+and 0.001,
+
+00:17:05.670 --> 00:17:10.170
+a vector that is essentially 0
+much quicker.
+
+00:17:13.790 --> 00:17:19.190
+So that's what this looked like
+in a scalar to scalar example.
+
+00:17:19.950 --> 00:17:23.730
+But why don't we revisit the
+example we saw on Thursday of
+
+00:17:23.730 --> 00:17:26.450
+this more complicated vector to
+scalar function,
+
+00:17:26.450 --> 00:17:30.730
+which has lots of local minima,
+
+00:17:30.730 --> 00:17:31.750
+two here,
+
+00:17:31.750 --> 00:17:36.250
+and one global minima, which is
+what we are trying to find.
+
+00:17:37.330 --> 00:17:40.210
+This is the type of function in
+practice
+
+00:17:40.210 --> 00:17:44.230
+that gradient descent is used to
+minimize.
+
+00:17:44.230 --> 00:17:47.710
+Can you remind me what was the
+name of this version of this
+
+00:17:47.710 --> 00:17:49.770
+graph of this function,
+
+00:17:49.770 --> 00:17:53.810
+which I can think of as being a
+bird's-eye view of the original
+
+00:17:53.810 --> 00:17:54.810
+function.
+
+00:17:55.330 --> 00:17:59.080
+What do I call this?
+
+00:17:59.490 --> 00:18:01.390
+I don't remember.
+
+00:18:01.390 --> 00:18:01.870
+Yeah.
+
+00:18:01.870 --> 00:18:05.110
+Yeah, it's called a contour
+plot.
+
+00:18:05.110 --> 00:18:08.650
+It's a way of visualizing my
+function that is actually drawn
+
+00:18:08.650 --> 00:18:11.130
+in 3D in 2D.
+And the reason that is
+
+00:18:11.130 --> 00:18:11.950
+convenient
+
+00:18:11.950 --> 00:18:15.700
+is because the gradient vector
+here is a vector in R2.
+
+00:18:15.870 --> 00:18:18.730
+So this contour plot allows me
+to draw the gradient vector here
+
+00:18:18.730 --> 00:18:20.850
+directly.
+Okay,
+
+00:18:21.110 --> 00:18:23.270
+so I found,
+
+00:18:23.270 --> 00:18:26.970
+we're gonna skip the math of
+finding the gradient here, but I
+
+00:18:26.970 --> 00:18:30.210
+found for us in the notes the
+gradient vector.
+
+00:18:30.210 --> 00:18:32.970
+The gradient vector itself is a
+function you have to plug in an
+
+00:18:32.970 --> 00:18:34.330
+x1 and x2.
+
+00:18:34.330 --> 00:18:37.950
+That is you plug in a vector x
+and it tells you the gradient at
+
+00:18:37.950 --> 00:18:39.210
+that input.
+
+00:18:39.210 --> 00:18:45.090
+And what we've done is plotted
+out the path of gradient descent
+
+00:18:45.090 --> 00:18:49.350
+for several different initial
+guesses and step sizes.
+
+00:18:50.630 --> 00:18:52.880
+And so here,
+
+00:18:52.930 --> 00:18:57.310
+notice this like deepest blue
+oval corresponds to the global
+
+00:18:57.310 --> 00:18:58.310
+minimum.
+
+00:18:58.450 --> 00:19:01.210
+If we start at an input of
+negative 1.5
+
+00:19:01.210 --> 00:19:05.870
+comma negative 1 and use a step
+size of 0.1,
+
+00:19:05.870 --> 00:19:10.250
+we converge on the true global
+minimizer.
+
+00:19:10.250 --> 00:19:12.810
+Now I mentioned this on
+Thursday,
+
+00:19:12.810 --> 00:19:15.470
+but it's worth repeating again
+here.
+
+00:19:15.470 --> 00:19:19.010
+Even though my step size is
+constant,
+
+00:19:19.010 --> 00:19:22.670
+my step size is the scalar 0.1,
+
+00:19:22.670 --> 00:19:24.170
+these guesses
+
+00:19:26.250 --> 00:19:31.950
+differ by differing amounts.
+Or let me put it this way,
+
+00:19:32.110 --> 00:19:36.050
+our updates change by different
+amounts every iteration.
+
+00:19:37.010 --> 00:19:41.210
+Like guess 2 to guess 3,
+
+00:19:41.210 --> 00:19:44.960
+that difference is way bigger
+than guess 0 to guess 1.
+
+00:19:45.510 --> 00:19:47.470
+We're updating our guess by
+more,
+
+00:19:47.470 --> 00:19:51.710
+even though our step size is
+constant.
+
+00:19:51.710 --> 00:19:54.270
+The term step size is a little
+bit of a misnomer.
+
+00:19:54.270 --> 00:19:57.130
+Learning rate is what you should
+think of it as being.
+
+00:19:57.130 --> 00:20:01.630
+Why is our guess changing by
+different amounts every time?
+
+00:20:02.990 --> 00:20:03.510
+Yeah?
+
+00:20:03.510 --> 00:20:05.230
+The gradients extend around some
+spots.
+
+00:20:05.230 --> 00:20:07.170
+Exactly.
+We're updating by the learning
+
+00:20:07.170 --> 00:20:09.150
+rate or step size times the
+gradient.
+
+00:20:09.150 --> 00:20:12.950
+And once you know over here this
+white region corresponds to
+
+00:20:12.950 --> 00:20:15.950
+where that function is
+relatively flat
+
+00:20:16.110 --> 00:20:21.250
+But then as you see these
+contour slices increase in
+
+00:20:21.250 --> 00:20:24.530
+frequency right here This is the
+slope of the function.
+
+00:20:24.530 --> 00:20:28.350
+We're falling downwards And so
+the gradient is going to point
+
+00:20:28.350 --> 00:20:31.050
+up out of the bowl and the
+negative gradient will point
+
+00:20:31.050 --> 00:20:35.610
+into the bowl Okay, and it gets
+steeper the sort of as you go
+
+00:20:35.610 --> 00:20:37.810
+down the like hill of the roller
+coaster
+
+00:20:37.810 --> 00:20:41.150
+Okay, so these guesses update by
+quite a bit.
+
+00:20:41.150 --> 00:20:43.390
+But then if you look really
+close to the bottom,
+
+00:20:43.390 --> 00:20:45.770
+there are like three or four
+guesses
+
+00:20:45.770 --> 00:20:47.970
+all really close to one another.
+
+00:20:47.970 --> 00:20:50.970
+Why is that happening?
+
+00:20:56.230 --> 00:20:58.890
+Why are we seeing three or four
+guesses all really close to one
+
+00:20:58.890 --> 00:20:59.890
+another?
+
+00:21:12.910 --> 00:21:14.370
+Why are we seeing that?
+
+00:21:14.370 --> 00:21:15.230
+Yeah.
+
+00:21:15.230 --> 00:21:17.430
+It's almost like we're circling
+the bottom,
+
+00:21:17.430 --> 00:21:20.030
+because the learning, it won't
+take us exactly the minimum,
+
+00:21:20.030 --> 00:21:22.990
+but then it rolls back down.
+
+00:21:22.990 --> 00:21:25.510
+You have the right idea.
+But why are these guesses not
+
+00:21:25.510 --> 00:21:28.510
+changing by very much?
+
+00:21:32.530 --> 00:21:33.510
+Yeah?
+
+00:21:33.510 --> 00:21:34.530
+The gradient's tiny?
+
+00:21:34.530 --> 00:21:37.590
+Yeah, the gradient here is
+really close to zero.
+
+00:21:37.590 --> 00:21:41.110
+And remember, we're moving by
+learning rate times the
+
+00:21:41.110 --> 00:21:43.110
+gradient.
+And if this is basically really
+
+00:21:43.110 --> 00:21:45.130
+close to the zero vector,
+
+00:21:45.130 --> 00:21:47.930
+then our old guess is not being
+adjusted by very much.
+
+00:21:47.930 --> 00:21:50.690
+So our new guess is going to be
+very close to the old guess.
+
+00:21:50.690 --> 00:21:53.110
+Notice if this is exactly the
+zero vector,
+
+00:21:53.110 --> 00:21:57.370
+then old guess equals new guess.
+We stop updating.
+
+00:21:57.370 --> 00:21:59.970
+The bigger this gradient vector
+is,
+
+00:21:59.970 --> 00:22:04.470
+the more our new guess differs
+from the old guess.
+
+00:22:04.910 --> 00:22:06.410
+So here,
+
+00:22:06.810 --> 00:22:09.910
+let me write that here.
+
+00:22:09.910 --> 00:22:15.910
+That is not very much of a say.
+
+00:22:26.970 --> 00:22:27.870
+Okay,
+
+00:22:27.870 --> 00:22:31.250
+so are we clear on why at the
+start here, as we start rolling
+
+00:22:31.250 --> 00:22:32.450
+down this hill,
+
+00:22:32.450 --> 00:22:34.570
+the updates change very quickly,
+
+00:22:34.570 --> 00:22:37.370
+and then as we approach the
+bottom,
+
+00:22:37.370 --> 00:22:39.370
+our updates don't change very
+much.
+
+00:22:39.370 --> 00:22:43.120
+Are we comfortable with why
+that's happening?
+
+00:22:43.990 --> 00:22:45.490
+Okay, good.
+
+00:22:46.610 --> 00:22:51.570
+Now, with that same initial
+guess of negative 1.5
+
+00:22:51.570 --> 00:22:56.870
+comma negative 1, whether or not
+we converge depends
+
+00:22:56.870 --> 00:22:59.550
+on the step size,
+
+00:22:59.550 --> 00:23:02.410
+okay, which again, you should
+think of a multiplier on the
+
+00:23:02.410 --> 00:23:03.750
+gradient vector.
+
+00:23:03.750 --> 00:23:06.570
+So an important thing to notice
+here is that my initial guess
+
+00:23:06.570 --> 00:23:10.150
+started here and And that first
+step,
+
+00:23:10.150 --> 00:23:12.550
+notice it's in the same
+direction
+
+00:23:12.550 --> 00:23:16.670
+that the first step was with the
+previous smaller step size.
+
+00:23:16.670 --> 00:23:19.310
+See, this line that I'm hovering
+over
+
+00:23:19.310 --> 00:23:23.110
+in the original graph and this
+line that I'm hovering over in
+
+00:23:23.110 --> 00:23:24.070
+the new graph,
+
+00:23:24.070 --> 00:23:26.590
+those are parallel to one
+another.
+
+00:23:26.590 --> 00:23:28.030
+Do we agree with that?
+
+00:23:28.030 --> 00:23:30.280
+This original line,
+
+00:23:30.510 --> 00:23:33.030
+initial guess to first update,
+
+00:23:33.030 --> 00:23:36.110
+initial guess to first update,
+those lines point in the same
+
+00:23:36.110 --> 00:23:38.350
+direction.
+The direction is the gradient
+
+00:23:38.350 --> 00:23:40.170
+vector at the initial guess.
+
+00:23:40.170 --> 00:23:43.250
+The reason this line segment is
+longer in the second graph
+
+00:23:43.250 --> 00:23:45.730
+is because I've chosen a larger
+step size.
+
+00:23:45.730 --> 00:23:47.290
+What's the result of that?
+
+00:23:47.290 --> 00:23:48.870
+Well, my x1,
+
+00:23:48.870 --> 00:23:52.630
+that is my first updated guess
+of the minimizer,
+
+00:23:52.630 --> 00:23:55.090
+landed in a different place
+
+00:23:55.090 --> 00:23:58.030
+than it did when I used the
+smaller step size.
+
+00:23:58.030 --> 00:24:01.510
+And now the gradient vector here
+
+00:24:01.510 --> 00:24:05.610
+tells me to look in the gradient
+vector times the learning rate
+
+00:24:05.610 --> 00:24:08.570
+ends me up over here with my
+second guess.
+
+00:24:08.570 --> 00:24:09.890
+And then my third guess ends up
+here.
+
+00:24:09.890 --> 00:24:11.210
+And then my fourth guess ends up
+here.
+
+00:24:11.210 --> 00:24:12.670
+And then my fifth guess ends up
+here.
+
+00:24:12.670 --> 00:24:15.530
+And then sixth here, and then
+seventh here.
+
+00:24:15.530 --> 00:24:20.780
+And so because I chose a step
+size that was too large,
+
+00:24:20.930 --> 00:24:24.670
+gradient descent may or may not
+converge.
+
+00:24:24.670 --> 00:24:29.170
+And it may just bounce around
+the graph indefinitely.
+
+00:24:29.590 --> 00:24:33.470
+It may still happen to converge.
+Like, it's possible that we get
+
+00:24:33.470 --> 00:24:39.410
+lucky that some guess has a
+gradient that gets us exactly
+
+00:24:39.410 --> 00:24:41.530
+to the bottom or very close to
+the bottom.
+
+00:24:41.530 --> 00:24:44.010
+I wouldn't say that it's
+guaranteed that this is not
+
+00:24:44.010 --> 00:24:45.190
+going to converge.
+
+00:24:45.190 --> 00:24:48.250
+But clearly, this is not
+behavior that we would expect in
+
+00:24:48.250 --> 00:24:51.370
+some principled way that would
+get us to the minimizer.
+
+00:24:51.370 --> 00:24:56.770
+A more expected convergence path
+might look something like this.
+
+00:24:58.210 --> 00:24:59.610
+OK? OK.
+
+00:24:59.610 --> 00:25:01.890
+Let me screenshot this to
+include.
+
+00:25:01.890 --> 00:25:06.050
+What questions do we have about
+the role of the step size
+
+00:25:06.050 --> 00:25:07.050
+here?
+
+00:25:12.490 --> 00:25:17.930
+I'll say same initial guess as
+before.
+
+00:25:22.390 --> 00:25:24.640
+Alpha is 2-bit.
+
+00:25:25.650 --> 00:25:26.770
+What questions do we have? Yeah,
+Alex.
+
+00:25:26.770 --> 00:25:29.270
+How do we really know what step
+size to do?
+
+00:25:29.270 --> 00:25:32.170
+Does it always be a function
+where the step size is always
+
+00:25:32.170 --> 00:25:32.990
+too big?
+
+00:25:32.990 --> 00:25:34.630
+Yeah, so in practice,
+
+00:25:34.630 --> 00:25:38.230
+the step size is something you
+just determine experimentally.
+
+00:25:38.230 --> 00:25:43.230
+And that's like we're about to
+look at how you might monitor
+
+00:25:43.230 --> 00:25:47.330
+your gradient descent to see if
+it's actually converging or not.
+
+00:25:47.330 --> 00:25:50.850
+And if you see that something
+like this might be happening,
+
+00:25:50.850 --> 00:25:53.790
+you might just terminate the
+algorithm and restart with a
+
+00:25:53.790 --> 00:25:57.110
+different learning rate.
+Okay, now in future classes you
+
+00:25:57.110 --> 00:26:00.390
+might learn about some
+theoretical learning rates that
+
+00:26:00.390 --> 00:26:03.750
+are guaranteed to converge, but
+those require very nicely
+
+00:26:03.750 --> 00:26:05.250
+behaved functions.
+
+00:26:05.290 --> 00:26:07.770
+And this like example function
+with two local minimums and a
+
+00:26:07.770 --> 00:26:11.050
+global minimum is not really
+nicely behaved in any way.
+
+00:26:11.050 --> 00:26:14.530
+And so in practice there's a lot
+of trial and error, okay.
+
+00:26:14.530 --> 00:26:17.650
+And notice that we can only
+really visualize this function's
+
+00:26:17.650 --> 00:26:20.450
+contour plot because the
+function only takes in two input
+
+00:26:20.450 --> 00:26:23.330
+variables, right.
+If this were a function that
+
+00:26:23.330 --> 00:26:27.390
+took in three or four or five or
+more input variables, which is
+
+00:26:27.390 --> 00:26:30.530
+the more typical case, you can't
+actually visualize this.
+
+00:26:30.530 --> 00:26:33.950
+So you'll have to rely on
+numerical diagnostics, as we
+
+00:26:33.950 --> 00:26:36.370
+will in just a minute.
+
+00:26:36.370 --> 00:26:39.490
+And just to tell you that it's
+there,
+
+00:26:39.490 --> 00:26:42.930
+these graphs, some of them I've
+put in their non-contour plot
+
+00:26:42.930 --> 00:26:45.430
+form so you can visualize them.
+And you can see in this most
+
+00:26:45.430 --> 00:26:46.630
+recent example,
+
+00:26:46.630 --> 00:26:49.070
+we're jumping around the
+minimizer, here, but don't
+
+00:26:49.070 --> 00:26:51.650
+actually approach it in any
+principled way.
+
+00:26:51.650 --> 00:26:54.650
+And then another example we
+looked at last time was starting
+
+00:26:54.650 --> 00:26:56.790
+with a different initial guess.
+
+00:26:56.790 --> 00:26:59.790
+And what happens here,
+
+00:27:00.370 --> 00:27:04.050
+and here you can drag the slider
+to do the steps yourself.
+
+00:27:04.050 --> 00:27:09.300
+What happens if we start with a
+different initial guess?
+
+00:27:13.830 --> 00:27:16.130
+Yeah, exactly, we got trapped in
+a local minimum.
+
+00:27:16.130 --> 00:27:17.130
+Okay,
+
+00:27:17.370 --> 00:27:23.150
+so it seems like these choices
+that we make at the
+
+00:27:23.150 --> 00:27:27.250
+start of running the algorithm,
+that is both the initial guess
+
+00:27:27.250 --> 00:27:31.410
+and the learning rate, impact
+whether or not we converge at a
+
+00:27:31.410 --> 00:27:32.790
+global minimum.
+
+00:27:32.790 --> 00:27:33.790
+Okay?
+
+00:27:52.590 --> 00:27:54.770
+And I think of this as like a
+trap.
+
+00:27:54.770 --> 00:27:57.350
+We want to truly minimize the
+function,
+
+00:27:57.350 --> 00:28:00.250
+find the input that makes the
+output as small as possible, but
+
+00:28:00.250 --> 00:28:02.290
+if these local minimums exist,
+
+00:28:02.290 --> 00:28:03.990
+gradient descent might get
+trapped in them.
+
+00:28:03.990 --> 00:28:04.990
+OK.
+
+00:28:09.050 --> 00:28:11.300
+Questions so far?
+
+00:28:16.870 --> 00:28:17.870
+OK.
+
+00:28:18.150 --> 00:28:22.110
+So let's talk a little bit about
+how we might use gradient
+
+00:28:22.110 --> 00:28:27.410
+descent for multiple linear
+regression.
+
+00:28:33.850 --> 00:28:38.470
+So first note that this is not
+strictly necessary at all.
+
+00:28:38.470 --> 00:28:42.220
+To find optimal model parameters
+in multiple linear regression,
+
+00:28:42.570 --> 00:28:48.570
+we know already a closed form
+formula
+
+00:28:48.570 --> 00:28:51.570
+for the optimal parameters.
+
+00:28:52.670 --> 00:28:55.750
+It's X transpose X inverse X
+transpose Y,
+
+00:28:55.750 --> 00:29:01.000
+where X, can you remind me the
+name of this matrix X.
+
+00:29:01.670 --> 00:29:03.930
+What did we call this?
+
+00:29:03.930 --> 00:29:04.790
+Yeah.
+
+00:29:04.790 --> 00:29:05.910
+The design matrix.
+
+00:29:05.910 --> 00:29:08.910
+Good, the design matrix.
+
+00:29:10.860 --> 00:29:13.990
+We called Y the observation
+vector
+
+00:29:13.990 --> 00:29:19.830
+and W star
+
+00:29:19.830 --> 00:29:22.080
+the optimal parameters.
+
+00:29:26.690 --> 00:29:29.190
+So here, we don't need gradient
+descent to find optimal
+
+00:29:29.190 --> 00:29:30.190
+parameters.
+
+00:29:30.430 --> 00:29:34.490
+But you still could use gradient
+descent
+
+00:29:34.490 --> 00:29:36.870
+to find these optimal
+parameters.
+
+00:29:36.870 --> 00:29:39.610
+Why might you still choose to
+use gradient descent instead of
+
+00:29:39.610 --> 00:29:43.360
+using this closed form formula?
+
+00:29:59.770 --> 00:30:03.210
+So even though we have a formula
+that tells us what the optimal
+
+00:30:03.210 --> 00:30:04.710
+parameters are,
+
+00:30:05.190 --> 00:30:10.440
+why might we still choose to use
+gradient descent?
+
+00:30:11.130 --> 00:30:12.590
+If it's a small,
+
+00:30:12.590 --> 00:30:15.250
+you know, if the data set is
+relatively small,
+
+00:30:15.250 --> 00:30:15.970
+there's no need.
+
+00:30:15.970 --> 00:30:18.570
+Finding the optimal parameter
+vector using this closed form
+
+00:30:18.570 --> 00:30:20.490
+formula is simple.
+But why might we still choose to
+
+00:30:20.490 --> 00:30:22.010
+use gradient descent in
+practice?
+
+00:30:22.010 --> 00:30:24.730
+Yeah? Like when you're saying
+the formula gets just too hard
+
+00:30:24.730 --> 00:30:28.210
+to solve something this is
+easier.
+
+00:30:28.210 --> 00:30:33.170
+So what I was mentioning there
+is sometimes just like the
+
+00:30:33.170 --> 00:30:37.990
+algebra of the gradient itself
+is such that you can't solve for
+
+00:30:37.990 --> 00:30:39.330
+where it's equal to 0.
+
+00:30:39.330 --> 00:30:40.370
+But here,
+
+00:30:40.370 --> 00:30:43.310
+we already did solve for where
+the gradient is equal to 0.
+
+00:30:43.310 --> 00:30:47.550
+And the gradient being 0 told us
+this,
+
+00:30:47.550 --> 00:30:50.210
+that w star is equal to x
+transpose x inverse x transpose
+
+00:30:50.210 --> 00:30:51.210
+y.
+
+00:30:52.590 --> 00:30:55.910
+So this is not an example of
+where you can't solve for where
+
+00:30:55.910 --> 00:30:59.530
+the gradient is 0, because we
+have a formula for what must be
+
+00:30:59.530 --> 00:31:01.950
+true when the gradient is 0.
+
+00:31:01.950 --> 00:31:04.870
+But even though we have this
+formula,
+
+00:31:04.870 --> 00:31:08.290
+you might still choose to use
+gradient descent instead.
+
+00:31:08.290 --> 00:31:09.290
+Why?
+
+00:31:10.410 --> 00:31:11.210
+Yeah?
+
+00:31:11.210 --> 00:31:13.650
+Because taking the inverse is
+really computationally
+
+00:31:13.650 --> 00:31:14.650
+expensive.
+
+00:31:15.070 --> 00:31:15.930
+Yeah.
+
+00:31:15.930 --> 00:31:19.130
+Finding the inverse of X
+transpose X, if x is a really
+
+00:31:19.130 --> 00:31:20.630
+massive matrix,
+
+00:31:21.050 --> 00:31:24.650
+may take a lot of steps.
+
+00:31:24.650 --> 00:31:27.970
+And even if you don't directly
+find the gradient,
+
+00:31:27.970 --> 00:31:28.890
+and instead,
+
+00:31:28.890 --> 00:31:29.710
+sorry,
+
+00:31:29.710 --> 00:31:31.530
+if you don't directly find the
+inverse,
+
+00:31:31.530 --> 00:31:32.370
+and instead,
+
+00:31:32.370 --> 00:31:36.870
+and you do this in homework,
+
+00:31:37.250 --> 00:31:41.690
+you ask NumPy to solve x
+transpose x inverse x transpose
+
+00:31:41.690 --> 00:31:46.170
+x times my vector equals x
+transpose y.
+
+00:31:46.170 --> 00:31:49.190
+But even when you do that,
+that's still solving a really
+
+00:31:49.190 --> 00:31:51.170
+large system of equations,
+
+00:31:51.170 --> 00:31:54.690
+and that can be computationally
+expensive.
+
+00:31:54.690 --> 00:31:56.930
+Gradient descent, on the other
+hand, doesn't require really
+
+00:31:56.930 --> 00:31:58.310
+solving anything.
+
+00:31:58.310 --> 00:32:02.230
+All it requires is a few basic
+matrix multiplications,
+
+00:32:02.230 --> 00:32:05.050
+and you just have to do that
+repeatedly.
+
+00:32:05.050 --> 00:32:10.910
+So if you happen to choose a
+step size that allows you
+
+00:32:10.910 --> 00:32:13.910
+your process to converge
+quickly,
+
+00:32:14.410 --> 00:32:17.410
+then gradient descent may
+actually find you the answer
+
+00:32:17.410 --> 00:32:18.390
+more quickly,
+
+00:32:18.390 --> 00:32:22.290
+even though there's a closed
+form formula for the answer.
+
+00:32:25.670 --> 00:32:27.590
+So as a reminder,
+
+00:32:27.590 --> 00:32:31.170
+the gradient of mean squared
+error,
+
+00:32:31.170 --> 00:32:33.230
+we found this last class,
+
+00:32:33.230 --> 00:32:39.150
+was negative 2 over n times x
+transpose x w minus x transpose
+
+00:32:39.150 --> 00:32:40.150
+y.
+
+00:32:40.590 --> 00:32:45.090
+Let's double check that we got
+that right.
+
+00:32:49.310 --> 00:32:50.310
+Actually,
+
+00:32:51.810 --> 00:32:57.060
+let me just drop the minus sign,
+and they'll be right.
+
+00:32:57.210 --> 00:32:58.310
+So again,
+
+00:32:58.310 --> 00:33:01.350
+what I'm saying is gradient
+descent is not at all necessary
+
+00:33:01.350 --> 00:33:04.410
+here, because you could just set
+this equal to 0 and get a
+
+00:33:04.410 --> 00:33:05.410
+formula.
+
+00:33:05.790 --> 00:33:08.560
+But I'm saying it still could be
+quicker
+
+00:33:08.560 --> 00:33:10.370
+to use gradient descent.
+
+00:33:10.370 --> 00:33:12.770
+Even though it's more of an
+estimation process, it's like
+
+00:33:12.770 --> 00:33:14.430
+intelligent guessing and
+checking,
+
+00:33:14.430 --> 00:33:18.180
+it still may converge quicker.
+
+00:33:18.190 --> 00:33:21.110
+And so let's see what might
+happen if we try to use gradient
+
+00:33:21.110 --> 00:33:21.810
+descent here.
+
+00:33:21.810 --> 00:33:23.010
+Question, yeah.
+
+00:33:23.010 --> 00:33:27.030
+Could it be faster than when
+finding the orthonormal vectors
+
+00:33:27.030 --> 00:33:28.530
+as well?
+
+00:33:29.030 --> 00:33:31.970
+Could you describe what you mean
+by that?
+
+00:33:31.970 --> 00:33:34.790
+Like the last part of,
+
+00:33:34.790 --> 00:33:35.690
+like,
+
+00:33:35.690 --> 00:33:38.090
+Gram-Schmidt? Oh, Gram-Schmidt.
+This is not directly related to
+
+00:33:38.090 --> 00:33:38.450
+that,
+
+00:33:38.450 --> 00:33:40.350
+right? Because this is more
+about,
+
+00:33:40.350 --> 00:33:40.970
+ultimately,
+
+00:33:40.970 --> 00:33:42.470
+we're asking,
+
+00:33:44.070 --> 00:33:48.050
+which vector y is closest,
+
+00:33:50.150 --> 00:33:54.650
+or which vector is closest to y
+among the vectors in the column
+
+00:33:54.650 --> 00:33:55.670
+space of x?
+
+00:33:55.670 --> 00:33:57.770
+Graham-Schmidt, the thing you're
+mentioning,
+
+00:33:57.770 --> 00:33:58.970
+is about saying,
+
+00:33:58.970 --> 00:34:01.220
+pretend we have,
+
+00:34:03.090 --> 00:34:06.170
+let's just redraw the column
+space here.
+
+00:34:06.170 --> 00:34:10.490
+So you have a bunch of vectors
+that span this column space.
+
+00:34:10.490 --> 00:34:13.130
+How can you turn them into
+orthonormal vectors with the
+
+00:34:13.130 --> 00:34:14.110
+same span?
+
+00:34:14.110 --> 00:34:17.010
+So it's not quite the same
+problem.
+
+00:34:17.010 --> 00:34:20.330
+I was thinking that in the
+notes, it said that if you use
+
+00:34:20.330 --> 00:34:23.490
+the Gram-Schmidt process to
+convert all the vectors,
+
+00:34:24.090 --> 00:34:27.150
+then you could use them.
+
+00:34:27.150 --> 00:34:29.400
+Oh, right, right.
+If you've used Gram-Schmidt,
+
+00:34:29.570 --> 00:34:31.710
+then this part goes away,
+basically.
+
+00:34:31.710 --> 00:34:34.930
+If you already have done
+Gram-Schmidt,
+
+00:34:34.930 --> 00:34:37.710
+then there's definitely no need
+to do this because solving for
+
+00:34:37.710 --> 00:34:40.710
+the optimal parameter vector
+requires only one calculation.
+
+00:34:40.710 --> 00:34:42.090
+Whereas this is going to
+require,
+
+00:34:42.090 --> 00:34:45.130
+you know, multiple
+multiplications times the number
+
+00:34:45.130 --> 00:34:46.410
+of iterations you do.
+
+00:34:46.410 --> 00:34:49.610
+So if you happen to have already
+done Gram-Schmidt,
+
+00:34:49.610 --> 00:34:52.750
+then this formula is even
+simpler than it appears here
+
+00:34:52.750 --> 00:34:57.210
+because X transpose X inverse
+becomes Q transpose Q and if Q
+
+00:34:57.210 --> 00:35:01.050
+is a matrix whose columns are
+orthonormal, then Q transpose Q
+
+00:35:01.050 --> 00:35:02.190
+is the identity,
+
+00:35:02.190 --> 00:35:04.490
+and this goes away.
+
+00:35:04.490 --> 00:35:05.990
+So complexity-wise,
+
+00:35:06.130 --> 00:35:09.070
+which would be the most
+efficient out of the three of
+
+00:35:09.070 --> 00:35:09.790
+them?
+
+00:35:09.790 --> 00:35:11.230
+Can we discuss this after class?
+
+00:35:11.230 --> 00:35:13.950
+Sorry, it's a good question, but
+I want to make sure we get to
+
+00:35:13.950 --> 00:35:14.950
+this.
+
+00:35:16.290 --> 00:35:17.890
+But great question.
+
+00:35:17.890 --> 00:35:21.910
+So again, what I want to try
+
+00:35:21.910 --> 00:35:25.790
+is write out gradient descent
+for multiple linear regression.
+
+00:35:29.990 --> 00:35:33.130
+So instead of using x as my
+variable here, I'm going to use
+
+00:35:33.130 --> 00:35:38.380
+w because the thing I am trying
+to guess is w star.
+
+00:35:38.830 --> 00:35:43.730
+I'll say w at time step t plus 1
+is equal to w at time step t
+
+00:35:43.730 --> 00:35:47.370
+minus the gradient I found on
+the previous slide.
+
+00:35:47.370 --> 00:35:53.370
+So 2 over n times x transpose x
+w,
+
+00:35:53.510 --> 00:35:59.410
+but w at time step t, that is.
+minus x transpose y,
+
+00:35:59.410 --> 00:36:00.410
+OK?
+
+00:36:00.590 --> 00:36:03.050
+So given an initial guess
+
+00:36:03.050 --> 00:36:08.990
+and that
+
+00:36:08.990 --> 00:36:09.930
+multiplier,
+
+00:36:09.930 --> 00:36:12.990
+my learning rate slash step
+size,
+
+00:36:12.990 --> 00:36:18.290
+we can use gradient descent to
+
+00:36:18.290 --> 00:36:21.330
+find w star.
+
+00:36:23.350 --> 00:36:27.090
+And let's visualize what happens
+when you do this.
+
+00:36:27.090 --> 00:36:32.340
+First, let me show you the cool
+visual picture.
+
+00:36:33.050 --> 00:36:37.550
+What I've drawn here is gradient
+descent,
+
+00:36:38.390 --> 00:36:43.890
+where I start off with my w
+vector, my initial guess, being
+
+00:36:43.890 --> 00:36:46.930
+the 0 vector, 0, 0.
+
+00:36:46.930 --> 00:36:50.570
+But the reason this is cool is
+because there are several graphs
+
+00:36:50.570 --> 00:36:52.030
+we can draw here,
+
+00:36:52.030 --> 00:36:57.830
+one of which is drawing the line
+with a slope of
+
+00:36:57.830 --> 00:37:01.470
+w0 and an interest, sorry, a
+slope of w1
+
+00:37:01.470 --> 00:37:04.950
+and an intercept of w0.
+And as gradient descent runs,
+
+00:37:04.950 --> 00:37:08.290
+all we are doing is we're
+updating our guesses for the
+
+00:37:08.290 --> 00:37:09.890
+best slope and intercept,
+
+00:37:09.890 --> 00:37:12.890
+in this case, where we are doing
+simple linear regression, where
+
+00:37:12.890 --> 00:37:14.450
+we have just one feature.
+
+00:37:14.450 --> 00:37:18.590
+So running gradient descent
+corresponds to finding a line
+
+00:37:18.590 --> 00:37:21.750
+that best fits this data.
+Again, you don't need to do
+
+00:37:21.750 --> 00:37:23.710
+gradient descent here.
+We have a formula that tells us
+
+00:37:23.710 --> 00:37:26.370
+the best intercepting slope, but
+you still could use gradient
+
+00:37:26.370 --> 00:37:28.190
+descent.
+And I think it's useful to
+
+00:37:28.190 --> 00:37:30.270
+visualize what happens here.
+
+00:37:30.270 --> 00:37:33.730
+So as we do gradient descent,
+
+00:37:33.730 --> 00:37:39.710
+the slope and intercept of this
+line update in a
+
+00:37:39.710 --> 00:37:44.690
+way that brings this line closer
+and closer to the true best
+
+00:37:44.690 --> 00:37:47.770
+line.
+So this is the graph of the
+
+00:37:47.770 --> 00:37:49.390
+original data set
+
+00:37:49.390 --> 00:37:52.990
+and the line on it as we run
+gradient descent.
+
+00:37:52.990 --> 00:37:54.850
+The sort of parallel graph,
+
+00:37:54.850 --> 00:37:56.550
+and I'll have to zoom out here,
+
+00:37:56.550 --> 00:37:59.990
+is the one where I've drawn out
+
+00:37:59.990 --> 00:38:04.270
+the mean squared error of the
+corresponding line.
+
+00:38:04.270 --> 00:38:10.250
+And what I'm seeing here is that
+as I increase my number of
+
+00:38:10.250 --> 00:38:11.250
+iterations,
+
+00:38:11.970 --> 00:38:15.570
+that graph Goes down and down
+and down which is what we would
+
+00:38:15.570 --> 00:38:19.090
+expect it to do because we are
+minimizing mean squared error
+
+00:38:19.090 --> 00:38:23.330
+Now a graph I haven't drawn here
+But I could is the graph of the
+
+00:38:23.330 --> 00:38:26.290
+function that we are minimizing
+the graph of mean squared error
+
+00:38:26.290 --> 00:38:31.270
+itself Where one axis is w
+naught one axis is w1 and one
+
+00:38:31.270 --> 00:38:33.350
+axis is the mean squared error
+That is not one of the graphs
+
+00:38:33.350 --> 00:38:35.600
+I've drawn here
+
+00:38:35.790 --> 00:38:39.210
+Okay, and part of why I haven't
+drawn it here is because in
+
+00:38:39.210 --> 00:38:42.070
+general for multiple linear
+regression you can't really draw
+
+00:38:42.070 --> 00:38:42.990
+that
+
+00:38:42.990 --> 00:38:45.230
+Because for simple linear
+regression, that's a graph in
+
+00:38:45.230 --> 00:38:46.710
+three dimensions.
+
+00:38:46.710 --> 00:38:49.630
+Beyond simple linear regression,
+that's a graph in four or five
+
+00:38:49.630 --> 00:38:51.470
+or six or some other number of
+dimensions.
+
+00:38:51.470 --> 00:38:54.130
+You can't draw that.
+
+00:38:54.130 --> 00:38:57.290
+But this gives us a nice way of
+interpreting gradient descent.
+
+00:38:57.290 --> 00:39:03.110
+It's a way of getting optimal
+parameters that allow our model
+
+00:39:03.110 --> 00:39:06.970
+to more tightly fit to the data.
+
+00:39:06.970 --> 00:39:12.970
+And you can see most of the work
+is done here at the start.
+
+00:39:13.010 --> 00:39:15.890
+And after the first, you know,
+look at the iteration count at
+
+00:39:15.890 --> 00:39:17.270
+the bottom.
+We had to run this, you know,
+
+00:39:17.270 --> 00:39:19.910
+20,000 times.
+That may mean we just chose a
+
+00:39:19.910 --> 00:39:23.090
+really small learning rate, and
+while a larger learning rate
+
+00:39:23.090 --> 00:39:24.650
+could have done the job,
+
+00:39:24.650 --> 00:39:27.790
+you know, this line is not
+changing by the same amount
+
+00:39:27.790 --> 00:39:28.830
+every time.
+
+00:39:28.830 --> 00:39:31.850
+The first 10,000 or so
+iterations change the line quite
+
+00:39:31.850 --> 00:39:32.550
+a bit,
+
+00:39:32.550 --> 00:39:35.330
+and then afterwards it doesn't
+really change very much,
+
+00:39:35.330 --> 00:39:38.930
+okay? And what's interesting to
+look at,
+
+00:39:38.930 --> 00:39:42.680
+if I start up here,
+
+00:39:43.110 --> 00:39:47.610
+is what happens to these
+numerical values as I run my
+
+00:39:47.610 --> 00:39:49.110
+gradient descent.
+
+00:39:49.210 --> 00:39:53.710
+I want to highlight some of
+these.
+
+00:39:56.130 --> 00:39:59.880
+There are several things I'm
+printing out here.
+
+00:40:02.150 --> 00:40:06.650
+Let's look for a pattern here.
+here in this last column.
+
+00:40:07.250 --> 00:40:10.090
+What is happening to the numbers
+in this last column, and what do
+
+00:40:10.090 --> 00:40:11.590
+they mean?
+
+00:40:15.210 --> 00:40:20.460
+What am I printing out in the
+last column?
+
+00:40:25.990 --> 00:40:28.130
+What's happening in the last
+column?
+
+00:40:28.130 --> 00:40:29.130
+Yeah?
+
+00:40:29.230 --> 00:40:32.930
+The gradient is getting smaller
+and closer to 0.
+
+00:40:32.930 --> 00:40:35.970
+Good.
+So here, the gradient vector is
+
+00:40:35.970 --> 00:40:40.250
+a vector itself in R2, because
+there are two parameters to this
+
+00:40:40.250 --> 00:40:42.590
+model, an intercept and slope.
+
+00:40:42.590 --> 00:40:47.010
+So the parameter vector is in
+R2, and so the gradient vector
+
+00:40:47.010 --> 00:40:48.690
+is also in R2.
+
+00:40:48.690 --> 00:40:53.970
+And the gradient vector is
+getting closer and closer
+
+00:40:55.430 --> 00:40:56.790
+to the zero vector.
+
+00:40:56.790 --> 00:40:58.730
+And here, what I'm printing out
+is not the gradient vector
+
+00:40:58.730 --> 00:41:01.290
+itself, but the length of the
+gradient vector.
+
+00:41:01.290 --> 00:41:02.350
+So the,
+
+00:41:02.350 --> 00:41:06.010
+and I should draw it like this,
+
+00:41:06.010 --> 00:41:08.810
+the length of the gradient
+vector
+
+00:41:08.810 --> 00:41:10.570
+is approaching 0,
+
+00:41:10.570 --> 00:41:12.570
+which is what we'd expect,
+right? Because our goal here is
+
+00:41:12.570 --> 00:41:15.530
+to minimize mean squared error.
+
+00:41:15.530 --> 00:41:18.530
+What's another pattern we
+notice?
+
+00:41:19.510 --> 00:41:21.310
+These mean squared error
+numbers, they're not approaching
+
+00:41:21.310 --> 00:41:22.310
+0,
+
+00:41:22.650 --> 00:41:24.730
+but it seems like they are
+approaching something, like
+
+00:41:24.730 --> 00:41:27.430
+they're changing a lot up here,
+
+00:41:27.430 --> 00:41:29.010
+and down here, they're not
+changing as much.
+
+00:41:29.010 --> 00:41:30.770
+So what's happening there?
+
+00:41:30.770 --> 00:41:33.770
+What are these approaching?
+
+00:41:40.730 --> 00:41:41.690
+Yeah?
+
+00:41:41.690 --> 00:41:44.370
+Looks like you're approaching
+the minimum.
+
+00:41:44.370 --> 00:41:45.370
+Good.
+
+00:41:45.850 --> 00:41:46.730
+Good.
+
+00:41:46.730 --> 00:41:49.490
+The mean squared error values
+are approaching
+
+00:41:49.490 --> 00:41:54.810
+the theoretical
+
+00:41:54.810 --> 00:41:57.350
+minimum.
+
+00:42:00.570 --> 00:42:04.330
+And again, in this problem,
+where all we are doing is simple
+
+00:42:04.330 --> 00:42:05.510
+linear regression,
+
+00:42:05.510 --> 00:42:09.270
+we could solve for the
+minimizer,
+
+00:42:09.490 --> 00:42:12.010
+or sorry, the mean squared error
+that is minimal, right? Because
+
+00:42:12.010 --> 00:42:14.730
+we could just find what the best
+slope is, what the best
+
+00:42:14.730 --> 00:42:15.830
+intercept is,
+
+00:42:15.830 --> 00:42:18.810
+plug those back in into the mean
+squared error function, and it
+
+00:42:18.810 --> 00:42:21.510
+would tell us the lowest
+possible mean squared error,
+
+00:42:21.510 --> 00:42:23.510
+and it would be 97 point
+something.
+
+00:42:23.510 --> 00:42:25.010
+All right.
+
+00:42:25.770 --> 00:42:30.430
+And then finally, what's
+happening on the far left?
+
+00:42:35.210 --> 00:42:37.050
+Here I'm looking at a vector,
+
+00:42:37.050 --> 00:42:41.850
+which is my guess for the
+parameter vector that minimizes
+
+00:42:41.850 --> 00:42:42.830
+mean squared error.
+
+00:42:42.830 --> 00:42:45.830
+What are those approaching?
+
+00:42:47.510 --> 00:42:49.630
+Again, at the start,
+
+00:42:49.630 --> 00:42:51.190
+they're changing by quite a bit.
+
+00:42:51.190 --> 00:42:54.810
+We start off with a zero vector,
+which is nowhere near the
+
+00:42:54.810 --> 00:42:58.070
+optimal parameter vector,
+because the optimal intercept is
+
+00:42:58.070 --> 00:42:59.830
+not 0 and the optimal slope is
+not 0.
+
+00:42:59.830 --> 00:43:01.530
+They're quite different.
+
+00:43:01.530 --> 00:43:03.030
+But gradually,
+
+00:43:03.150 --> 00:43:04.650
+they learn.
+
+00:43:05.370 --> 00:43:07.870
+And what have they approached?
+
+00:43:07.870 --> 00:43:08.650
+Yeah?
+
+00:43:08.650 --> 00:43:11.850
+When they approach w0 and w1,
+like,
+
+00:43:11.850 --> 00:43:14.490
+of our data.
+
+00:43:14.730 --> 00:43:15.310
+Yeah,
+
+00:43:15.310 --> 00:43:20.590
+these approach the theoretical
+minimizers or the
+
+00:43:20.590 --> 00:43:23.370
+minimizers that we already know,
+
+00:43:23.370 --> 00:43:27.870
+for the best slope and best
+intercept.
+
+00:43:28.030 --> 00:43:30.710
+Again, this is not a situation
+where we needed gradient
+
+00:43:30.710 --> 00:43:31.370
+descent.
+
+00:43:31.370 --> 00:43:35.870
+We knew what these values would
+converge to.
+
+00:43:41.710 --> 00:43:44.210
+But it's still useful to run
+gradient descent on this at
+
+00:43:44.210 --> 00:43:47.550
+least once, so that we
+understand how these different
+
+00:43:47.550 --> 00:43:48.950
+quantities evolve,
+
+00:43:48.950 --> 00:43:49.950
+okay?
+
+00:43:49.970 --> 00:43:53.150
+So the kind of thing you're
+gonna do in the next homework,
+
+00:43:53.150 --> 00:43:55.950
+homework 9, which will be due
+after the midterm, is something
+
+00:43:55.950 --> 00:44:00.370
+exactly like this, but for a
+more complicated
+
+00:44:00.370 --> 00:44:04.010
+loss function, which prevents
+you from being able to
+
+00:44:04.790 --> 00:44:07.910
+find a formula for W star.
+So you'll be forced to do
+
+00:44:07.910 --> 00:44:11.330
+gradient descent and print out
+metrics like this to make sure
+
+00:44:11.330 --> 00:44:14.910
+that you chose your learning
+rate accordingly and things are
+
+00:44:14.910 --> 00:44:16.630
+actually convergent.
+What I mean by that is,
+
+00:44:16.910 --> 00:44:20.370
+if you chose a learning rate
+that was too big,
+
+00:44:20.370 --> 00:44:23.210
+something you might see here is
+that these mean squared error
+
+00:44:23.210 --> 00:44:26.070
+values or your average loss
+values, if you're not using
+
+00:44:26.070 --> 00:44:27.010
+squared loss,
+
+00:44:27.010 --> 00:44:31.150
+these values may not be strictly
+decreasing.
+
+00:44:31.150 --> 00:44:36.670
+If you see that they decrease
+for a bit and then start
+
+00:44:36.670 --> 00:44:37.670
+increasing,
+
+00:44:38.130 --> 00:44:40.710
+well that would mean in the bowl
+that you're trying to minimize,
+
+00:44:40.710 --> 00:44:43.970
+you're not strictly going to the
+bottom.
+
+00:44:43.970 --> 00:44:45.730
+You may have picked a learning
+rate that's too big and you
+
+00:44:45.730 --> 00:44:48.490
+start bouncing around like those
+earlier examples we saw.
+
+00:44:48.490 --> 00:44:52.050
+Similarly, if these values, that
+is the norm of the gradient
+
+00:44:52.050 --> 00:44:54.330
+vector, if that's not getting
+closer and closer to zero, then
+
+00:44:54.330 --> 00:44:56.290
+you also may not be converging.
+
+00:44:56.290 --> 00:44:57.710
+So just from this,
+
+00:44:57.710 --> 00:45:01.590
+you can tell if gradient descent
+is running properly or not.
+
+00:45:01.590 --> 00:45:05.590
+You should expect the value of
+the function you're minimizing
+
+00:45:05.590 --> 00:45:09.050
+to be decreasing and decreasing
+and the norm of the gradient
+
+00:45:09.050 --> 00:45:11.750
+vector to be decreasing to zero.
+
+00:45:11.750 --> 00:45:12.630
+There's a question?
+
+00:45:12.630 --> 00:45:14.410
+I was just going to ask if
+you're going to put the in-class
+
+00:45:14.410 --> 00:45:15.970
+notes on the website.
+
+00:45:15.970 --> 00:45:19.030
+I thought I uploaded that did
+have they not appeared reload
+
+00:45:19.030 --> 00:45:22.570
+the page if they're not there.
+I don't see it just as readings
+
+00:45:22.570 --> 00:45:24.370
+Okay.
+Oh when we stop for attendance,
+
+00:45:24.450 --> 00:45:26.700
+I'll fix that
+
+00:45:27.370 --> 00:45:30.450
+Okay, so what questions do we
+have with all of the numbers on
+
+00:45:30.450 --> 00:45:34.510
+the page here What I want you to
+understand is sort of why we're
+
+00:45:34.510 --> 00:45:36.910
+seeing one pattern for
+
+00:45:36.910 --> 00:45:40.190
+The vectors W another pattern
+for the mean squared errors and
+
+00:45:40.190 --> 00:45:43.030
+another pattern for the norm of
+the gradient vector I want us to
+
+00:45:43.030 --> 00:45:45.630
+understand where all those
+patterns are coming from
+
+00:45:45.630 --> 00:45:49.380
+What questions do we have?
+
+00:45:51.410 --> 00:45:52.910
+Feel OK?
+
+00:45:53.150 --> 00:45:54.990
+All right, let's take a short
+break for attendance and I'll
+
+00:45:54.990 --> 00:45:59.310
+fix the form as well.
+
+00:46:01.830 --> 00:46:05.580
+Let's come back at 11.19.
+
+00:46:26.070 --> 00:46:29.820
+So, The 281 percent here
+
+00:46:34.650 --> 00:46:39.350
+No one's actually here
+
+00:46:53.570 --> 00:46:58.190
+I swear to God geeks set it up
+but now I can't find the like
+
+00:46:58.190 --> 00:47:01.250
+email because someone sent it to
+me because it got sent to the
+
+00:47:01.250 --> 00:47:02.250
+wolves.
+
+00:47:05.490 --> 00:47:07.970
+Wasn't there like a, I think
+there's a homework question or
+
+00:47:07.970 --> 00:47:09.590
+something that was like
+
+00:47:09.590 --> 00:47:13.340
+Compute the first two gradients.
+
+00:47:13.370 --> 00:47:15.370
+It may even drink lab.
+
+00:47:15.370 --> 00:47:16.350
+We're doing it once,
+
+00:47:16.350 --> 00:47:19.050
+so it's not fun.
+
+00:47:19.050 --> 00:47:20.830
+Just compute the gradients,
+
+00:47:20.830 --> 00:47:23.050
+and then you just find the
+gradient values.
+
+00:47:23.050 --> 00:47:25.310
+OK, for some reason, the GitHub
+pages thing that I used to
+
+00:47:25.310 --> 00:47:26.730
+publish the website is error.
+
+00:47:26.730 --> 00:47:32.730
+So if you go to this short URL,
+you can find that.
+
+00:47:53.290 --> 00:47:56.270
+I feel like all the events I
+want to go to for Geeks are
+
+00:47:56.270 --> 00:47:58.930
+always on me, right, when I
+like, absolutely cannot go
+
+00:47:58.930 --> 00:48:00.430
+through that.
+
+00:48:00.450 --> 00:48:03.450
+It's called the Atlantic.
+
+00:48:06.870 --> 00:48:09.870
+It's like, what's that?
+
+00:48:11.390 --> 00:48:15.140
+You don't understand how it's
+going to be here.
+
+00:48:16.070 --> 00:48:18.970
+You understand it's going to be
+here, actually.
+
+00:48:18.970 --> 00:48:20.650
+It's going to be like,
+
+00:48:20.650 --> 00:48:22.290
+a raising function,
+
+00:48:22.290 --> 00:48:25.290
+a weird, I think,
+
+00:48:25.930 --> 00:48:28.180
+it's just conjecture-based.
+
+00:48:31.910 --> 00:48:35.510
+I think I had exams the day
+after, because I'm going to be
+
+00:48:35.510 --> 00:48:37.150
+one of them at 12,
+
+00:48:37.150 --> 00:48:38.430
+so I'm pretty sure I'm going to
+be there.
+
+00:48:38.430 --> 00:48:42.030
+One time somebody came in the
+honors seminar after the 445
+
+00:48:42.030 --> 00:48:43.030
+exam,
+
+00:48:43.650 --> 00:48:47.210
+and it looked like they came
+back from World War I.
+
+00:48:47.210 --> 00:48:48.630
+Like they were, you know,
+
+00:48:48.630 --> 00:48:50.490
+like, you ever hear these
+accounts of shell shock, where
+
+00:48:50.490 --> 00:48:52.910
+you look at someone that's
+looking through you? Sixteen.
+
+00:48:52.910 --> 00:48:54.070
+That's what it was like,
+
+00:48:54.070 --> 00:48:54.850
+and I'm like,
+
+00:48:54.850 --> 00:48:58.170
+I don't think you need it
+anymore.
+
+00:48:58.170 --> 00:48:59.670
+Oh, yes.
+I knew it would work.
+
+00:49:01.030 --> 00:49:02.030
+That's true.
+
+00:49:02.030 --> 00:49:02.990
+Yeah,
+
+00:49:02.990 --> 00:49:03.650
+right.
+
+00:49:03.650 --> 00:49:04.230
+Wow.
+
+00:49:04.230 --> 00:49:06.090
+That makes it worse.
+It's way less than that.
+
+00:49:06.090 --> 00:49:06.870
+All right.
+
+00:49:06.870 --> 00:49:08.150
+Everyone checked in.
+
+00:49:08.150 --> 00:49:11.030
+Some sort of statistics for you.
+Some sort of exams or something
+
+00:49:11.030 --> 00:49:12.530
+like that.
+Let's see here.
+
+00:49:14.330 --> 00:49:16.550
+All right.
+I'm thinking that probably it's
+
+00:49:16.550 --> 00:49:17.770
+just like when it closes,
+
+00:49:17.770 --> 00:49:19.250
+but it doesn't close until like
+January.
+
+00:49:19.250 --> 00:49:21.030
+So.
+I think it's a ruling
+
+00:49:21.030 --> 00:49:22.030
+application.
+
+00:49:23.350 --> 00:49:28.210
+One of the issues we observed
+when looking at that
+
+00:49:28.210 --> 00:49:32.190
+more complex vector to scalar
+example, which had local
+
+00:49:32.190 --> 00:49:33.950
+minimums and a global minimum,
+
+00:49:33.950 --> 00:49:36.850
+is that depending on our initial
+guess,
+
+00:49:36.850 --> 00:49:39.850
+gradient descent might get
+trapped in a local minimum.
+
+00:49:39.890 --> 00:49:42.410
+And in the attendance form
+someone mentioned, how do you
+
+00:49:42.410 --> 00:49:44.630
+know whether that's going to
+happen or not?
+
+00:49:44.630 --> 00:49:46.050
+In practice,
+
+00:49:46.050 --> 00:49:49.350
+you do a lot of trial and error.
+Okay, because you have to
+
+00:49:49.350 --> 00:49:53.110
+imagine we're dealing with
+functions that have millions or
+
+00:49:53.110 --> 00:49:56.110
+billions of input parameters
+
+00:49:56.210 --> 00:49:58.730
+That you of course can't
+visualize right? So you don't
+
+00:49:58.730 --> 00:50:01.790
+know for sure where gradient
+descent has converged and that's
+
+00:50:01.790 --> 00:50:02.790
+why
+
+00:50:03.990 --> 00:50:06.390
+Printing out metrics like these
+are important.
+
+00:50:06.390 --> 00:50:09.990
+Okay, you could imagine you
+could restart gradient descent
+
+00:50:09.990 --> 00:50:14.110
+with Ten different initial
+guesses and ten different step
+
+00:50:14.110 --> 00:50:18.310
+sizes for each and run gradient
+descent for you know some amount
+
+00:50:18.310 --> 00:50:20.650
+of time with each combination.
+
+00:50:20.650 --> 00:50:24.170
+And then choose the combination
+of initial guess and learning
+
+00:50:24.170 --> 00:50:28.590
+rate that led to the lowest mean
+squared error among all of
+
+00:50:28.590 --> 00:50:29.030
+those.
+
+00:50:29.030 --> 00:50:32.710
+That's something you could try,
+for example.
+
+00:50:32.710 --> 00:50:35.170
+And in practice and in future
+classes, you will learn about
+
+00:50:35.170 --> 00:50:38.850
+more sophisticated versions of
+gradient descent that can get
+
+00:50:38.850 --> 00:50:41.570
+around the fact that you might
+get trapped in a local minimum.
+
+00:50:41.570 --> 00:50:43.800
+One idea that I can tell you
+about briefly
+
+00:50:43.800 --> 00:50:45.310
+is called momentum,
+
+00:50:45.310 --> 00:50:48.450
+which in addition to using the
+gradient, You can use how
+
+00:50:48.450 --> 00:50:50.550
+quickly the gradient has been
+changing.
+
+00:50:50.550 --> 00:50:55.170
+So like a second order rate of
+change sort of like a
+
+00:50:55.170 --> 00:50:57.890
+second derivative the extension
+to that when you're dealing with
+
+00:50:57.890 --> 00:51:00.490
+vector to scalar functions and
+the like mental model to have
+
+00:51:00.490 --> 00:51:04.570
+for this is Imagine you're a
+ball rolling if you have some
+
+00:51:04.570 --> 00:51:06.030
+momentum when you come here,
+
+00:51:06.030 --> 00:51:09.570
+you may still roll out and then
+
+00:51:09.570 --> 00:51:14.070
+Find the true global minimum
+okay, you can imagine like, you
+
+00:51:14.070 --> 00:51:16.590
+know, if there's a really small
+local minimum and you like drop
+
+00:51:16.590 --> 00:51:17.050
+a
+
+00:51:17.050 --> 00:51:20.350
+You know marble from really high
+it may still keep rolling and
+
+00:51:20.350 --> 00:51:23.070
+fall out until it gets into the
+true deeper minimum That's like
+
+00:51:23.070 --> 00:51:25.490
+the kind of extension to
+gradient descent.
+
+00:51:25.490 --> 00:51:29.510
+You may learn about in a future
+class Okay, but for now what I
+
+00:51:29.510 --> 00:51:33.350
+want us to think about are what
+types of functions are well
+
+00:51:33.350 --> 00:51:36.950
+behaved That is what types of
+functions
+
+00:51:36.950 --> 00:51:40.770
+don't Have these local minimums
+because if there is no local
+
+00:51:40.770 --> 00:51:43.990
+minimum to get trapped in then
+if gradient descent converges
+
+00:51:43.990 --> 00:51:47.650
+it'll converge in the true
+global minimum,
+
+00:51:47.650 --> 00:51:48.650
+okay?
+
+00:51:48.810 --> 00:51:53.410
+And so let's look at a simple
+
+00:51:53.410 --> 00:51:54.910
+scalar-to-scalar example.
+
+00:51:56.250 --> 00:52:00.750
+This function does have a local
+minimum, which we don't like,
+
+00:52:02.270 --> 00:52:05.390
+and so gradient descent here
+
+00:52:05.390 --> 00:52:08.310
+may converge in the local
+minimizer, because from its
+
+00:52:08.310 --> 00:52:10.250
+perspective, remember, it
+doesn't have eyes, is it? It
+
+00:52:10.250 --> 00:52:11.350
+doesn't know that it got
+trapped.
+
+00:52:11.350 --> 00:52:13.290
+If you zoom in here,
+
+00:52:13.290 --> 00:52:15.910
+It looks like we've minimized
+the function.
+
+00:52:15.910 --> 00:52:19.750
+The derivative is close to zero.
+
+00:52:19.750 --> 00:52:22.750
+Is this function convex?
+
+00:52:27.630 --> 00:52:30.630
+Is this function convex?
+
+00:52:34.590 --> 00:52:37.710
+And what did it mean for a
+function to be convex? is what
+
+00:52:37.710 --> 00:52:39.960
+I'm really asking.
+
+00:52:46.510 --> 00:52:50.260
+Is this function convex? And
+what is a convex function?
+
+00:52:58.570 --> 00:53:01.010
+What do we think?
+
+00:53:01.010 --> 00:53:05.190
+What do you know about convex
+functions from Calc 1?
+
+00:53:05.190 --> 00:53:06.250
+What do you know?
+
+00:53:06.250 --> 00:53:10.350
+Yeah? Isn't like convex is like
+a you and concave is like good.
+
+00:53:10.350 --> 00:53:12.350
+Yeah good Your intuition is
+correct and that you should
+
+00:53:12.350 --> 00:53:15.070
+think of a convex function as
+one that is like bowl shaped
+
+00:53:15.070 --> 00:53:16.570
+upwards Okay,
+
+00:53:17.170 --> 00:53:19.550
+so is this function overall
+convex?
+
+00:53:19.550 --> 00:53:23.230
+No, it's convex in some
+intervals and it's concave in
+
+00:53:23.230 --> 00:53:26.850
+some intervals Okay in this
+region over here.
+
+00:53:26.850 --> 00:53:30.490
+It's convex because it looks
+like it's happy in this region
+
+00:53:30.490 --> 00:53:31.990
+over here
+
+00:53:33.290 --> 00:53:34.790
+It's concave
+
+00:53:35.270 --> 00:53:37.150
+And over here,
+
+00:53:37.150 --> 00:53:39.970
+it's back to being convex.
+
+00:53:39.970 --> 00:53:41.470
+So overall,
+
+00:53:42.590 --> 00:53:46.710
+it's not convex,
+
+00:53:47.750 --> 00:53:53.530
+convex in some intervals.
+
+00:53:56.070 --> 00:54:00.270
+Now, if we had a function that
+was convex across the entirety
+
+00:54:00.270 --> 00:54:02.330
+of its domain, in,
+
+00:54:02.330 --> 00:54:06.080
+then the entire function would
+roughly look like one bowl.
+
+00:54:06.610 --> 00:54:09.670
+And that one bowl would have one
+minimizer.
+
+00:54:09.670 --> 00:54:12.930
+The issue seems to be that this
+function is made up of different
+
+00:54:12.930 --> 00:54:14.430
+convex intervals,
+
+00:54:14.550 --> 00:54:17.750
+each of which have their own
+minimizer.
+
+00:54:17.750 --> 00:54:20.930
+And so there are multiple local
+minimizers,
+
+00:54:20.930 --> 00:54:22.430
+roughly speaking.
+
+00:54:23.630 --> 00:54:26.750
+And so ideally, our function is
+just one big bowl.
+
+00:54:26.750 --> 00:54:31.250
+And minimizing it will not lead
+us to a trap.
+
+00:54:32.570 --> 00:54:35.570
+Now the question is, how do we
+formally define whether a
+
+00:54:35.570 --> 00:54:37.820
+function is convex?
+
+00:54:41.830 --> 00:54:42.830
+The thing is,
+
+00:54:42.830 --> 00:54:46.670
+the sort of definitions of
+convexity that you've seen
+
+00:54:46.670 --> 00:54:50.290
+before involve a second
+derivative test.
+
+00:54:50.930 --> 00:54:52.870
+Right, if you remember from calc
+one,
+
+00:54:52.870 --> 00:54:56.550
+when you were asked to minimize
+or maximize as a function or
+
+00:54:56.550 --> 00:55:00.190
+just to find all of its extrema,
+what you would do is you would
+
+00:55:00.190 --> 00:55:01.470
+take the derivative,
+
+00:55:01.470 --> 00:55:04.830
+set that equal to 0, and solve.
+
+00:55:04.830 --> 00:55:07.850
+And then after you found the
+derivative or points where the
+
+00:55:07.850 --> 00:55:09.030
+derivative was 0,
+
+00:55:09.030 --> 00:55:11.150
+you would find the second
+derivative at each of those
+
+00:55:11.150 --> 00:55:12.150
+points.
+
+00:55:12.250 --> 00:55:15.970
+And the kind of thing you
+learned to do was say if the
+
+00:55:15.970 --> 00:55:18.970
+second derivative was positive,
+
+00:55:19.590 --> 00:55:22.230
+then it meant the function was
+curving upwards.
+
+00:55:22.230 --> 00:55:24.190
+So where you've landed is a
+minimizer.
+
+00:55:24.190 --> 00:55:27.930
+And if the second derivative was
+negative then the function was
+
+00:55:27.930 --> 00:55:30.530
+curving downwards and so where
+you've landed is a maximizer
+
+00:55:30.530 --> 00:55:33.170
+Does that sound kind of
+familiar?
+
+00:55:33.170 --> 00:55:37.330
+Okay, a Second derivative test
+in our world now is a little
+
+00:55:37.330 --> 00:55:40.310
+more complicated because you
+know in this example for this
+
+00:55:40.310 --> 00:55:42.290
+function that I've drawn In
+black sure, you could find a
+
+00:55:42.290 --> 00:55:43.470
+second derivative
+
+00:55:43.470 --> 00:55:45.950
+But the types of functions we
+really care about are these
+
+00:55:45.950 --> 00:55:49.050
+vector to scalar functions where
+there's not just one input
+
+00:55:49.050 --> 00:55:52.850
+variable But there are D or D
+plus one input variables
+
+00:55:52.850 --> 00:55:56.270
+So there's not just one second
+derivative either.
+
+00:55:56.270 --> 00:55:59.430
+There's actually a matrix of
+second derivatives, and that's
+
+00:55:59.430 --> 00:56:00.730
+called the Hessian.
+
+00:56:00.730 --> 00:56:03.390
+And if you look at chapter 8.5
+of the notes,
+
+00:56:03.390 --> 00:56:04.850
+we talk a little bit more about
+that.
+
+00:56:04.850 --> 00:56:07.570
+This Hessian idea will not be on
+the midterm.
+
+00:56:07.570 --> 00:56:11.010
+But this general idea of what
+we're building towards will be,
+
+00:56:11.010 --> 00:56:11.830
+okay?
+
+00:56:11.830 --> 00:56:14.770
+What I'm getting at is it would
+be nice if we had a definition
+
+00:56:14.770 --> 00:56:19.070
+of convexity that didn't require
+you to know anything about a
+
+00:56:19.070 --> 00:56:21.030
+derivative or second derivative.
+
+00:56:21.030 --> 00:56:23.110
+and the reason that would also
+be nice is because it would
+
+00:56:23.110 --> 00:56:29.090
+extend to functions like this
+which is
+
+00:56:29.090 --> 00:56:32.840
+scalar to scalar but isn't
+differentiable everywhere.
+
+00:56:33.010 --> 00:56:36.530
+And this is also bowl shaped in
+some sense.
+
+00:56:36.530 --> 00:56:38.590
+It would be nice to have a
+definition of convexity that
+
+00:56:38.590 --> 00:56:40.770
+applies to all of these cases,
+
+00:56:40.770 --> 00:56:44.370
+doesn't matter if the function
+is differentiable or not.
+
+00:56:44.370 --> 00:56:47.430
+And what is that definition
+going to be?
+
+00:56:47.430 --> 00:56:49.030
+Here's the idea.
+
+00:56:49.030 --> 00:56:53.530
+I'll say a function is convex,
+
+00:56:54.890 --> 00:56:57.290
+actually,
+
+00:56:58.030 --> 00:57:02.590
+I want you to think about it.
+
+00:57:02.590 --> 00:57:05.330
+I want a definition of
+convexity,
+
+00:57:05.330 --> 00:57:08.530
+we can explain it with just this
+function,
+
+00:57:08.530 --> 00:57:12.310
+that has nothing to do with
+derivatives.
+
+00:57:12.310 --> 00:57:15.410
+But it has to be more precise
+than it looks like a bowl.
+
+00:57:15.410 --> 00:57:21.170
+Like it needs to be a formula I
+can write down,
+
+00:57:21.170 --> 00:57:25.790
+as it should be like some sort
+of condition,
+
+00:57:25.790 --> 00:57:30.290
+but it shouldn't relate to the
+existence of a derivative.
+
+00:57:30.950 --> 00:57:33.670
+Discuss for maybe 30 seconds
+with the people near you.
+
+00:57:33.670 --> 00:57:35.830
+Can you think of a condition
+that maybe we can write down
+
+00:57:35.830 --> 00:57:39.310
+that doesn't have anything to do
+with derivatives that explains
+
+00:57:39.310 --> 00:57:42.950
+why this function isn't convex?
+
+00:57:42.950 --> 00:57:44.390
+And here's the hint I'll give
+you.
+
+00:57:44.390 --> 00:57:49.810
+Think in terms of lines or line
+segments discuss for a little
+
+00:57:49.810 --> 00:57:50.810
+bit
+
+00:58:14.390 --> 00:58:17.390
+and it's entirely concave.
+
+00:58:20.490 --> 00:58:22.330
+So, I'm trying to remember,
+
+00:58:22.330 --> 00:58:25.330
+I didn't watch the video for
+this chapter, but I'm just gonna
+
+00:58:25.330 --> 00:58:26.750
+show you the notes.
+
+00:58:26.750 --> 00:58:31.630
+Something to the fact of more
+than one in these values being
+
+00:58:31.630 --> 00:58:33.880
+above this thing.
+
+00:58:34.770 --> 00:58:37.130
+But I don't know how to put that
+as like,
+
+00:58:37.130 --> 00:58:38.630
+in math.
+
+00:58:40.050 --> 00:58:43.230
+But like, if this is concave, If
+this is like here,
+
+00:58:43.230 --> 00:58:45.850
+this is below the line.
+But you're saying this is always
+
+00:58:45.850 --> 00:58:47.810
+going to be above the worst
+line.
+
+00:58:47.810 --> 00:58:48.010
+OK,
+
+00:58:48.010 --> 00:58:50.260
+but it's convex.
+Straight here.
+
+00:58:50.410 --> 00:58:51.890
+Concave and convex are messing
+me up.
+
+00:58:51.890 --> 00:58:53.310
+Because in high school, we
+called this concave.
+
+00:58:53.310 --> 00:58:55.370
+It's all at the same level.
+And in calculus, we also call
+
+00:58:55.370 --> 00:58:56.790
+this concave.
+
+00:58:56.790 --> 00:58:59.110
+I guess you're not going to get
+much information.
+
+00:58:59.110 --> 00:59:00.110
+OK.
+
+00:59:01.910 --> 00:59:03.650
+Any visual ideas?
+
+00:59:03.650 --> 00:59:07.710
+Like, what is a way that we
+could involve lines in our
+
+00:59:07.710 --> 00:59:09.960
+definition of convexity?
+
+00:59:12.030 --> 00:59:13.530
+Any guesses?
+
+00:59:14.630 --> 00:59:18.250
+The visual idea here is
+relatively easy to see.
+
+00:59:18.250 --> 00:59:20.630
+Converting it to a formula is
+more complicated, but that's
+
+00:59:20.630 --> 00:59:21.970
+what we'll do together.
+
+00:59:21.970 --> 00:59:25.050
+Visually, what did you observe?
+
+00:59:25.050 --> 00:59:25.850
+Any ideas?
+
+00:59:25.850 --> 00:59:29.090
+Yeah, go for it.
+Can you give every line cuts to
+
+00:59:29.090 --> 00:59:32.090
+the number of opportunities?
+
+00:59:34.910 --> 00:59:38.550
+So you're saying a function is
+convex if
+
+00:59:38.550 --> 00:59:45.250
+a
+
+00:59:45.250 --> 00:59:48.950
+line can't intersect the
+function more than twice, for
+
+00:59:48.950 --> 00:59:49.950
+example?
+
+00:59:51.530 --> 00:59:56.230
+Yeah, the definition couldn't be
+just two, because this only
+
+00:59:56.230 --> 00:59:59.010
+touches at once, and this
+doesn't touch it at all.
+
+00:59:59.010 --> 01:00:01.290
+So then if we wanted to
+incorporate that, we would have
+
+01:00:01.290 --> 01:00:04.990
+to include a bunch of if
+statements about where the line
+
+01:00:04.990 --> 01:00:07.750
+hits the function at all, for
+example.
+
+01:00:07.750 --> 01:00:11.570
+And I could imagine other
+functions that are actually
+
+01:00:11.570 --> 01:00:12.570
+convex.
+
+01:00:13.290 --> 01:00:15.930
+And this is a good one to
+challenge your intuitions here.
+
+01:00:15.930 --> 01:00:18.870
+f of x equals e to the x.
+This is convex, but it actually
+
+01:00:18.870 --> 01:00:21.330
+doesn't have a global minimizer.
+
+01:00:21.330 --> 01:00:23.790
+And there's lots of lines that
+only hit at once.
+
+01:00:23.790 --> 01:00:25.210
+Or even here,
+
+01:00:25.210 --> 01:00:27.030
+you could maybe hit it.
+Well,
+
+01:00:27.030 --> 01:00:29.590
+not that, but like this only
+hits it once, for example,
+
+01:00:29.590 --> 01:00:32.850
+okay? But I like the way you're
+thinking.
+
+01:00:32.850 --> 01:00:35.810
+What other ideas involving lines
+did we think of?
+
+01:00:35.810 --> 01:00:39.560
+Maybe more precisely, I should
+say line segments.
+
+01:00:40.190 --> 01:00:43.940
+There's actually a term for
+this.
+
+01:00:56.210 --> 01:00:59.350
+See if you can fill in these
+blanks.
+
+01:00:59.350 --> 01:01:03.330
+If every blank line lies blank
+or blank,
+
+01:01:03.330 --> 01:01:04.830
+the function.
+
+01:01:07.810 --> 01:01:10.870
+And remember, it shouldn't
+involve differentiability.
+
+01:01:10.870 --> 01:01:15.370
+So the answer can't be tangent
+line.
+
+01:01:15.450 --> 01:01:16.250
+Yeah?
+
+01:01:16.250 --> 01:01:19.690
+I don't know if I'm using the
+right term, but C can't line.
+
+01:01:19.690 --> 01:01:21.150
+Good.
+It was above the minimum.
+
+01:01:23.190 --> 01:01:25.990
+Secant line was the blank I was
+looking for here.
+
+01:01:25.990 --> 01:01:27.850
+Remind me, what is a secant
+line?
+
+01:01:27.850 --> 01:01:31.770
+I don't remember, but it's like
+two points.
+
+01:01:31.770 --> 01:01:33.630
+I don't remember.
+No, no, you do remember.
+
+01:01:33.630 --> 01:01:37.050
+A secant line is just when you
+connect any two points on the
+
+01:01:37.050 --> 01:01:39.430
+function and draw the line
+connecting them.
+
+01:01:39.430 --> 01:01:42.430
+You connect the dots for two
+points on the function.
+
+01:01:42.430 --> 01:01:44.970
+So let's observe what happens in
+this region where we know the
+
+01:01:44.970 --> 01:01:46.510
+function is convex.
+
+01:01:46.510 --> 01:01:48.750
+If I pick any two points here,
+
+01:01:48.750 --> 01:01:53.250
+what is true about the secant
+line?
+
+01:01:55.390 --> 01:01:58.350
+What are we seeing about all of
+these secant lines?
+
+01:01:58.350 --> 01:02:02.370
+That's not true, for example, if
+I do that.
+
+01:02:02.370 --> 01:02:04.030
+It's exclusively above the
+function.
+
+01:02:04.030 --> 01:02:05.030
+Yeah.
+
+01:02:06.370 --> 01:02:08.530
+Above the function.
+
+01:02:08.530 --> 01:02:12.550
+The reason I'm going to add on
+or above
+
+01:02:12.550 --> 01:02:17.800
+It's so that a line itself is
+also convex.
+
+01:02:18.260 --> 01:02:20.130
+So that's our idea here.
+
+01:02:20.130 --> 01:02:24.530
+A function is convex if every
+secant line lies on or above the
+
+01:02:24.530 --> 01:02:25.530
+function.
+
+01:02:26.910 --> 01:02:31.130
+Okay, and so we're gonna derive
+a complicated looking formula,
+
+01:02:31.130 --> 01:02:34.270
+but that formula is just going
+to be a conversion of this into
+
+01:02:34.270 --> 01:02:36.520
+more precise math.
+
+01:02:36.970 --> 01:02:37.890
+Sound good?
+
+01:02:37.890 --> 01:02:40.470
+That's the condition we want to
+encode
+
+01:02:40.470 --> 01:02:42.720
+in some formula.
+
+01:02:44.250 --> 01:02:45.750
+All right,
+
+01:02:46.010 --> 01:02:51.260
+so let me get us some space
+here.
+
+01:02:54.070 --> 01:02:56.690
+How do we describe this
+mathematically?
+
+01:02:56.690 --> 01:02:57.210
+Well,
+
+01:02:57.210 --> 01:03:01.970
+let me just pick two points on
+the curve.
+
+01:03:01.970 --> 01:03:07.730
+Let's call this x comma f of x.
+
+01:03:07.730 --> 01:03:13.730
+And let's call this y comma f of
+y.
+
+01:03:14.510 --> 01:03:19.570
+And let me not draw it as if
+they need to be horizontally
+
+01:03:19.570 --> 01:03:22.570
+level, they do not.
+
+01:03:27.170 --> 01:03:29.420
+What I'm saying,
+
+01:03:29.630 --> 01:03:33.770
+if I just focus on these two
+inputs,
+
+01:03:33.770 --> 01:03:35.090
+x and y,
+
+01:03:35.090 --> 01:03:40.690
+is that for any input between x
+and y,
+
+01:03:40.770 --> 01:03:45.050
+this line has to be above the
+function.
+
+01:03:45.050 --> 01:03:48.350
+Do we agree? So I'm saying,
+
+01:03:48.350 --> 01:03:50.410
+in this interval,
+
+01:03:50.410 --> 01:03:53.090
+between x and y,
+
+01:03:53.090 --> 01:03:56.910
+line has to be above function.
+
+01:03:56.910 --> 01:03:58.470
+So somewhere here,
+
+01:03:58.470 --> 01:04:04.230
+my eventual inequality is going
+to have f of something is less
+
+01:04:04.230 --> 01:04:07.980
+than or equal to line.
+
+01:04:09.630 --> 01:04:13.550
+Do you see where that's coming
+from? because I'm saying all
+
+01:04:13.550 --> 01:04:17.730
+points of this line segment are
+on or above the function.
+
+01:04:17.730 --> 01:04:21.430
+So I'm putting function on the
+smaller side of the inequality.
+
+01:04:21.430 --> 01:04:24.470
+Now the question is, what are
+those inputs?
+
+01:04:24.470 --> 01:04:27.470
+I need a way
+
+01:04:27.490 --> 01:04:29.910
+of picking all values,
+
+01:04:29.910 --> 01:04:30.770
+all inputs,
+
+01:04:30.770 --> 01:04:32.490
+between X and Y.
+
+01:04:32.490 --> 01:04:36.150
+And I want a way to like sweep
+or slide between all possible
+
+01:04:36.150 --> 01:04:38.890
+inputs from X to Y.
+
+01:04:38.890 --> 01:04:41.410
+Here's one way to think about
+this.
+
+01:04:41.410 --> 01:04:47.110
+Can you give me a way to figure
+out the number that is p%
+
+01:04:47.110 --> 01:04:52.360
+of the way from x to y?
+
+01:04:53.330 --> 01:04:58.580
+What's the number a half of the
+way from x to y?
+
+01:05:03.690 --> 01:05:07.570
+What's the number halfway from x
+to y?
+
+01:05:07.570 --> 01:05:10.010
+Yeah? x plus y over 2.
+
+01:05:10.010 --> 01:05:11.790
+It happens to be x plus y over
+2.
+
+01:05:11.790 --> 01:05:14.470
+Now, how do you find the number
+that's 60% of the way from x to
+
+01:05:14.470 --> 01:05:15.470
+y?
+
+01:05:18.070 --> 01:05:20.590
+The way you could think about it
+is you're looking for the number
+
+01:05:20.590 --> 01:05:24.760
+that starts with x and then
+takes their difference
+
+01:05:24.760 --> 01:05:28.510
+and multiplies it by what
+percentage you're asking for.
+
+01:05:30.530 --> 01:05:32.650
+If this is a half,
+
+01:05:32.650 --> 01:05:34.990
+then it reduces to x plus y over
+2.
+
+01:05:34.990 --> 01:05:36.350
+If this is 0,
+
+01:05:36.350 --> 01:05:40.490
+if p is 0, what does this reduce
+to?
+
+01:05:40.490 --> 01:05:45.910
+And if p is 1, what does this
+reduce to?
+
+01:05:45.910 --> 01:05:49.570
+If p is 1, what does this reduce
+to?
+
+01:05:49.570 --> 01:05:50.570
+Y.
+
+01:05:51.030 --> 01:05:51.690
+Okay?
+
+01:05:51.690 --> 01:05:53.290
+So this is how we sweep.
+
+01:05:53.290 --> 01:05:55.410
+Think of this as like a slider
+from x to y.
+
+01:05:55.410 --> 01:05:56.630
+If p is 0, you get x.
+
+01:05:56.630 --> 01:05:58.030
+If p is 1, you get y.
+
+01:05:58.030 --> 01:05:59.590
+If p is something in between,
+
+01:05:59.590 --> 01:06:02.710
+you get that percentage of the
+way from x to y.
+
+01:06:02.710 --> 01:06:03.710
+You agree?
+
+01:06:03.710 --> 01:06:04.590
+Okay.
+
+01:06:04.590 --> 01:06:05.190
+Now,
+
+01:06:05.190 --> 01:06:07.430
+p is not usually the variable
+that is used for this.
+
+01:06:07.430 --> 01:06:10.930
+Usually we use t now.
+This is not so new because if
+
+01:06:10.930 --> 01:06:13.570
+you think back to when we
+learned about the parametric
+
+01:06:13.570 --> 01:06:18.610
+equation of a line T was often a
+parameter we used Okay, and this
+
+01:06:18.610 --> 01:06:21.130
+seems like it's describing the
+same kind of thing a line in
+
+01:06:21.130 --> 01:06:21.870
+some sense.
+
+01:06:21.870 --> 01:06:24.870
+All right now if you
+
+01:06:24.870 --> 01:06:28.250
+simplify this or collect like
+terms
+
+01:06:28.250 --> 01:06:34.150
+You can write this as 1 minus T
+times X plus T times
+
+01:06:34.150 --> 01:06:35.150
+Y
+
+01:06:38.750 --> 01:06:44.000
+And you know what, why don't we
+bring this to a new page here.
+
+01:06:47.100 --> 01:06:48.100
+Aside,
+
+01:06:49.750 --> 01:06:54.410
+what number is T percent
+
+01:06:54.410 --> 01:06:59.730
+of the way from X
+
+01:06:59.730 --> 01:07:01.230
+to Y?
+
+01:07:06.170 --> 01:07:10.030
+Do we agree that you can rewrite
+the same expression we just
+
+01:07:10.030 --> 01:07:13.870
+thought of as 1 minus t times x
+plus t times y?
+
+01:07:13.870 --> 01:07:16.970
+And we say if t equals 0,
+
+01:07:16.970 --> 01:07:17.970
+this equals x.
+
+01:07:17.970 --> 01:07:20.150
+If t equals 1, this equals y.
+
+01:07:20.150 --> 01:07:22.030
+If t is equal to a half,
+
+01:07:22.030 --> 01:07:24.190
+you get x plus y over 2.
+
+01:07:24.190 --> 01:07:28.530
+So here I said t percent, but I
+really mean t as a proportion.
+
+01:07:28.530 --> 01:07:30.330
+this sweeps
+
+01:07:30.330 --> 01:07:35.910
+from
+
+01:07:35.910 --> 01:07:38.160
+x to y.
+
+01:07:38.770 --> 01:07:41.020
+Do we agree?
+
+01:07:41.470 --> 01:07:45.490
+All right, so the left part of
+my inequality here,
+
+01:07:45.490 --> 01:07:49.240
+I'm gonna take this expression
+we just discovered.
+
+01:07:50.510 --> 01:07:56.210
+f of 1 minus t times x plus t
+times y.
+
+01:07:56.210 --> 01:07:59.030
+Now, on the right,
+
+01:07:59.030 --> 01:08:02.630
+what I need to describe is this
+line segment between the point
+
+01:08:02.630 --> 01:08:04.450
+on the left and the point on the
+right,
+
+01:08:04.450 --> 01:08:08.200
+also swept between these two
+points.
+
+01:08:09.450 --> 01:08:11.450
+I'll give you a hint.
+
+01:08:11.450 --> 01:08:16.810
+You can write this as one minus
+t times something plus t
+
+01:08:16.810 --> 01:08:18.310
+times something.
+
+01:08:23.990 --> 01:08:25.550
+What are those somethings?
+
+01:08:25.550 --> 01:08:26.550
+Yeah.
+
+01:08:27.030 --> 01:08:30.030
+1 minus t times f of x plus f of
+y.
+
+01:08:30.030 --> 01:08:30.810
+Good.
+
+01:08:30.810 --> 01:08:35.330
+1 minus t times f of x plus t
+times f of y.
+
+01:08:35.330 --> 01:08:38.110
+You can apply the same logic
+here.
+
+01:08:38.110 --> 01:08:40.870
+If t is equal to 0,
+
+01:08:40.870 --> 01:08:41.770
+what do you get?
+
+01:08:41.770 --> 01:08:43.690
+You get the output f of x.
+
+01:08:43.690 --> 01:08:46.950
+If t is equal to y, what do you
+get? You get the output f of y.
+
+01:08:46.950 --> 01:08:49.670
+So if t is equal to 1, you get
+the output f of y.
+
+01:08:49.670 --> 01:08:55.050
+If t is equal to 1, then you we
+get halfway between f of x and f
+
+01:08:55.050 --> 01:08:59.230
+of y, which would be somewhere
+there on the graph.
+
+01:08:59.230 --> 01:09:04.010
+So this allows us to sweep
+linearly or smoothly from f of x
+
+01:09:04.010 --> 01:09:06.230
+to f of y.
+
+01:09:06.230 --> 01:09:10.030
+And what I'm saying is that if a
+function is convex,
+
+01:09:10.030 --> 01:09:14.470
+then for all x's and all y's in
+its domain,
+
+01:09:14.470 --> 01:09:17.530
+and for all t's between 0 and 1,
+
+01:09:17.530 --> 01:09:20.230
+this inequality holds true.
+
+01:09:20.230 --> 01:09:23.980
+That's what makes a function
+convex.
+
+01:09:24.550 --> 01:09:26.250
+But all this is really saying,
+
+01:09:26.250 --> 01:09:30.990
+and if we go to chapter 8.5
+there are some visuals of this,
+
+01:09:30.990 --> 01:09:34.690
+here's another function,
+
+01:09:35.590 --> 01:09:40.750
+it should be the case that if
+you pick any two inputs and then
+
+01:09:40.750 --> 01:09:44.170
+let T range from zero to one,
+
+01:09:44.170 --> 01:09:50.010
+the line between those two
+points must always be on
+
+01:09:50.010 --> 01:09:51.450
+or above the function.
+
+01:09:51.450 --> 01:09:53.450
+So this is a non-example here.
+
+01:09:53.450 --> 01:09:57.030
+It's similar to the initial
+example we drew to start our
+
+01:09:57.030 --> 01:09:58.370
+discussion of convexity.
+
+01:09:58.370 --> 01:10:01.150
+This is not a convex function.
+
+01:10:01.150 --> 01:10:02.390
+Up here though,
+
+01:10:02.390 --> 01:10:05.110
+this is a convex function.
+
+01:10:05.110 --> 01:10:08.110
+As I sweep t going from 0 to 1,
+
+01:10:08.110 --> 01:10:10.830
+again, notice if t is 1, then
+I'm at my right endpoint.
+
+01:10:10.830 --> 01:10:12.890
+If t is 0, I'm at my left
+endpoint.
+
+01:10:12.890 --> 01:10:14.870
+If t is 0.33-ish,
+
+01:10:14.870 --> 01:10:17.830
+I'm a third of the way from the
+left to the right.
+
+01:10:17.830 --> 01:10:20.750
+All I'm saying is that this
+orange point, which is the point
+
+01:10:20.750 --> 01:10:24.330
+on the secant line that is 33%
+of the way between the left and
+
+01:10:24.330 --> 01:10:25.310
+the right,
+
+01:10:25.310 --> 01:10:28.650
+that point is on or above the
+function.
+
+01:10:28.650 --> 01:10:31.610
+And the function here is the
+blue point.
+
+01:10:31.610 --> 01:10:34.830
+This one secant line is not
+enough to show that this is a
+
+01:10:34.830 --> 01:10:36.330
+convex function,
+
+01:10:36.410 --> 01:10:39.690
+this property that the secant
+line is on or above the function
+
+01:10:39.690 --> 01:10:44.190
+must be true for all possible
+secant lines.
+
+01:10:44.230 --> 01:10:45.710
+And you can see here,
+
+01:10:45.710 --> 01:10:48.470
+the reason we've said this
+function is,
+
+01:10:48.470 --> 01:10:54.070
+or the reason our convexity
+definition includes on or above,
+
+01:10:54.510 --> 01:10:58.670
+is if I instead drew the secant
+line from here to here,
+
+01:10:58.670 --> 01:11:00.610
+the secant line would be on the
+function.
+
+01:11:00.610 --> 01:11:04.770
+It wouldn't be above it.
+OK, but that's OK, because we
+
+01:11:04.770 --> 01:11:07.590
+want this to be convex.
+
+01:11:07.590 --> 01:11:08.910
+As you'll see in the notes,
+
+01:11:08.910 --> 01:11:12.660
+there's a stricter version of
+convexity called, literally,
+
+01:11:12.710 --> 01:11:15.990
+strict convexity that this
+function wouldn't satisfy.
+
+01:11:16.470 --> 01:11:19.870
+It's convex, but it's not
+strictly convex.
+
+01:11:19.870 --> 01:11:23.690
+And strictly convex requires the
+secant lines to be just above
+
+01:11:23.690 --> 01:11:26.170
+the function, not on or above.
+
+01:11:26.170 --> 01:11:26.790
+Yeah?
+
+01:11:26.790 --> 01:11:30.370
+Would a horizontal line be
+convex?
+
+01:11:30.370 --> 01:11:31.050
+Sure,
+
+01:11:31.050 --> 01:11:32.210
+a horizontal line would be
+convex.
+
+01:11:32.210 --> 01:11:36.550
+Any line is convex because every
+secant line on that line is on
+
+01:11:36.550 --> 01:11:38.800
+or above itself.
+
+01:11:39.250 --> 01:11:41.590
+It would also be concave.
+
+01:11:41.590 --> 01:11:44.910
+The question is, what is a
+concave function?
+
+01:11:44.910 --> 01:11:47.910
+How do you think we would adjust
+this definition to be for
+
+01:11:47.910 --> 01:11:49.410
+concave functions?
+
+01:11:54.510 --> 01:11:56.370
+What do you think a concave
+function is?
+
+01:11:56.370 --> 01:11:56.870
+Yeah.
+
+01:11:56.870 --> 01:11:58.930
+Less than or equal.
+Yeah, you just reverse this
+
+01:11:58.930 --> 01:12:02.130
+inequality.
+The secant lines should be below
+
+01:12:02.130 --> 01:12:03.630
+or on the function.
+
+01:12:03.630 --> 01:12:07.970
+Or another way of saying f is
+concave is that negative f is
+
+01:12:07.970 --> 01:12:08.970
+convex.
+
+01:12:09.310 --> 01:12:11.250
+If you flip it, you get a convex
+function.
+
+01:12:11.250 --> 01:12:13.570
+Can you explain again why the
+absolute value function wasn't
+
+01:12:13.570 --> 01:12:15.070
+strictly convex?
+
+01:12:16.310 --> 01:12:20.730
+Because this secant line is on
+the function, but it's not above
+
+01:12:20.730 --> 01:12:21.810
+the function.
+
+01:12:21.810 --> 01:12:24.970
+So strict convexity would be
+dropping this less than or equal
+
+01:12:24.970 --> 01:12:28.550
+to, or dropping the equal to
+condition.
+
+01:12:28.550 --> 01:12:34.550
+But just so we have it in one
+place,
+
+01:12:35.530 --> 01:12:38.150
+convexity will say f,
+
+01:12:38.150 --> 01:12:41.370
+which in general is a vector to
+scalar function,
+
+01:12:41.370 --> 01:12:44.290
+is convex if,
+
+01:12:45.350 --> 01:12:46.270
+again,
+
+01:12:46.270 --> 01:12:52.270
+f of 1 minus t times the input x
+plus t
+
+01:12:52.270 --> 01:12:58.190
+times the input y is less than
+or equal to 1 minus t times f of
+
+01:12:58.190 --> 01:13:02.550
+x plus t times f of y
+
+01:13:02.550 --> 01:13:08.550
+for all x and y in the domain
+
+01:13:09.370 --> 01:13:13.870
+and t between 0 and 1.
+
+01:13:14.110 --> 01:13:16.350
+Notice in this more general
+definition,
+
+01:13:16.350 --> 01:13:21.600
+I've let x and y be vectors.
+
+01:13:22.950 --> 01:13:28.310
+Which is fine, this is just
+describing a secant line in
+
+01:13:28.310 --> 01:13:29.950
+higher dimensions and this is
+not a new idea.
+
+01:13:29.950 --> 01:13:35.200
+We've looked at lines in R3 or
+R4 or more generally Rn before.
+
+01:13:36.350 --> 01:13:42.170
+All this is saying is that for
+all possible secant lines
+
+01:13:42.170 --> 01:13:48.010
+they lie on or
+
+01:13:48.010 --> 01:13:50.260
+above the function.
+
+01:13:50.470 --> 01:13:53.870
+So you don't need the function
+to be differentiable.
+
+01:13:53.870 --> 01:13:56.550
+You don't need to know its
+gradient.
+
+01:13:56.550 --> 01:13:58.330
+None of those things are
+necessary.
+
+01:13:58.330 --> 01:14:01.330
+This definition just works.
+
+01:14:04.030 --> 01:14:08.090
+And just so it's written down,
+
+01:14:08.090 --> 01:14:13.590
+strict convexity less than
+instead
+
+01:14:13.590 --> 01:14:19.270
+of less than or equal to.
+And you say t is
+
+01:14:19.270 --> 01:14:21.370
+strictly between 0 and 1.
+
+01:14:21.370 --> 01:14:24.430
+Because if t is equal to 0,
+
+01:14:24.430 --> 01:14:28.290
+then you're looking at this
+point, which is on the function.
+
+01:14:28.650 --> 01:14:30.970
+And t is equal to 1, then you're
+looking at this point, which is
+
+01:14:30.970 --> 01:14:32.030
+on the function.
+
+01:14:32.030 --> 01:14:34.810
+So for a function to be strictly
+convex,
+
+01:14:34.810 --> 01:14:37.450
+we want, whenever t is not 0 or
+1,
+
+01:14:37.450 --> 01:14:42.570
+we want the line to be above the
+function.
+
+01:14:42.570 --> 01:14:43.570
+OK,
+
+01:14:43.750 --> 01:14:45.850
+now what does all of this have
+to do with gradient descent?
+
+01:14:45.850 --> 01:14:48.850
+That's the real question.
+
+01:14:59.090 --> 01:15:02.090
+Here's the big idea.
+
+01:15:03.530 --> 01:15:06.530
+If f is convex,
+
+01:15:07.530 --> 01:15:10.710
+then any local minimum
+
+01:15:10.710 --> 01:15:15.170
+is a global minimum.
+
+01:15:18.650 --> 01:15:21.170
+So that's why we care about
+convexity.
+
+01:15:21.170 --> 01:15:24.130
+This formal definition we've
+written out will allow us to
+
+01:15:24.130 --> 01:15:29.330
+show that if a function is
+convex and gradient descent has
+
+01:15:29.330 --> 01:15:30.330
+converged,
+
+01:15:30.970 --> 01:15:33.810
+then it has converged at a
+global minimum.
+
+01:15:33.810 --> 01:15:37.560
+That is, convex functions don't
+have traps.
+
+01:15:52.390 --> 01:15:56.450
+Now, it does not say that a
+convex function has to have a
+
+01:15:56.450 --> 01:15:57.870
+global minimum.
+
+01:15:57.870 --> 01:16:00.050
+No one's saying that.
+
+01:16:00.050 --> 01:16:01.410
+e to the x,
+
+01:16:01.410 --> 01:16:05.330
+while it approaches 0 as x gets
+smaller and smaller, it does not
+
+01:16:05.330 --> 01:16:06.510
+have a global minimum.
+
+01:16:06.510 --> 01:16:09.430
+There's no number that you can
+say is the smallest possible
+
+01:16:09.430 --> 01:16:12.430
+output of this function.
+
+01:16:12.450 --> 01:16:16.130
+It's also not saying that a
+convex function has to have a
+
+01:16:16.130 --> 01:16:18.380
+unique global minimum.
+
+01:16:21.190 --> 01:16:24.940
+This is a convex function.
+
+01:16:34.670 --> 01:16:38.830
+But what it's saying is that any
+local minimum is a global
+
+01:16:38.830 --> 01:16:39.490
+minimum.
+
+01:16:39.490 --> 01:16:42.590
+But there could be lots of local
+minimums next to each other.
+
+01:16:42.590 --> 01:16:43.930
+All right,
+
+01:16:43.930 --> 01:16:46.610
+so this is an example of a
+function that is convex, but it
+
+01:16:46.610 --> 01:16:48.860
+is not what?
+
+01:16:49.930 --> 01:16:53.770
+It's not strictly convex because
+there's a whole line of
+
+01:16:53.770 --> 01:16:56.020
+minimizers down here
+
+01:16:59.130 --> 01:17:02.730
+Okay, now just really quickly
+let me show you how you would
+
+01:17:02.730 --> 01:17:04.230
+show this
+
+01:17:05.330 --> 01:17:08.990
+We can do a really quick
+
+01:17:08.990 --> 01:17:10.490
+proof by
+
+01:17:10.970 --> 01:17:11.970
+Contradiction.
+
+01:17:13.750 --> 01:17:17.010
+If you're not familiar with this
+idea, all this is saying is,
+
+01:17:17.010 --> 01:17:19.650
+let's pretend this is not true.
+
+01:17:19.650 --> 01:17:23.110
+That is, let's suppose it's
+possible for a convex function
+
+01:17:23.110 --> 01:17:26.650
+to have a local minimum and then
+a separate global minimum that
+
+01:17:26.650 --> 01:17:27.730
+is even lower.
+
+01:17:27.730 --> 01:17:30.970
+And then let's just see what
+happens.
+
+01:17:30.970 --> 01:17:36.220
+suppose x star is a local min,
+
+01:17:37.870 --> 01:17:39.490
+but z,
+
+01:17:40.210 --> 01:17:42.230
+which is different,
+
+01:17:42.230 --> 01:17:44.480
+is global min.
+
+01:17:45.970 --> 01:17:47.390
+So in other words,
+
+01:17:47.390 --> 01:17:53.130
+suppose f of x star is greater
+than f of z, or f of
+
+01:17:53.130 --> 01:17:56.230
+z is even less
+
+01:17:57.830 --> 01:18:00.650
+than f of x star.
+But f of x star,
+
+01:18:00.650 --> 01:18:03.370
+that's a local minimizer.
+
+01:18:03.370 --> 01:18:06.570
+Okay, let's just pretend that's
+possible.
+
+01:18:06.570 --> 01:18:10.320
+What does the definition of
+convexity tell us?
+
+01:18:12.910 --> 01:18:18.510
+Well it tells us that f of 1
+minus t times x star
+
+01:18:18.510 --> 01:18:24.010
+plus t times z is less than or
+equal to 1 minus
+
+01:18:24.010 --> 01:18:29.910
+t times f of x star plus t times
+f
+
+01:18:29.910 --> 01:18:35.830
+of z for all t's between 0 and 1
+right because this definition
+
+01:18:35.830 --> 01:18:38.650
+of convexity holds for all
+inputs to the function and x
+
+01:18:38.650 --> 01:18:41.410
+star and z are just inputs to
+the function okay but our
+
+01:18:41.410 --> 01:18:46.890
+problem setup now allows us to
+say something about this
+
+01:18:46.890 --> 01:18:48.390
+right-hand side.
+
+01:18:48.770 --> 01:18:52.530
+What does it tell us about this
+right-hand side?
+
+01:18:52.530 --> 01:18:54.990
+Again, the assumption here is
+that x star is a local
+
+01:18:54.990 --> 01:18:57.730
+minimizer, but z is even lower
+than it.
+
+01:18:57.730 --> 01:19:01.370
+It's just not nearby x star.
+
+01:19:01.370 --> 01:19:05.870
+What can we do to this
+definition?
+
+01:19:09.350 --> 01:19:12.950
+How can we use the fact that f
+of z is even lower than f of x
+
+01:19:12.950 --> 01:19:13.950
+star.
+
+01:19:18.090 --> 01:19:22.590
+How could we use that here?
+
+01:19:23.090 --> 01:19:24.590
+Any ideas?
+
+01:19:27.410 --> 01:19:30.670
+On the right-hand side here, we
+have an f of z.
+
+01:19:30.670 --> 01:19:33.810
+What do we know about this f of
+z, based on the assumptions in
+
+01:19:33.810 --> 01:19:35.570
+our problem setup?
+
+01:19:35.570 --> 01:19:37.950
+It's less than f of x star.
+
+01:19:37.950 --> 01:19:41.790
+What that means is this entire
+thing is less than it would be
+
+01:19:41.790 --> 01:19:45.310
+if I replaced this with f of x
+star.
+
+01:19:45.310 --> 01:19:50.850
+So all of that is less than 1
+minus t f of x
+
+01:19:50.850 --> 01:19:56.100
+star plus t f of x star.
+
+01:19:57.390 --> 01:20:01.140
+Let me copy this over.
+
+01:20:10.410 --> 01:20:13.230
+But if I simplify what I have on
+the right-hand side, what do I
+
+01:20:13.230 --> 01:20:13.770
+have?
+
+01:20:13.770 --> 01:20:18.430
+I have 1 minus t times f of x
+star plus t times f of x star.
+
+01:20:18.430 --> 01:20:19.610
+And what is that?
+
+01:20:19.610 --> 01:20:24.070
+Just a fancy way of saying what?
+
+01:20:24.070 --> 01:20:28.570
+That's just f of x star.
+
+01:20:28.930 --> 01:20:31.230
+But what is this saying?
+
+01:20:31.230 --> 01:20:37.230
+If I look at this is less than
+this,
+
+01:20:37.350 --> 01:20:43.350
+It says that for any value of t
+between 0 and 1,
+
+01:20:44.790 --> 01:20:49.150
+the output on the left
+
+01:20:49.150 --> 01:20:54.400
+is less than the output on the
+right.
+
+01:20:58.470 --> 01:21:02.190
+What that means is if I plug in
+t equals 0.0001.
+
+01:21:02.190 --> 01:21:06.430
+What this would give me is an
+input that is different than x
+
+01:21:06.430 --> 01:21:12.310
+star but is close to it and is
+even smaller than f of x star.
+
+01:21:12.310 --> 01:21:14.570
+This is going to give me a
+different input whose output is
+
+01:21:14.570 --> 01:21:19.070
+smaller than f of x star.
+
+01:21:22.650 --> 01:21:25.290
+This gives me,
+
+01:21:25.290 --> 01:21:31.170
+call me an input i such
+
+01:21:31.170 --> 01:21:37.130
+that f of i is less than f of x
+
+01:21:37.130 --> 01:21:38.130
+star.
+
+01:21:38.150 --> 01:21:41.150
+And where's the contradiction
+then?
+
+01:21:42.330 --> 01:21:45.610
+What this is saying is there's
+lots of points really close to x
+
+01:21:45.610 --> 01:21:50.210
+star whose output is even lower
+than x star's output is.
+
+01:21:50.870 --> 01:21:53.120
+What's the contradiction?
+
+01:21:57.190 --> 01:22:01.170
+What did we say was true about x
+star?
+
+01:22:01.170 --> 01:22:03.070
+What was the assumption here?
+
+01:22:03.070 --> 01:22:04.410
+Yeah? You said it was a local
+minimizer.
+
+01:22:04.410 --> 01:22:06.410
+Yeah, we said it was a local
+minimizer, but what this is
+
+01:22:06.410 --> 01:22:09.710
+telling us is you can get
+arbitrarily close to x star and
+
+01:22:09.710 --> 01:22:12.230
+get an even lower point on the
+function.
+
+01:22:12.230 --> 01:22:14.370
+So this is actually
+contradicting the fact that x
+
+01:22:14.370 --> 01:22:16.710
+star was a local minimizer,
+because this is saying,
+
+01:22:16.710 --> 01:22:19.190
+no, there's actually other
+points really close to x star
+
+01:22:19.190 --> 01:22:20.470
+that are even lower.
+
+01:22:20.470 --> 01:22:22.810
+But that can't be, because we
+were told x star is a local
+
+01:22:22.810 --> 01:22:26.650
+minimizer, which has to mean, in
+some small neighborhood around
+
+01:22:26.650 --> 01:22:27.350
+it,
+
+01:22:27.350 --> 01:22:29.470
+it is truly the minimizer.
+But this is saying, no, it's
+
+01:22:29.470 --> 01:22:30.770
+not.
+there's other things nearby that
+
+01:22:30.770 --> 01:22:32.470
+are even lower.
+
+01:22:32.470 --> 01:22:34.930
+So our initial premise had to be
+flawed,
+
+01:22:34.930 --> 01:22:38.270
+which tells us that if x star is
+a local minimizer, then indeed
+
+01:22:38.270 --> 01:22:40.270
+it's also a local minimizer.
+
+01:22:40.270 --> 01:22:44.450
+So that's how convexity plays a
+role in gradient descent.
+
+01:22:44.450 --> 01:22:45.530
+And that's it.
+
+01:22:45.530 --> 01:22:47.790
+When we come back on Thursday,
+we'll do a little bit of review
+
+01:22:47.790 --> 01:22:49.830
+of this stuff, but not anything
+new.
+
+01:22:49.830 --> 01:22:52.270
+And then the new stuff we do on
+Thursday will not be in scope
+
+01:22:52.270 --> 01:22:53.350
+for midterm 2,
+
+01:22:53.350 --> 01:22:55.810
+but will be the main basis for
+what we do on the final.
+
+01:22:55.810 --> 01:23:01.060
+I don't know how to destroy the
+first map which is there.
+
+01:23:02.590 --> 01:23:05.290
+I'm the current champion.
+
+01:23:05.290 --> 01:23:10.010
+I have my laptop open on the
+bottom.
+
+01:23:10.010 --> 01:23:12.710
+I'm just going to zip in.
+
+01:23:12.710 --> 01:23:15.230
+My dad asked me about that.
+He's like, have you got
+
+01:23:15.230 --> 01:23:16.730
+eigenvalues yet?
+
+01:23:18.510 --> 01:23:19.630
+It's over,
+
+01:23:19.630 --> 01:23:20.210
+last map.
+
+01:23:20.210 --> 01:23:21.170
+Okay,
+
+01:23:21.170 --> 01:23:24.510
+it's not bad.
+The point here is that you can
+
+01:23:24.510 --> 01:23:30.490
+write the model product of your
+parameter vector with a
+
+01:23:30.490 --> 01:23:31.410
+feature vector.
+
+01:23:31.410 --> 01:23:35.910
+The feature vector can just have
+whatever you want in it.
+
+01:23:38.690 --> 01:23:42.070
+That was because last Wednesday,
+
+01:23:42.070 --> 01:23:43.570
+they were busy,
+
+01:23:43.570 --> 01:23:44.750
+so they rescheduled until
+Sunday.
+
+01:23:44.750 --> 01:23:46.870
+So we still have a,
+
+01:23:46.870 --> 01:23:49.150
+this game is on Wednesday,
+
+01:23:49.150 --> 01:23:52.950
+but it's a little bit of a hard
+team, we'll see a chance that
+
+01:23:52.950 --> 01:23:56.850
+the playoff will be a bracket,
+
+01:23:56.850 --> 01:24:01.350
+if it's not, then we basically
+eliminate it, but that's okay.
+
+01:24:04.170 --> 01:24:05.170
+So,
+
+01:24:05.210 --> 01:24:07.890
+playoffs is like a bracket,
+
+01:24:07.890 --> 01:24:11.590
+I don't remember,
+
+01:24:12.890 --> 01:24:14.210
+but like,
+
+01:24:14.210 --> 01:24:16.460
+the regular playoff
+
+01:24:37.910 --> 01:24:39.910
+I don't think it's going to be
+that bad,
+
+01:24:39.910 --> 01:24:42.690
+but what percentage of it do I
+follow? I thought it was going
+
+01:24:42.690 --> 01:24:45.530
+to be the final project.
+
+01:24:45.530 --> 01:24:46.410
+It's just a draft.
+
+01:24:46.410 --> 01:24:48.450
+Yeah, yeah, yeah.
+
+01:24:48.450 --> 01:24:49.690
+That's what I was thinking.
+
+01:24:49.690 --> 01:24:51.190
+Yes, right.
+Because there's like that many
+
+01:24:51.190 --> 01:24:52.190
+teams.
+
+01:24:52.830 --> 01:24:54.470
+Is that your place?
+
+01:24:54.470 --> 01:24:56.270
+No, no, no.
+They just came over.
+
+01:24:56.270 --> 01:24:58.130
+I want to show this thing I've
+done.
+
+01:24:58.130 --> 01:25:03.380
+I want to show this thing I've
+done.

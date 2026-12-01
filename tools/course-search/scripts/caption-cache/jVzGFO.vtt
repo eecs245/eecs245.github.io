@@ -1,0 +1,5238 @@
+WEBVTT
+
+00:00:03.600 --> 00:00:05.400
+All right, we can get started.
+
+00:00:05.400 --> 00:00:07.060
+Good to see everyone again.
+
+00:00:07.060 --> 00:00:11.560
+It seems like most people are
+playing GTA 6 or something.
+
+00:00:11.620 --> 00:00:13.140
+As you saw,
+
+00:00:13.140 --> 00:00:14.740
+midterm two scores are up.
+
+00:00:14.740 --> 00:00:17.580
+Make sure you take a look at the
+solutions.
+
+00:00:17.580 --> 00:00:19.220
+I spent a good amount of time on
+this.
+
+00:00:19.220 --> 00:00:24.740
+One question I wanted to flag in
+particular was problem seven,
+
+00:00:24.940 --> 00:00:25.860
+where we asked,
+
+00:00:25.860 --> 00:00:27.680
+is this function convex?
+
+00:00:27.680 --> 00:00:31.040
+And only eight or nine percent
+of the class got it correct.
+
+00:00:31.040 --> 00:00:33.000
+This is not convex
+
+00:00:33.000 --> 00:00:35.700
+Even though most people said it
+was probably because you saw
+
+00:00:35.700 --> 00:00:38.260
+something squared and that like
+feels like it should be convex
+
+00:00:38.260 --> 00:00:40.360
+But look at the solution
+
+00:00:40.360 --> 00:00:43.760
+We have like a desmos graph
+embedded in it and this is what
+
+00:00:43.760 --> 00:00:46.220
+the function looks like and you
+can see
+
+00:00:46.220 --> 00:00:50.440
+It has a local maximum, which
+means it can't be convex Okay,
+
+00:00:50.440 --> 00:00:53.440
+and also its local minimum is
+not unique.
+
+00:00:53.440 --> 00:00:56.200
+So both of those multiple choice
+questions are false now might
+
+00:00:56.200 --> 00:00:58.280
+say well obviously I couldn't
+graph this on the exam how would
+
+00:00:58.280 --> 00:01:01.660
+I be able to know that and the
+short answer is that when you
+
+00:01:01.660 --> 00:01:06.760
+take the gradient and you find
+that it's this well there is a
+
+00:01:06.760 --> 00:01:10.560
+maximum or minimum any type of
+gradient is equal to zero but
+
+00:01:10.560 --> 00:01:13.860
+there are two cases for that
+either X is the zero vector or
+
+00:01:13.860 --> 00:01:17.420
+this inside piece X transpose AX
+is equal to one which would make
+
+00:01:17.420 --> 00:01:21.540
+the gradient also zero but you
+can reason about like if you
+
+00:01:21.540 --> 00:01:24.440
+just plug in numbers to see that
+one of those cases is a local
+
+00:01:24.440 --> 00:01:29.060
+max and one is local min and
+because it has a local max it
+
+00:01:29.060 --> 00:01:33.580
+can't be contacts okay so this
+is something to review but in
+
+00:01:33.580 --> 00:01:38.000
+general make sure to go through
+and review the solutions because
+
+00:01:38.000 --> 00:01:40.880
+of course the final exam is in
+less than a month from today and
+
+00:01:40.880 --> 00:01:43.660
+it's cumulative so all of this
+content could appear one other
+
+00:01:43.660 --> 00:01:47.700
+cool thing we added to the site
+a couple other things I mean one
+
+00:01:47.700 --> 00:01:51.100
+you can click this to see you
+can see like I said class
+
+00:01:51.100 --> 00:01:54.560
+average is low but this This
+actually incorporates both
+
+00:01:54.560 --> 00:01:56.660
+parts, not just one part.
+
+00:01:56.660 --> 00:01:59.420
+But there's a new feature here
+where you can flag
+
+00:01:59.420 --> 00:02:02.340
+parts of questions, so like
+here, for example.
+
+00:02:02.340 --> 00:02:06.180
+And then if you go to the home
+page of the exams site,
+
+00:02:06.180 --> 00:02:08.860
+it'll show you the questions you
+flagged across all exams.
+
+00:02:08.860 --> 00:02:10.860
+So we could go and flag, I don't
+know,
+
+00:02:10.860 --> 00:02:13.960
+fall 25, midterm 1, this
+question, sure.
+
+00:02:13.960 --> 00:02:15.620
+And it will also appear on the
+home page.
+
+00:02:15.620 --> 00:02:18.940
+So it makes it easy when you're
+looking at old exam questions.
+
+00:02:18.940 --> 00:02:20.240
+All right.
+
+00:02:20.240 --> 00:02:21.600
+What else?
+
+00:02:21.600 --> 00:02:22.700
+Regrade requests,
+
+00:02:22.700 --> 00:02:24.780
+I'm trying something new here.
+Regrade requests don't open
+
+00:02:24.780 --> 00:02:26.900
+until after lecture.
+Usually when I open regrade
+
+00:02:26.900 --> 00:02:29.200
+requests right after, people
+just spam random stuff just to
+
+00:02:29.200 --> 00:02:31.560
+see if they'll get points back,
+
+00:02:31.560 --> 00:02:31.940
+which,
+
+00:02:31.940 --> 00:02:32.800
+whatever.
+
+00:02:32.800 --> 00:02:34.900
+This is meant to encourage you
+not to do that and to think
+
+00:02:34.900 --> 00:02:36.560
+critically about what you're
+going to submit a regrade
+
+00:02:36.560 --> 00:02:38.600
+request for, so they're going to
+open after class today.
+
+00:02:38.600 --> 00:02:40.160
+If you have questions about
+anything,
+
+00:02:40.160 --> 00:02:42.160
+I personally reviewed every
+rubric.
+
+00:02:42.160 --> 00:02:45.480
+You can talk to me about it or
+just submit a regrade request.
+
+00:02:45.480 --> 00:02:51.160
+homework 9 which is mostly about
+things that were already
+
+00:02:51.160 --> 00:02:54.360
+covered on the midterm but has a
+little bit of stuff about
+
+00:02:54.360 --> 00:02:57.160
+eigenvalues which we will
+continue talking about today
+
+00:02:57.160 --> 00:03:00.900
+that's due on Tuesday we still
+have class on Tuesday probably
+
+00:03:00.900 --> 00:03:03.080
+be even fewer people than are
+here right now but that's okay
+
+00:03:03.080 --> 00:03:08.020
+I'll be here and what else the
+final exam like I said I already
+
+00:03:08.020 --> 00:03:12.140
+said this but the final exam is
+coming up quickly and so make
+
+00:03:12.140 --> 00:03:14.220
+sure that coming out of
+Thanksgiving break, you have
+
+00:03:14.220 --> 00:03:16.980
+like a good plan for how you're
+going to approach studying for
+
+00:03:16.980 --> 00:03:18.280
+the final exam.
+
+00:03:18.280 --> 00:03:20.740
+Okay, and I'm happy to chat
+about that and have lots of
+
+00:03:20.740 --> 00:03:22.990
+office hour availability,
+including
+
+00:03:23.000 --> 00:03:26.260
+these like appointment-based
+Zoom office hours,
+
+00:03:27.100 --> 00:03:29.280
+if you go down here,
+
+00:03:29.280 --> 00:03:31.120
+almost every working day.
+
+00:03:31.120 --> 00:03:33.220
+I mean, not almost every working
+day between now and the end of
+
+00:03:33.220 --> 00:03:34.880
+the semester.
+So if you want to talk about
+
+00:03:34.880 --> 00:03:36.820
+study strategies and whatnot,
+
+00:03:36.820 --> 00:03:38.300
+please come out.
+
+00:03:38.300 --> 00:03:38.980
+Okay.
+
+00:03:38.980 --> 00:03:40.980
+Any logistical questions with
+what's going on?
+
+00:03:40.980 --> 00:03:44.380
+Is there someone who sees the
+overall class average mid-term?
+
+00:03:44.380 --> 00:03:47.200
+Yeah, I posted that on ed.
+
+00:03:47.200 --> 00:03:48.120
+It was 72.
+
+00:03:48.120 --> 00:03:50.980
+I think it was something like
+the mean was 72, the median was
+
+00:03:50.980 --> 00:03:51.980
+76.
+
+00:03:52.180 --> 00:03:56.240
+It's about the same as mid-term
+one.
+
+00:03:56.240 --> 00:03:59.990
+Median was slightly higher, I
+think.
+
+00:04:01.240 --> 00:04:03.490
+Cool, other questions?
+
+00:04:04.460 --> 00:04:05.460
+Sorry.
+
+00:04:06.780 --> 00:04:09.030
+FaceTime right now.
+
+00:04:11.940 --> 00:04:14.160
+OK, if that's the case,
+
+00:04:14.160 --> 00:04:17.760
+the plan for today is to start
+by recapping eigenvalues and
+
+00:04:17.760 --> 00:04:20.280
+eigenvectors.
+We introduced this general idea
+
+00:04:20.280 --> 00:04:21.660
+last Thursday.
+
+00:04:21.660 --> 00:04:24.180
+Of course, it wasn't in scope
+for midterm 2.
+
+00:04:24.180 --> 00:04:27.140
+But this is like the heart of
+what is going to be in scope for
+
+00:04:27.140 --> 00:04:28.820
+the final exam.
+We'll make sure we're all
+
+00:04:28.820 --> 00:04:32.220
+familiar with what an eigenvalue
+is, what an eigenvector is,
+
+00:04:32.220 --> 00:04:36.380
+how you can find them, and how
+you should think about the
+
+00:04:36.380 --> 00:04:39.680
+relationships to other matrices.
+Like if A has an eigenvalue,
+
+00:04:39.680 --> 00:04:42.520
+Does a squared have the same
+eigenvalue or a slightly
+
+00:04:42.520 --> 00:04:45.360
+different one? We'll think about
+that the characteristic
+
+00:04:45.360 --> 00:04:48.060
+polynomial Which is something we
+briefly mentioned last Thursday
+
+00:04:48.060 --> 00:04:52.220
+is the systematic way of finding
+these eigenvalues so we will
+
+00:04:52.220 --> 00:04:54.980
+look at where that comes from
+and how you could use it and
+
+00:04:54.980 --> 00:04:57.180
+then we will talk about the
+
+00:04:57.180 --> 00:05:00.880
+Cool and primary application of
+eigenvalues and eigenvectors
+
+00:05:00.880 --> 00:05:05.780
+Which is that of this idea of a
+Markov chain which relates to
+
+00:05:05.780 --> 00:05:10.040
+the application I told you about
+last Thursday Which is how
+
+00:05:10.040 --> 00:05:13.420
+Google used eigenvalues and
+eigenvectors when originally
+
+00:05:13.420 --> 00:05:17.320
+coming up with the search
+algorithm for ranking Websites
+
+00:05:17.320 --> 00:05:18.640
+when you type something into
+Google.
+
+00:05:18.640 --> 00:05:21.560
+Okay, of course, this is the pre
+AI suggested Google This was
+
+00:05:21.560 --> 00:05:24.600
+just you know, show me the most
+relevant things.
+
+00:05:24.600 --> 00:05:26.980
+Here's how they did it and they
+did it using things We're gonna
+
+00:05:26.980 --> 00:05:29.100
+talk about today Okay,
+
+00:05:29.100 --> 00:05:31.920
+let's start by recapping.
+I have a matrix here for one two
+
+00:05:31.920 --> 00:05:32.920
+three
+
+00:05:33.460 --> 00:05:37.700
+What are its eigenvalues and
+eigenvectors? To answer that,
+
+00:05:37.820 --> 00:05:42.320
+first, just remind me, what is
+an eigenvector?
+
+00:05:49.900 --> 00:05:54.300
+What is an eigenvector of this
+matrix?
+
+00:05:54.300 --> 00:05:55.540
+Go for it.
+
+00:05:55.540 --> 00:05:59.200
+When you essentially multiply
+the matrix on the left, the
+
+00:05:59.200 --> 00:06:01.900
+vector on the right, and you get
+a scalar multiple of the vector.
+
+00:06:01.900 --> 00:06:04.620
+Exactly.
+An eigenvector of this matrix A
+
+00:06:04.620 --> 00:06:07.620
+is some vector v,
+
+00:06:08.320 --> 00:06:11.320
+where if I multiply it by the
+matrix,
+
+00:06:11.320 --> 00:06:13.570
+what comes out
+
+00:06:13.840 --> 00:06:19.090
+is a scaled version of that v.
+
+00:06:20.340 --> 00:06:23.840
+Now, most vectors are not
+eigenvectors for any particular
+
+00:06:23.840 --> 00:06:24.720
+matrix.
+
+00:06:24.720 --> 00:06:26.220
+For example,
+
+00:06:27.200 --> 00:06:33.100
+multiply this matrix by the
+vector 1, 0.
+
+00:06:33.860 --> 00:06:35.600
+What comes out?
+
+00:06:35.600 --> 00:06:36.900
+4, 2.
+
+00:06:36.900 --> 00:06:39.260
+Is that a scalar multiple of 1,
+0?
+
+00:06:39.260 --> 00:06:40.180
+No.
+
+00:06:40.180 --> 00:06:43.560
+So 1, 0 is not an eigenvector of
+this matrix.
+
+00:06:43.560 --> 00:06:47.020
+In order for what comes out to
+be a scalar multiple of what
+
+00:06:47.020 --> 00:06:48.020
+goes in,
+
+00:06:48.020 --> 00:06:52.520
+what must the shape of the
+matrix be?
+
+00:06:57.300 --> 00:07:01.200
+In order for this equation to
+even be possibly true,
+
+00:07:01.200 --> 00:07:06.340
+what type of matrix must A be?
+
+00:07:06.340 --> 00:07:07.340
+Square.
+
+00:07:07.680 --> 00:07:11.260
+In order for AV to have the same
+shape as V,
+
+00:07:11.260 --> 00:07:12.700
+A has to be square.
+
+00:07:12.700 --> 00:07:15.540
+Otherwise, in general, if this
+is N by D,
+
+00:07:15.540 --> 00:07:20.200
+then this vector is in Rn,
+
+00:07:20.460 --> 00:07:23.100
+but V is in Rd.
+
+00:07:23.100 --> 00:07:26.120
+So in order for the shape to be
+the same,
+
+00:07:26.120 --> 00:07:29.120
+we're dealing with square
+matrix.
+
+00:07:33.200 --> 00:07:33.900
+All right,
+
+00:07:33.900 --> 00:07:36.540
+so an eigenvector is a vector v,
+
+00:07:36.540 --> 00:07:38.480
+where a times v,
+
+00:07:38.480 --> 00:07:41.460
+what comes out is just a scaled
+version of v.
+
+00:07:41.460 --> 00:07:45.210
+And the corresponding amount by
+which it is scaled
+
+00:07:45.440 --> 00:07:47.690
+is the eigenvalue.
+
+00:07:49.920 --> 00:07:52.220
+And so these eigenvalues and
+eigenvectors, they come in
+
+00:07:52.220 --> 00:07:54.000
+pairs.
+An eigenvalue has a
+
+00:07:54.000 --> 00:07:55.500
+corresponding eigenvector.
+
+00:07:55.520 --> 00:07:57.700
+A different eigenvalue will have
+a different corresponding
+
+00:07:57.700 --> 00:07:58.700
+eigenvector.
+
+00:07:59.140 --> 00:08:00.540
+All right?
+
+00:08:00.540 --> 00:08:05.780
+Now, there was a trick I told
+you about to find the
+
+00:08:05.780 --> 00:08:09.640
+eigenvalues of a 2 by 2 matrix,
+or in general,
+
+00:08:09.640 --> 00:08:14.280
+a matrix that relates to its
+determinant and some other
+
+00:08:14.280 --> 00:08:14.880
+thing.
+
+00:08:14.880 --> 00:08:20.130
+What is the trick I was telling
+you about?
+
+00:08:20.420 --> 00:08:25.380
+Remember, there's something
+about the product and something
+
+00:08:25.380 --> 00:08:27.630
+about the sum.
+
+00:08:29.340 --> 00:08:31.720
+What did we talk about last
+Thursday?
+
+00:08:31.720 --> 00:08:35.320
+The product of the eigenvalues.
+
+00:08:35.320 --> 00:08:36.220
+What was that?
+
+00:08:36.220 --> 00:08:37.620
+Yeah.
+The product of the eigenvalues
+
+00:08:37.620 --> 00:08:38.560
+is the determinant.
+
+00:08:38.560 --> 00:08:40.620
+Good.
+The product of the eigenvalues
+
+00:08:40.620 --> 00:08:43.560
+for any matrix, this is not
+unique to two by two,
+
+00:08:43.560 --> 00:08:47.200
+is the determinant of the
+matrix.
+
+00:08:47.200 --> 00:08:50.950
+And here, what's the determinant
+of this matrix?
+
+00:08:52.900 --> 00:08:54.400
+Be quick.
+
+00:08:55.660 --> 00:08:56.500
+10.
+
+00:08:56.500 --> 00:08:57.500
+Good.
+
+00:08:58.980 --> 00:08:59.980
+OK.
+
+00:09:00.120 --> 00:09:03.500
+There was another rule which
+said that the sum of the
+
+00:09:03.500 --> 00:09:04.500
+eigenvalues
+
+00:09:05.000 --> 00:09:08.750
+is equal to something else,
+which we made a new name for.
+
+00:09:09.380 --> 00:09:10.820
+The sum of the diagonal.
+
+00:09:10.820 --> 00:09:12.320
+Good.
+It's the sum of the diagonal.
+
+00:09:12.320 --> 00:09:15.320
+Do you remember what we called
+that?
+
+00:09:15.320 --> 00:09:16.940
+It's OK.
+It's called the trace of the
+
+00:09:16.940 --> 00:09:18.080
+matrix.
+This is a new term.
+
+00:09:31.500 --> 00:09:33.260
+So for this matrix,
+
+00:09:33.260 --> 00:09:36.200
+the eigenvalues has two of them.
+
+00:09:36.200 --> 00:09:38.500
+They happen to be different,
+though as we will see
+
+00:09:38.500 --> 00:09:42.780
+in some examples today and next
+class, a matrix can have the
+
+00:09:42.780 --> 00:09:45.760
+same eigenvalue multiple times.
+
+00:09:45.760 --> 00:09:46.660
+But for now,
+
+00:09:46.660 --> 00:09:49.620
+this matrix has two different
+eigenvalues.
+
+00:09:49.620 --> 00:09:50.400
+What are they?
+
+00:09:50.400 --> 00:09:52.240
+They're two numbers that add up
+to 10.
+
+00:09:52.240 --> 00:09:55.500
+Sorry, they add up to 7, and
+they multiply to 10.
+
+00:09:55.500 --> 00:09:56.460
+5 and 2.
+
+00:09:56.460 --> 00:09:57.460
+Good.
+
+00:10:02.220 --> 00:10:07.200
+So this matrix is lambda 1
+equals 5 and lambda 2 equals 2.
+
+00:10:07.200 --> 00:10:09.100
+All right.
+
+00:10:10.800 --> 00:10:13.560
+So those are the eigenvalues.
+What are the corresponding
+
+00:10:13.560 --> 00:10:14.560
+eigenvectors?
+
+00:10:15.240 --> 00:10:17.100
+I want you to try and figure
+that out.
+
+00:10:17.100 --> 00:10:18.820
+Find the eigenvector
+
+00:10:18.820 --> 00:10:24.100
+for each eigenvalue.
+
+00:10:24.620 --> 00:10:29.040
+I want you to do that.
+
+00:10:29.040 --> 00:10:32.790
+Find an eigenvector for each
+eigenvalue.
+
+00:10:33.760 --> 00:10:39.760
+Work on this for a minute or so.
+
+00:10:45.540 --> 00:10:47.580
+It doesn't look like an audio
+vector to me.
+
+00:10:47.580 --> 00:10:48.580
+Heh.
+
+00:12:00.320 --> 00:12:09.400
+It's
+
+00:12:09.400 --> 00:12:10.400
+good.
+
+00:12:18.520 --> 00:12:23.770
+OK, so what are we trying here?
+
+00:12:28.560 --> 00:12:33.810
+Let's maybe go to a new page.
+
+00:12:41.860 --> 00:12:45.060
+I said one eigenvalue is 5.
+
+00:12:45.060 --> 00:12:49.420
+How do you find a corresponding
+eigenvector?
+
+00:12:49.420 --> 00:12:50.060
+Go for it.
+
+00:12:50.060 --> 00:12:52.560
+I did a system of equations.
+
+00:12:52.560 --> 00:12:58.560
+So I did 4 times x1 plus x2
+equals 5x1.
+
+00:13:00.420 --> 00:13:03.000
+So where did that system come
+from? Oh, yeah, so it came from
+
+00:13:03.000 --> 00:13:05.980
+basically just taking an
+arbitrary vector, x1, x2, on the
+
+00:13:05.980 --> 00:13:08.900
+right side.
+And then you can essentially
+
+00:13:08.900 --> 00:13:11.900
+just multiply it and create two
+different equations.
+
+00:13:11.900 --> 00:13:13.840
+Exactly.
+The whole idea here is that an
+
+00:13:13.840 --> 00:13:17.820
+eigenvector for lambda equals 5
+is just a vector.
+
+00:13:17.940 --> 00:13:19.620
+You can call it whatever you
+want, x1, x2.
+
+00:13:19.620 --> 00:13:20.920
+I'll use ab,
+
+00:13:20.920 --> 00:13:23.680
+where if you multiply it by the
+matrix, what comes out is 5a and
+
+00:13:23.680 --> 00:13:25.600
+5b.
+That's all we're looking for.
+
+00:13:28.140 --> 00:13:31.080
+Now, as we saw last class,
+
+00:13:31.080 --> 00:13:33.760
+if you work out both of these
+equations, they tell you the
+
+00:13:33.760 --> 00:13:36.980
+same thing.
+The first one tells you 4a plus
+
+00:13:36.980 --> 00:13:40.880
+b equals 5a, which just tells
+you a equals b.
+
+00:13:40.880 --> 00:13:46.340
+And the second one tells you 2a
+plus 3b equals 5b, which tells
+
+00:13:46.340 --> 00:13:48.000
+you 2a equals b,
+
+00:13:48.000 --> 00:13:51.380
+2b, which means a equals b also.
+
+00:13:51.380 --> 00:13:52.900
+Okay, so we have two equations,
+
+00:13:52.900 --> 00:13:56.360
+but there's not just a single
+solution.
+
+00:13:56.360 --> 00:14:00.110
+How many solutions are there?
+
+00:14:00.340 --> 00:14:01.340
+Yeah.
+
+00:14:01.520 --> 00:14:04.160
+Does that make sense or no?
+
+00:14:04.160 --> 00:14:08.460
+Why? Why is this what we'd
+expect?
+
+00:14:08.460 --> 00:14:11.240
+No, I agree with that, but in
+the context of the eigenvalue
+
+00:14:11.240 --> 00:14:12.040
+thing,
+
+00:14:12.040 --> 00:14:14.900
+why does it make sense that
+there's not just one answer to
+
+00:14:14.900 --> 00:14:18.340
+what is the eigenvector for this
+eigenvalue?
+
+00:14:18.340 --> 00:14:22.090
+Why are there multiple answers
+to that question?
+
+00:14:22.280 --> 00:14:23.280
+Okay.
+
+00:14:24.020 --> 00:14:27.770
+Why are we seeing infinitely
+many possible eigenvectors?
+
+00:14:27.840 --> 00:14:31.740
+Any scalar multiple of one of
+the eigenvectors is also an
+
+00:14:31.740 --> 00:14:33.020
+eigenvector? Exactly.
+
+00:14:33.020 --> 00:14:36.800
+We should expect there to be an
+entire line of eigenvectors.
+
+00:14:36.800 --> 00:14:39.160
+Any scalar multiple of an
+eigenvector is also an
+
+00:14:39.160 --> 00:14:40.160
+eigenvector.
+
+00:14:41.020 --> 00:14:44.770
+Think of it this way.
+
+00:15:00.160 --> 00:15:05.410
+Suppose a times v is equal to
+lambda times v.
+
+00:15:05.640 --> 00:15:08.080
+The question then is, well, what
+happens What happens if you do a
+
+00:15:08.080 --> 00:15:12.400
+times the scalar multiple of v?
+
+00:15:12.400 --> 00:15:13.160
+Well,
+
+00:15:13.160 --> 00:15:16.140
+the scalar can be pulled up
+front,
+
+00:15:16.140 --> 00:15:21.390
+so we're left with c times av.
+
+00:15:21.640 --> 00:15:26.890
+But that is just c times lambda
+v.
+
+00:15:27.140 --> 00:15:28.640
+But that,
+
+00:15:29.000 --> 00:15:31.220
+now c and lambda are both
+scalars.
+
+00:15:31.220 --> 00:15:33.540
+I can write them however way I
+want.
+
+00:15:33.540 --> 00:15:35.380
+That's the same as lambda times
+cv.
+
+00:15:35.380 --> 00:15:37.460
+But now if you look at it,
+
+00:15:37.460 --> 00:15:41.980
+what happened to Cv is I
+multiplied it by a and what came
+
+00:15:41.980 --> 00:15:44.560
+out was lambda times itself.
+
+00:15:44.560 --> 00:15:49.640
+So if v is an eigenvector for a
+particular lambda,
+
+00:15:49.640 --> 00:15:51.890
+Cv also is.
+
+00:15:52.020 --> 00:15:55.300
+So when I ask the question,
+
+00:15:55.300 --> 00:15:59.800
+what is the eigenvector for this
+eigenvalue,
+
+00:16:00.300 --> 00:16:03.920
+that's an ill-formed question.
+there are infinitely many,
+
+00:16:04.980 --> 00:16:07.800
+and they all correspond to
+vectors whose two components in
+
+00:16:07.800 --> 00:16:10.000
+this case are equal to each
+other,
+
+00:16:10.000 --> 00:16:13.780
+which you can think of as the
+line spanned by the vector 1,1.
+
+00:16:13.780 --> 00:16:17.880
+So any vector along that line is
+an eigenvector for this matrix,
+
+00:16:17.880 --> 00:16:20.720
+because if I multiply any of
+these things by A,
+
+00:16:20.720 --> 00:16:21.580
+the matrix,
+
+00:16:21.580 --> 00:16:24.780
+what comes out is five times the
+thing I started with.
+
+00:16:24.780 --> 00:16:26.240
+So what's the easy answer?
+
+00:16:26.240 --> 00:16:30.500
+Let's just say the vector 1,1.
+
+00:16:30.500 --> 00:16:35.000
+That comes from setting A equal
+to 1 and then B also equals 1.
+
+00:16:35.900 --> 00:16:40.600
+What was the other eigenvalue,
+
+00:16:40.880 --> 00:16:42.100
+lambda equals 2,
+
+00:16:42.100 --> 00:16:45.220
+how did you find an eigenvector
+for that?
+
+00:16:45.220 --> 00:16:46.720
+Same strategy,
+
+00:16:51.180 --> 00:16:54.620
+4123 times AB gives you 2A2B.
+
+00:16:54.620 --> 00:16:56.240
+What we now know is that you can
+just look at one of the
+
+00:16:56.240 --> 00:16:59.240
+equations here, if you We have a
+two by two matrix.
+
+00:16:59.240 --> 00:17:02.720
+First one tells you 4a plus b is
+equal to 2a.
+
+00:17:02.720 --> 00:17:07.480
+This tells you b is equal to
+negative 2a.
+
+00:17:07.480 --> 00:17:10.900
+So if we want one solution,
+
+00:17:10.900 --> 00:17:12.820
+just pick a equals 1.
+
+00:17:12.820 --> 00:17:15.980
+That tells you b equals negative
+2.
+
+00:17:15.980 --> 00:17:20.660
+And so the corresponding
+eigenvector is 1, negative 2.
+
+00:17:24.600 --> 00:17:25.460
+All right,
+
+00:17:25.460 --> 00:17:28.020
+and to verify that you did
+everything correctly, it's a
+
+00:17:28.020 --> 00:17:30.720
+good idea to take the
+eigenvector you found, multiply
+
+00:17:30.720 --> 00:17:33.640
+it by the matrix, and make sure
+what comes out is a scalar
+
+00:17:33.640 --> 00:17:35.700
+multiple of the eigenvector.
+
+00:17:35.700 --> 00:17:38.600
+So if I take A and multiply it
+by 1, 1,
+
+00:17:38.600 --> 00:17:40.200
+what comes out?
+
+00:17:40.200 --> 00:17:41.140
+5, 5,
+
+00:17:41.140 --> 00:17:43.400
+which is indeed 5 times the
+thing I started with.
+
+00:17:43.400 --> 00:17:47.460
+If I take a and multiply it by
+1, negative 2,
+
+00:17:47.460 --> 00:17:49.220
+what comes out?
+
+00:17:49.220 --> 00:17:51.980
+2 and negative 4,
+
+00:17:51.980 --> 00:17:54.920
+which indeed is double what I
+started with.
+
+00:17:54.920 --> 00:17:58.000
+So the eigenvectors and
+eigenvalues I've written down
+
+00:17:58.000 --> 00:17:59.500
+work out.
+
+00:18:01.320 --> 00:18:01.900
+OK,
+
+00:18:01.900 --> 00:18:05.180
+questions with where these
+eigenvectors, the v's, and the
+
+00:18:05.180 --> 00:18:06.100
+eigenvalues,
+
+00:18:06.100 --> 00:18:06.800
+the lambdas,
+
+00:18:06.800 --> 00:18:08.020
+came from
+
+00:18:08.020 --> 00:18:10.020
+and what their relationship is?
+
+00:18:10.020 --> 00:18:13.780
+How do we feel about that?
+
+00:18:13.780 --> 00:18:15.940
+Feel okay so far?
+
+00:18:15.940 --> 00:18:18.880
+Okay, so now I want us to think
+about a few more conceptual
+
+00:18:18.880 --> 00:18:19.880
+questions.
+
+00:18:21.460 --> 00:18:23.480
+I'm gonna have you, I want you
+to discuss,
+
+00:18:23.480 --> 00:18:26.160
+I wanna hear some talking here.
+
+00:18:26.160 --> 00:18:27.160
+One,
+
+00:18:27.520 --> 00:18:31.780
+if A has eigenvector
+
+00:18:31.780 --> 00:18:33.800
+V
+
+00:18:35.540 --> 00:18:37.790
+with eigenvalue lambda,
+
+00:18:40.700 --> 00:18:43.860
+what are a
+
+00:18:43.860 --> 00:18:48.660
+squared's
+
+00:18:48.660 --> 00:18:52.240
+eigenvectors and values?
+
+00:18:53.300 --> 00:18:59.300
+What about a cubed or e to the
+power of k?
+
+00:19:06.780 --> 00:19:10.720
+I'm has eigenvector v,
+
+00:19:12.600 --> 00:19:17.880
+does A also have eigenvector
+
+00:19:17.880 --> 00:19:20.920
+v?
+
+00:19:22.680 --> 00:19:23.400
+Okay,
+
+00:19:23.400 --> 00:19:26.280
+two related but different
+questions.
+
+00:19:26.280 --> 00:19:28.840
+I want you to discuss with the
+people near you for a little,
+
+00:19:28.840 --> 00:19:30.920
+and then we'll take these up.
+
+00:19:30.920 --> 00:19:32.320
+Go for it.
+
+00:19:32.320 --> 00:19:35.960
+a has eigenvector v with
+eigenvalue lambda,
+
+00:19:35.960 --> 00:19:39.160
+where a squared eigenvalues
+eigenvalues.
+
+00:19:39.580 --> 00:19:41.180
+There's a theorem for this,
+
+00:19:41.180 --> 00:19:42.180
+right?
+
+00:19:44.600 --> 00:19:46.480
+This was in the notes.
+
+00:19:46.480 --> 00:19:48.600
+This one is just whatever to the
+power of two.
+
+00:19:48.600 --> 00:19:53.100
+We're trying to figure it out.
+
+00:19:55.060 --> 00:19:57.020
+I can factor v,
+
+00:19:57.020 --> 00:20:02.270
+a k, and eigenvalue a k, the
+same eigenvalue, I can factor v.
+
+00:20:03.460 --> 00:20:07.960
+I don't know why, we should
+probably figure out why.
+
+00:20:10.700 --> 00:20:16.380
+And then it was like, shit, I
+didn't go to the
+
+00:20:16.380 --> 00:20:18.260
+lecture room anyway,
+
+00:20:18.260 --> 00:20:21.640
+so I went to her.
+
+00:20:21.640 --> 00:20:23.720
+And then we were also opening a
+link,
+
+00:20:23.720 --> 00:20:26.000
+and she was like,
+
+00:20:26.000 --> 00:20:27.720
+did he come in like this?
+
+00:20:27.720 --> 00:20:31.960
+Yeah, he came in like this.
+
+00:20:31.960 --> 00:20:35.100
+No,
+
+00:20:35.320 --> 00:20:38.460
+so like
+
+00:21:02.640 --> 00:21:05.040
+How can we prove that,
+
+00:21:05.040 --> 00:21:06.040
+like,
+
+00:21:06.640 --> 00:21:09.380
+we'll land the thing?
+
+00:21:09.380 --> 00:21:11.760
+Well, because now we know that
+it's A, A, B,
+
+00:21:11.760 --> 00:21:13.280
+thinking would happen.
+
+00:21:13.280 --> 00:21:14.280
+Yeah,
+
+00:21:14.500 --> 00:21:16.560
+so it probably has the same,
+
+00:21:16.560 --> 00:21:18.860
+that's what I'm talking about.
+
+00:21:18.860 --> 00:21:20.320
+Oh, like that.
+
+00:21:20.320 --> 00:21:21.480
+That makes sense.
+
+00:21:21.480 --> 00:21:26.730
+You're doing like C? Would it be
+like an induction?
+
+00:21:30.260 --> 00:21:33.460
+Let's address the first prompt.
+
+00:21:33.460 --> 00:21:37.960
+Suppose A has eigenvector v with
+eigenvalue lambda.
+
+00:21:38.820 --> 00:21:41.700
+What does that tell you about A
+squared's eigenvalues and
+
+00:21:41.700 --> 00:21:42.700
+eigenvectors?
+
+00:21:42.860 --> 00:21:45.110
+What did we
+
+00:21:46.940 --> 00:21:49.940
+What did we here?
+
+00:21:50.680 --> 00:21:51.680
+Yeah.
+
+00:21:52.160 --> 00:21:55.160
+Same eigenvector but squared
+C-term.
+
+00:21:55.380 --> 00:21:57.020
+Okay, let's take a look.
+
+00:21:57.020 --> 00:21:57.640
+Well, squared,
+
+00:21:57.640 --> 00:21:59.180
+not C-term, but the lambda.
+
+00:21:59.180 --> 00:21:59.600
+Good.
+
+00:21:59.600 --> 00:22:00.140
+Okay,
+
+00:22:00.140 --> 00:22:03.890
+so let's suppose AV is
+
+00:22:03.900 --> 00:22:06.200
+equal to lambda V.
+
+00:22:06.200 --> 00:22:09.250
+The question we're asking about
+is, well, then what is A squared
+
+00:22:09.250 --> 00:22:10.250
+v?
+
+00:22:11.570 --> 00:22:15.850
+Can we see if this is equal to
+something else type v?
+
+00:22:15.850 --> 00:22:16.690
+All right.
+
+00:22:16.690 --> 00:22:19.550
+Well, how did you think about
+this?
+
+00:22:19.550 --> 00:22:23.110
+I honestly just checked it
+against the example you gave us
+
+00:22:23.110 --> 00:22:24.630
+and saw that it was squared.
+
+00:22:24.630 --> 00:22:26.750
+But I just realized you could
+just split it up into a times
+
+00:22:26.750 --> 00:22:27.050
+Yeah,
+
+00:22:27.050 --> 00:22:28.570
+OK.
+So what you're saying you did is
+
+00:22:28.570 --> 00:22:30.290
+you went here, you squared it,
+
+00:22:30.290 --> 00:22:33.450
+and saw that it had eigenvalues
+of 25 and 4? Yeah.
+
+00:22:33.450 --> 00:22:33.870
+Yeah,
+
+00:22:33.870 --> 00:22:35.470
+with the same eigenvectors.
+
+00:22:35.470 --> 00:22:36.950
+Yeah, OK.
+
+00:22:36.950 --> 00:22:39.650
+And that definitely works.
+And if you don't believe this,
+
+00:22:39.650 --> 00:22:41.870
+you should try that yourself.
+Just take a matrix,
+
+00:22:41.870 --> 00:22:43.850
+find its eigenvalues and
+eigenvectors,
+
+00:22:43.850 --> 00:22:47.490
+square it, and then find its
+eigenvalues and eigenvectors.
+
+00:22:47.490 --> 00:22:50.130
+But how can we see this more
+generally?
+
+00:22:50.130 --> 00:22:54.930
+If we know for sure this is
+true,
+
+00:22:54.930 --> 00:22:57.670
+like we're given just this,
+
+00:22:57.670 --> 00:22:59.830
+we'll color this something
+different,
+
+00:22:59.830 --> 00:23:02.870
+and then we say, OK, well, let's
+check out what happens if you
+
+00:23:02.870 --> 00:23:07.190
+multiply A squared, which is a
+new matrix, by v.
+
+00:23:07.190 --> 00:23:12.440
+Well, I can break this into A
+times AV,
+
+00:23:13.170 --> 00:23:15.420
+perfectly legal interpretation.
+
+00:23:16.070 --> 00:23:17.570
+But then,
+
+00:23:17.910 --> 00:23:22.130
+A times AV is the same as A
+times lambda v,
+
+00:23:22.130 --> 00:23:26.410
+using the fact that lambda is an
+eigenvalue of A for eigenvector
+
+00:23:26.410 --> 00:23:27.410
+v.
+
+00:23:27.830 --> 00:23:31.230
+But then I can pull out the
+lambda up front,
+
+00:23:31.230 --> 00:23:35.730
+and this gives me lambda times
+AV,
+
+00:23:35.930 --> 00:23:39.510
+but that gives me lambda times
+lambda v,
+
+00:23:39.510 --> 00:23:41.230
+which is lambda squared.
+
+00:23:41.230 --> 00:23:45.090
+So that shows you if v is an
+eigenvector of A,
+
+00:23:45.090 --> 00:23:49.290
+it's also an eigenvector of A
+squared just with the eigenvalue
+
+00:23:49.290 --> 00:23:51.540
+itself being squared.
+
+00:23:52.170 --> 00:23:53.690
+So if you got to guess,
+
+00:23:53.690 --> 00:23:58.030
+how does this extend to A cubed?
+
+00:23:58.030 --> 00:23:59.530
+You have the same eigenvector,
+
+00:23:59.530 --> 00:24:03.830
+but lambda gets cubed.
+Okay, how does this extend to a
+
+00:24:03.830 --> 00:24:07.580
+to the power of k?
+
+00:24:09.170 --> 00:24:13.070
+You could repeat this process
+and you'd see it's lambda to the
+
+00:24:13.070 --> 00:24:15.320
+k times v.
+
+00:24:15.490 --> 00:24:18.490
+It's important that you see it's
+lambda to the power of k rather
+
+00:24:18.490 --> 00:24:21.170
+than lambda multiplied by k.
+
+00:24:21.170 --> 00:24:24.130
+Because every time we raise this
+exponent by one,
+
+00:24:24.130 --> 00:24:27.450
+we introduce a new like
+multiplication factor of lambda.
+
+00:24:27.450 --> 00:24:30.150
+So lambda is being multiplied by
+itself,
+
+00:24:30.150 --> 00:24:31.650
+k times.
+
+00:24:32.410 --> 00:24:35.690
+Are we comfortable with where
+that's coming from?
+
+00:24:35.690 --> 00:24:37.090
+OK, that's important.
+We're going to use that later
+
+00:24:37.090 --> 00:24:39.970
+today when we talk about this
+whole Markov chain thing.
+
+00:24:39.970 --> 00:24:40.750
+All right.
+
+00:24:40.750 --> 00:24:42.610
+What I was asking about in the
+second part,
+
+00:24:42.610 --> 00:24:44.410
+if you read carefully, the
+second part kind of told you the
+
+00:24:44.410 --> 00:24:45.690
+answer to the first part.
+
+00:24:45.690 --> 00:24:48.010
+It's asking about the converse
+to this.
+
+00:24:48.010 --> 00:24:50.730
+If a squared has an eigenvector
+of v,
+
+00:24:50.730 --> 00:24:54.450
+does it mean that a also for
+sure has an eigenvector of v?
+
+00:24:54.450 --> 00:24:56.770
+The first part tells us that
+there are some cases is in which
+
+00:24:56.770 --> 00:24:58.450
+this is true.
+
+00:24:58.450 --> 00:25:03.790
+If you start with a matrix A and
+then square it,
+
+00:25:03.790 --> 00:25:07.610
+then of course A and A squared
+from the first part have shared
+
+00:25:07.610 --> 00:25:08.610
+eigenvectors.
+
+00:25:10.210 --> 00:25:13.550
+But what if you have,
+
+00:25:13.550 --> 00:25:17.950
+if you start with A who has an
+eigenvector and then square it,
+
+00:25:17.950 --> 00:25:20.130
+then A squared has the same
+eigenvectors.
+
+00:25:20.130 --> 00:25:21.950
+But this is asking about
+something subtly different.
+
+00:25:21.950 --> 00:25:26.410
+But if a squared has an
+eigenvector of v,
+
+00:25:26.410 --> 00:25:30.210
+does a also have that same
+eigenvector?
+
+00:25:30.210 --> 00:25:32.970
+This is a conceptual example,
+
+00:25:32.970 --> 00:25:36.690
+sort of related to things that
+were on the midterm,
+
+00:25:36.690 --> 00:25:38.470
+sort of related to there was a
+homework question.
+
+00:25:38.470 --> 00:25:40.630
+I don't remember which homework
+it was, homework five,
+
+00:25:40.630 --> 00:25:42.090
+maybe six or seven,
+
+00:25:42.090 --> 00:25:44.770
+where you had to find a matrix
+
+00:25:44.770 --> 00:25:47.850
+where a to the sixth was equal
+to the identity, but a was not
+
+00:25:47.850 --> 00:25:49.350
+the identity.
+
+00:25:58.870 --> 00:26:02.910
+And the idea is yeah my mind is
+kind of the same like we're just
+
+00:26:02.910 --> 00:26:06.330
+raising it to like the one half
+power and if the first one holds
+
+00:26:06.330 --> 00:26:10.650
+and they should hold so you're
+saying you think it's true yeah
+
+00:26:10.650 --> 00:26:15.830
+okay okay how about this I'll
+tell you this it's not true yeah
+
+00:26:15.830 --> 00:26:20.250
+I was thinking if A squared
+equals the identity,
+
+00:26:20.250 --> 00:26:24.290
+but it's not the identity, then
+it would not...
+
+00:26:24.290 --> 00:26:27.630
+Thinking along the right lines,
+
+00:26:27.630 --> 00:26:29.210
+how about this?
+
+00:26:29.210 --> 00:26:30.370
+Okay, yeah, go for it.
+
+00:26:30.370 --> 00:26:31.270
+I was just going to say,
+
+00:26:31.270 --> 00:26:33.770
+I think in the homework problem
+that you're talking about, we
+
+00:26:33.770 --> 00:26:35.450
+used negative i,
+
+00:26:35.450 --> 00:26:38.210
+so maybe we could use that here
+somewhere.
+
+00:26:38.210 --> 00:26:40.460
+But negative i,
+
+00:26:41.250 --> 00:26:46.530
+you're all sort of roughly on
+the right track, but not
+
+00:26:46.530 --> 00:26:47.530
+exactly.
+
+00:26:48.530 --> 00:26:50.730
+Think in terms of rotations.
+
+00:26:50.730 --> 00:26:52.450
+How about this? As an aside,
+let's just think about
+
+00:26:52.450 --> 00:26:53.450
+rotations.
+
+00:26:59.170 --> 00:27:01.420
+What if, remember,
+
+00:27:02.530 --> 00:27:05.750
+we've seen a few times that in
+R2,
+
+00:27:05.750 --> 00:27:09.730
+the matrix that rotates
+counterclockwise by theta is cos
+
+00:27:09.730 --> 00:27:12.150
+theta, negative sine theta,
+
+00:27:12.150 --> 00:27:15.150
+sine theta, cos theta.
+
+00:27:16.350 --> 00:27:21.030
+As an example, suppose we let
+theta be 90 degrees.
+
+00:27:22.130 --> 00:27:23.590
+Okay, so we're rotating,
+
+00:27:23.590 --> 00:27:24.950
+we're, you know, we're
+constructing a matrix whose
+
+00:27:24.950 --> 00:27:28.350
+action it takes on any vector
+you multiply it by is that it
+
+00:27:28.350 --> 00:27:31.250
+rotates it by 90 degrees.
+
+00:27:31.250 --> 00:27:32.810
+What does that give you?
+
+00:27:32.810 --> 00:27:33.130
+Well,
+
+00:27:33.130 --> 00:27:34.590
+cos of 90 is 0,
+
+00:27:34.590 --> 00:27:36.570
+sine of 90 is 1,
+
+00:27:36.570 --> 00:27:38.570
+sine of 90 is 1, so you have a
+negative 1 and then you have a
+
+00:27:38.570 --> 00:27:39.570
+0.
+
+00:27:41.310 --> 00:27:45.790
+All right.
+So what are the eigenvectors of
+
+00:27:45.790 --> 00:27:47.290
+this matrix?
+
+00:27:54.330 --> 00:27:56.230
+And again, you should think
+about this conceptually.
+
+00:27:56.230 --> 00:27:58.330
+Don't start doing some algebra.
+
+00:27:58.330 --> 00:27:59.070
+This matrix,
+
+00:27:59.070 --> 00:28:02.830
+what it does to any vector that
+you multiply it by,
+
+00:28:02.830 --> 00:28:05.710
+it rotates at 90 degrees.
+
+00:28:05.710 --> 00:28:10.210
+So what are the eigenvectors of
+this matrix?
+
+00:28:16.910 --> 00:28:20.660
+What are the eigenvectors of
+this matrix?
+
+00:28:23.550 --> 00:28:25.650
+Was your answer anything?
+
+00:28:25.650 --> 00:28:28.390
+It's the complement of that.
+
+00:28:28.390 --> 00:28:29.390
+Nothing.
+
+00:28:29.690 --> 00:28:32.570
+What vector could point in the
+same direction after you rotate
+
+00:28:32.570 --> 00:28:34.470
+it by 90 degrees?
+
+00:28:34.470 --> 00:28:36.030
+It just doesn't happen.
+
+00:28:36.030 --> 00:28:37.850
+Right? And remember, the
+geometric interpretation of an
+
+00:28:37.850 --> 00:28:40.570
+eigenvector is that it's a
+vector who lives on the same
+
+00:28:40.570 --> 00:28:43.250
+line after it gets multiplied by
+the matrix,
+
+00:28:43.250 --> 00:28:45.910
+what changes is that it just
+gets stretched by some amount.
+
+00:28:45.910 --> 00:28:48.270
+And it may be multiplied by a
+negative scalar.
+
+00:28:48.270 --> 00:28:49.790
+So its direction could be the
+opposite.
+
+00:28:49.790 --> 00:28:52.290
+But it still lives on the same
+line.
+
+00:28:52.290 --> 00:28:55.650
+But if I'm rotating by 90
+degrees or 30 degrees or
+
+00:28:55.650 --> 00:28:56.990
+something like that,
+
+00:28:56.990 --> 00:29:00.850
+no vector is still going to live
+on the same line.
+
+00:29:00.850 --> 00:29:01.970
+Do you agree with that?
+
+00:29:01.970 --> 00:29:05.650
+So a possible outcome here is
+that a matrix just might not
+
+00:29:05.650 --> 00:29:07.900
+have any eigenvectors.
+
+00:29:08.750 --> 00:29:13.250
+Or it has no real value,
+
+00:29:15.830 --> 00:29:16.830
+eigenvectors,
+
+00:29:18.130 --> 00:29:19.630
+or eigenvalues.
+
+00:29:21.890 --> 00:29:24.750
+As we're soon about to see,
+every matrix does have, every n
+
+00:29:24.750 --> 00:29:28.130
+by n matrix does have n
+eigenvalues,
+
+00:29:28.130 --> 00:29:29.810
+but they could be complex
+numbers.
+
+00:29:29.810 --> 00:29:32.010
+And this matrix,
+
+00:29:32.010 --> 00:29:35.010
+its eigenvalues are complex
+numbers.
+
+00:29:36.850 --> 00:29:38.350
+All right?
+
+00:29:39.650 --> 00:29:41.590
+But suppose we ignore,
+
+00:29:41.590 --> 00:29:45.230
+suppose we restrict ourselves to
+just thinking about real numbers
+
+00:29:45.230 --> 00:29:46.230
+now.
+
+00:29:47.510 --> 00:29:51.810
+If a squared is an eigenvector
+of v in Rn,
+
+00:29:51.810 --> 00:29:54.470
+does a also have that
+eigenvector?
+
+00:29:54.470 --> 00:29:57.530
+What is the counterexample to
+this? The answer, in general, is
+
+00:29:57.530 --> 00:29:58.190
+no,
+
+00:29:58.190 --> 00:30:00.440
+or not necessarily.
+
+00:30:05.330 --> 00:30:08.330
+What is the counterexample?
+
+00:30:08.670 --> 00:30:10.990
+And I kind of told it to you,
+but I want you to explain to me
+
+00:30:10.990 --> 00:30:13.990
+why it's a counterexample.
+
+00:30:16.590 --> 00:30:17.450
+Yeah?
+
+00:30:17.450 --> 00:30:21.370
+Because if you do the 90-degree
+rotation twice in the middle to
+
+00:30:21.370 --> 00:30:24.630
+180 degrees, so then your
+eigenvector would be like,
+
+00:30:24.630 --> 00:30:26.230
+your eigenvalue would be
+negative 1, because it just
+
+00:30:26.230 --> 00:30:27.370
+flips it that way.
+
+00:30:27.370 --> 00:30:27.850
+Yeah,
+
+00:30:27.850 --> 00:30:28.850
+exactly.
+
+00:30:29.550 --> 00:30:33.810
+If we let A be this 90-degree
+rotation matrix,
+
+00:30:33.810 --> 00:30:37.430
+then A squared applies that
+rotation twice,
+
+00:30:37.430 --> 00:30:40.830
+so it corresponds to a rotation
+of 180 degrees.
+
+00:30:40.830 --> 00:30:44.010
+And what vector lives on the
+same line after it's rotated 180
+
+00:30:44.010 --> 00:30:45.770
+degrees? Every vector.
+
+00:30:45.770 --> 00:30:49.170
+So every vector would be an
+eigenvector of A squared here,
+
+00:30:49.170 --> 00:30:52.210
+but no real vector would be an
+eigenvector of A.
+
+00:30:52.210 --> 00:30:54.670
+All right.
+
+00:30:57.990 --> 00:30:59.490
+So counterexample.
+
+00:31:03.770 --> 00:31:06.610
+Let A be that matrix we just
+wrote over there,
+
+00:31:06.610 --> 00:31:07.010
+0,
+
+00:31:07.010 --> 00:31:08.530
+1, negative 1, 0.
+
+00:31:08.530 --> 00:31:12.130
+It was a 90 degree rotation.
+
+00:31:12.130 --> 00:31:14.170
+a-squared
+
+00:31:14.170 --> 00:31:19.410
+is a
+
+00:31:19.410 --> 00:31:20.930
+180-degree rotation.
+
+00:31:23.610 --> 00:31:27.870
+All vectors in R2
+
+00:31:27.870 --> 00:31:31.070
+are eigenvectors
+
+00:31:31.070 --> 00:31:36.910
+with lambda equals negative 1,
+
+00:31:38.170 --> 00:31:43.270
+But A has no real eigenvector.
+
+00:31:46.750 --> 00:31:50.030
+So the forward direction is sort
+of conceptually simpler.
+
+00:31:50.030 --> 00:31:52.050
+If A has an eigenvector of v,
+
+00:31:52.050 --> 00:31:53.670
+h squared also has that same
+eigenvector.
+
+00:31:53.670 --> 00:31:55.710
+And A to the 4 also has that
+same eigenvector.
+
+00:31:55.710 --> 00:31:58.290
+And A to the 72 also has that
+same eigenvector.
+
+00:31:58.290 --> 00:32:01.290
+But working backwards is
+trickier.
+
+00:32:01.950 --> 00:32:05.750
+Intuitively, if the eigenvalue
+is negative, you can't take the
+
+00:32:05.750 --> 00:32:07.190
+square root.
+Yeah, that's a good way to think
+
+00:32:07.190 --> 00:32:08.690
+about it.
+
+00:32:09.650 --> 00:32:12.650
+If a squared has a negative
+eigenvalue
+
+00:32:12.650 --> 00:32:13.890
+then a
+
+00:32:13.890 --> 00:32:16.870
+Couldn't have had that Couldn't
+have had the square root of that
+
+00:32:16.870 --> 00:32:18.530
+as an eigenvalue
+
+00:32:18.530 --> 00:32:19.530
+Good
+
+00:32:22.550 --> 00:32:25.410
+So suddenly in here we
+introduced another example,
+
+00:32:25.410 --> 00:32:28.990
+which I wanted us to think about
+which is is
+
+00:32:28.990 --> 00:32:34.550
+the identity
+
+00:32:34.550 --> 00:32:35.350
+matrix.
+
+00:32:35.350 --> 00:32:39.650
+Let's just for now consider the
+2 by 2 identity.
+
+00:32:39.650 --> 00:32:43.400
+What are its eigenvalues and
+eigenvectors?
+
+00:32:50.730 --> 00:32:51.910
+Yeah.
+Would it be anything?
+
+00:32:52.270 --> 00:32:53.930
+Yeah.
+Every vector in R2 is an
+
+00:32:53.930 --> 00:32:55.450
+eigenvector of this.
+
+00:32:55.450 --> 00:32:58.610
+Why? because what comes out when
+you multiply it by this matrix
+
+00:32:58.610 --> 00:33:00.890
+is a scalar multiple of what you
+started with.
+
+00:33:00.890 --> 00:33:02.590
+It's exactly what you started
+with.
+
+00:33:02.590 --> 00:33:04.510
+So what's the corresponding
+eigenvalue?
+
+00:33:04.510 --> 00:33:05.350
+1.
+
+00:33:05.350 --> 00:33:06.290
+Good.
+
+00:33:06.290 --> 00:33:10.330
+So i has eigenvalue 1.
+
+00:33:11.810 --> 00:33:16.370
+Every vector in R2
+
+00:33:16.370 --> 00:33:19.470
+is an eigenvector.
+
+00:33:22.510 --> 00:33:26.310
+So this seems like a special
+case relative to the examples we
+
+00:33:26.310 --> 00:33:27.650
+saw previously.
+
+00:33:27.650 --> 00:33:30.750
+If we look at the very first
+example we started with,
+
+00:33:30.750 --> 00:33:33.190
+this matrix had two different
+eigenvalues,
+
+00:33:33.190 --> 00:33:34.510
+5 and 2,
+
+00:33:34.510 --> 00:33:38.550
+and two different eigenvectors,
+each of which live on their own
+
+00:33:38.550 --> 00:33:39.510
+line.
+
+00:33:39.510 --> 00:33:43.050
+But if I took some arbitrary
+vector in R2,
+
+00:33:43.050 --> 00:33:46.050
+it's not an eigenvector.
+
+00:33:46.970 --> 00:33:48.070
+All right?
+
+00:33:48.070 --> 00:33:52.050
+The eigenvectors in R2 for this
+matrix A
+
+00:33:52.050 --> 00:33:54.350
+live on two very specific lines,
+
+00:33:54.350 --> 00:33:56.110
+the line spanned by 1, 1
+
+00:33:56.110 --> 00:33:57.990
+and the line spanned by 1,
+
+00:33:57.990 --> 00:33:58.930
+negative 2.
+
+00:33:58.930 --> 00:34:00.810
+If I took some vector that isn't
+on either of those lines, it
+
+00:34:00.810 --> 00:34:03.450
+wouldn't be an eigenvector of
+this matrix A.
+
+00:34:03.450 --> 00:34:06.590
+Again, if you take the vector,
+say, like 1, 0, for example,
+
+00:34:06.590 --> 00:34:09.550
+you get 4, 2, which is not an
+eigenvector.
+
+00:34:09.550 --> 00:34:12.470
+But for some reason, the
+identity matrix
+
+00:34:12.470 --> 00:34:17.230
+seems to have this special
+property that any vector in R2
+
+00:34:17.230 --> 00:34:20.210
+is an eigenvector of it.
+
+00:34:20.210 --> 00:34:23.210
+And the general property we're
+getting at here
+
+00:34:23.210 --> 00:34:26.630
+is that some eigenvalues can be
+repeated.
+
+00:34:26.630 --> 00:34:30.330
+And instead of having a line of
+eigenvectors,
+
+00:34:30.330 --> 00:34:34.910
+it may have a larger subspace of
+eigenvectors called an
+
+00:34:34.910 --> 00:34:35.910
+eigenspace.
+
+00:34:37.310 --> 00:34:40.350
+And that's the thing that we are
+building up towards over the
+
+00:34:40.350 --> 00:34:41.550
+next few lectures.
+
+00:34:41.550 --> 00:34:44.350
+In general, when we look at
+larger matrices, We will have
+
+00:34:44.350 --> 00:34:48.110
+different eigenvalues and they
+may each be repeated a different
+
+00:34:48.110 --> 00:34:51.830
+number of times and as we will
+see there are different
+
+00:34:51.830 --> 00:34:55.150
+Notions of repetition as well
+
+00:34:55.150 --> 00:34:57.930
+Okay, that's where we're headed
+
+00:34:57.930 --> 00:35:01.990
+But for now I want to return to
+the idea of finding eigenvalues
+
+00:35:01.990 --> 00:35:03.490
+in practice
+
+00:35:03.690 --> 00:35:06.610
+When you can't just like eyeball
+them and use these nice rules
+
+00:35:06.610 --> 00:35:09.530
+What how would we find the
+eigenvalues of a 17 by 17
+
+00:35:09.530 --> 00:35:13.790
+matrix, right? Even if I tell
+you that the product of the
+
+00:35:13.790 --> 00:35:17.030
+eigenvalues is the determinant
+and the sum is the sum of the
+
+00:35:17.030 --> 00:35:20.190
+diagonal, that's still only two
+facts about them.
+
+00:35:20.190 --> 00:35:22.210
+That's not enough information to
+figure out what all 17
+
+00:35:22.210 --> 00:35:23.830
+eigenvalues are.
+So how would I do that in
+
+00:35:23.830 --> 00:35:24.830
+general?
+
+00:35:25.350 --> 00:35:28.810
+Well, the general technique is
+using what's called the
+
+00:35:28.810 --> 00:35:29.810
+characteristic
+
+00:35:31.850 --> 00:35:32.850
+polynomial.
+
+00:35:34.650 --> 00:35:37.250
+And we briefly mentioned this at
+the end of last Thursday's
+
+00:35:37.250 --> 00:35:40.310
+class, but we'll recap the logic
+here.
+
+00:35:40.310 --> 00:35:44.470
+So the idea is I want to be able
+to find eigenvalues of a square
+
+00:35:44.470 --> 00:35:45.470
+matrix.
+
+00:35:46.070 --> 00:35:48.970
+Finding eigenvalues is the hard
+part.
+
+00:35:48.970 --> 00:35:50.470
+And if I have an eigenvalue,
+
+00:35:50.470 --> 00:35:51.030
+well,
+
+00:35:51.030 --> 00:35:53.130
+not hard necessarily, but it's
+easier to keep track of because
+
+00:35:53.130 --> 00:35:55.390
+an eigenvalue is just a single
+number.
+
+00:35:55.390 --> 00:35:57.190
+And once I give you an
+eigenvalue,
+
+00:35:57.190 --> 00:35:59.370
+finding an eigenvector is not so
+complicated.
+
+00:35:59.370 --> 00:36:02.370
+Because if I give you an
+eigenvalue,
+
+00:36:02.370 --> 00:36:04.750
+to find the eigenvector, you can
+set up a system that looks just
+
+00:36:04.750 --> 00:36:06.810
+like this one.
+All right, so if you have the
+
+00:36:06.810 --> 00:36:09.450
+eigenvalues, you can find
+everything else.
+
+00:36:09.450 --> 00:36:11.530
+So how do you find those
+eigenvalues?
+
+00:36:11.530 --> 00:36:14.430
+Hopefully, we can construct some
+sort of condition involving
+
+00:36:14.430 --> 00:36:15.810
+lambda here.
+
+00:36:15.810 --> 00:36:19.290
+And how did we arrive at that
+characteristic polynomial?
+
+00:36:19.290 --> 00:36:21.750
+At the very end of this
+derivation, we came up with this
+
+00:36:21.750 --> 00:36:23.390
+characteristic polynomial,
+
+00:36:24.190 --> 00:36:28.690
+which was the determinant of a
+minus lambda i.
+
+00:36:28.910 --> 00:36:30.390
+How did we think of that?
+
+00:36:30.390 --> 00:36:34.140
+Where did that come from?
+
+00:36:41.530 --> 00:36:42.710
+Where did,
+
+00:36:42.710 --> 00:36:46.460
+like, who cooked this up?
+
+00:36:48.330 --> 00:36:49.050
+Yeah.
+
+00:36:49.050 --> 00:36:52.210
+We took lambda v to the other
+side.
+
+00:36:52.210 --> 00:36:52.750
+Good.
+
+00:36:52.750 --> 00:36:56.500
+We subtracted lambda v here.
+
+00:36:56.730 --> 00:36:59.990
+And as v is common,
+
+00:36:59.990 --> 00:37:01.770
+we factored out.
+
+00:37:01.770 --> 00:37:02.770
+Excellent.
+
+00:37:03.730 --> 00:37:07.070
+So we have A minus something
+times V is equal to the zero
+
+00:37:07.070 --> 00:37:11.150
+vector, by the way, not the
+number zero because matrix times
+
+00:37:11.150 --> 00:37:12.710
+vector is a vector.
+
+00:37:12.710 --> 00:37:16.150
+What did I put inside here? A
+minus what?
+
+00:37:16.150 --> 00:37:18.110
+The lambda I?
+
+00:37:18.110 --> 00:37:19.490
+Yeah.
+Why is there an I there?
+
+00:37:21.730 --> 00:37:22.730
+Yeah.
+
+00:37:23.290 --> 00:37:23.810
+Thanks.
+
+00:37:23.810 --> 00:37:24.810
+Okay.
+
+00:37:24.870 --> 00:37:25.950
+Go for it.
+
+00:37:25.950 --> 00:37:28.970
+Oh, because you can't subtract
+the scalar from the matrix.
+
+00:37:28.970 --> 00:37:30.850
+Exactly.
+If we just wrote A minus lambda,
+
+00:37:30.970 --> 00:37:35.430
+that would be sort of invalid
+here, because this is a matrix
+
+00:37:35.430 --> 00:37:37.050
+and this is a scalar.
+
+00:37:37.050 --> 00:37:38.890
+If you want to subtract the
+matrix by something, it's got to
+
+00:37:38.890 --> 00:37:40.250
+be another matrix.
+
+00:37:40.250 --> 00:37:42.250
+That's what we implicitly did
+here,
+
+00:37:42.250 --> 00:37:45.410
+is we wrote this as lambda IV.
+You can toss this identity
+
+00:37:45.410 --> 00:37:48.230
+matrix wherever you'd like.
+
+00:37:48.230 --> 00:37:50.550
+Doesn't change a value.
+
+00:37:50.550 --> 00:37:54.300
+But what is this saying
+conceptually?
+
+00:37:54.770 --> 00:38:00.020
+This third line here, what is it
+saying?
+
+00:38:01.950 --> 00:38:06.330
+It says v is blank.
+
+00:38:07.390 --> 00:38:09.850
+In the null space of A minus
+lambda I.
+
+00:38:09.850 --> 00:38:13.450
+Good.
+It's in the null space of A
+
+00:38:13.450 --> 00:38:18.150
+minus lambda I, because I'm
+multiplying A minus lambda I by
+
+00:38:18.150 --> 00:38:18.930
+this v,
+
+00:38:18.930 --> 00:38:20.850
+and I'm getting turned into the
+0 vector.
+
+00:38:20.850 --> 00:38:23.810
+And remember, a prerequisite of
+being an eigenvector
+
+00:38:23.810 --> 00:38:27.050
+is that you're not the 0 vector,
+
+00:38:27.050 --> 00:38:29.490
+Because any matrix times 0 is 0,
+
+00:38:29.490 --> 00:38:33.240
+it's not a useful notion.
+
+00:38:34.750 --> 00:38:37.370
+So if v is in the null space of
+A minus lambda i,
+
+00:38:37.370 --> 00:38:40.370
+what does that mean?
+
+00:38:43.850 --> 00:38:48.150
+What does that tell you about A
+minus lambda i?
+
+00:38:48.150 --> 00:38:52.010
+Since we know that v can't be
+the zero vector,
+
+00:38:52.010 --> 00:38:56.770
+we know that a minus lambda i is
+not invertible.
+
+00:38:56.770 --> 00:38:57.430
+Exactly.
+
+00:38:57.430 --> 00:38:59.230
+Because v is not the zero
+vector,
+
+00:38:59.230 --> 00:39:01.870
+this is telling you a minus
+lambda i has a non-trivial null
+
+00:39:01.870 --> 00:39:02.870
+space.
+
+00:39:03.670 --> 00:39:08.410
+But that tells you a minus
+lambda i is not invertible.
+
+00:39:10.990 --> 00:39:13.310
+What that tells you,
+
+00:39:13.310 --> 00:39:18.850
+and we'll get back to this in a
+second, is that the determinant
+
+00:39:18.850 --> 00:39:24.100
+of A minus lambda I must be
+zero.
+
+00:39:24.630 --> 00:39:28.210
+Okay, so what this is saying is
+if lambda is an eigenvalue of A,
+
+00:39:28.210 --> 00:39:32.110
+then the determinant of A minus
+lambda I is zero.
+
+00:39:32.110 --> 00:39:37.890
+And so the characteristic
+polynomial is the
+
+00:39:37.890 --> 00:39:42.930
+polynomial you get by taking the
+determinant
+
+00:39:42.930 --> 00:39:47.850
+of a minus lambda i and the
+eigenvalues
+
+00:39:47.850 --> 00:39:53.610
+of a are the roots
+
+00:39:53.610 --> 00:39:59.010
+or the zeros of this polynomial.
+
+00:40:03.350 --> 00:40:07.650
+So let's make sense of this with
+the example we just saw earlier,
+
+00:40:07.650 --> 00:40:09.070
+4, 1,
+
+00:40:09.070 --> 00:40:10.570
+2, 3,
+
+00:40:10.810 --> 00:40:14.170
+to find its character.
+We already know its eigenvalues.
+
+00:40:14.350 --> 00:40:16.130
+They're 2 and 5.
+So hopefully whatever we do
+
+00:40:16.130 --> 00:40:17.630
+validates that.
+
+00:40:18.670 --> 00:40:22.810
+What's the determinant of A
+minus lambda I?
+
+00:40:25.050 --> 00:40:25.770
+Well,
+
+00:40:25.770 --> 00:40:29.990
+one symbol we'll sometimes write
+to denote the determinant.
+
+00:40:30.430 --> 00:40:32.410
+And I think we've used this in
+class before, these vertical
+
+00:40:32.410 --> 00:40:33.190
+bars.
+
+00:40:33.190 --> 00:40:36.670
+What I'm trying to find is the
+determinant of this matrix A
+
+00:40:36.670 --> 00:40:40.150
+when I subtract off lambda
+
+00:40:40.150 --> 00:40:42.090
+from the diagonal.
+
+00:40:42.090 --> 00:40:44.510
+Are we clear why we're just
+subtracting from the diagonal?
+
+00:40:44.510 --> 00:40:47.650
+Because the identity matrix just
+has a bunch of ones on its
+
+00:40:47.650 --> 00:40:49.610
+diagonal and zeros everywhere
+else.
+
+00:40:49.610 --> 00:40:53.270
+So if you multiply the identity
+matrix by lambda, you have a
+
+00:40:53.270 --> 00:40:56.050
+lambda on the diagonal and zeros
+everywhere else.
+
+00:40:56.050 --> 00:40:58.750
+And so A minus lambda I will
+subtract lambda from the
+
+00:40:58.750 --> 00:41:00.010
+diagonal of A,
+
+00:41:00.010 --> 00:41:02.390
+keep everything else fixed.
+
+00:41:02.390 --> 00:41:03.450
+Sound good?
+
+00:41:03.450 --> 00:41:04.150
+All right,
+
+00:41:04.150 --> 00:41:05.150
+so
+
+00:41:13.210 --> 00:41:18.460
+So, what is the determinant of A
+minus lambda I here?
+
+00:41:29.330 --> 00:41:33.830
+What is the determinant of A
+minus lambda?
+
+00:41:41.450 --> 00:41:42.230
+Yeah?
+
+00:41:42.230 --> 00:41:45.570
+Would it be 4 minus lambda times
+3 minus lambda minus 2?
+
+00:41:45.570 --> 00:41:49.030
+Good.
+4 minus lambda times 3 minus
+
+00:41:49.030 --> 00:41:51.280
+lambda minus 2.
+
+00:41:51.570 --> 00:41:53.650
+The issue is this doesn't
+directly tell me what the roots
+
+00:41:53.650 --> 00:41:56.650
+are, right? The whole point here
+is I'm trying to find where this
+
+00:41:56.650 --> 00:41:59.570
+polynomial is equal to zero.
+
+00:41:59.570 --> 00:42:02.130
+Because that's what tells me the
+eigenvalues.
+
+00:42:02.130 --> 00:42:04.750
+So in a case like this, perhaps
+I expand,
+
+00:42:04.750 --> 00:42:10.430
+and this tells me 12 minus 7
+lambda plus lambda squared
+
+00:42:10.430 --> 00:42:12.030
+minus 2.
+
+00:42:14.870 --> 00:42:19.410
+And then this tells me if I sort
+of collect or write this in the
+
+00:42:19.410 --> 00:42:21.930
+way that I would normally write
+a quadratic,
+
+00:42:21.930 --> 00:42:25.250
+I have lambda squared plus 7
+lambda plus 10.
+
+00:42:25.250 --> 00:42:28.250
+So that's the characteristic
+polynomial.
+
+00:42:28.530 --> 00:42:31.510
+Notice the two facts I mentioned
+before,
+
+00:42:31.510 --> 00:42:35.370
+that the eigenvalues multiply to
+the determinant, which is 10,
+
+00:42:35.810 --> 00:42:39.050
+and add to the trace, which is
+7,
+
+00:42:39.050 --> 00:42:41.270
+are both evident in this
+expression here.
+
+00:42:41.270 --> 00:42:43.470
+I have the 7 in the middle.
+
+00:42:43.470 --> 00:42:45.310
+That's the sum of the diagonal.
+
+00:42:45.310 --> 00:42:50.560
+And 10 at the end, that's the
+determinant.
+
+00:42:51.110 --> 00:42:51.790
+So now,
+
+00:42:51.790 --> 00:42:55.610
+what are the eigenvalues?
+
+00:42:56.130 --> 00:43:00.610
+Well, the way you would see this
+is by factoring.
+
+00:43:00.610 --> 00:43:01.190
+Well,
+
+00:43:01.190 --> 00:43:03.370
+you can use the quadratic
+equation.
+
+00:43:03.370 --> 00:43:05.550
+Perhaps one homework question,
+next homework will have that,
+
+00:43:05.550 --> 00:43:07.670
+just so you remember what it is.
+
+00:43:07.670 --> 00:43:11.690
+So what are the roots here,
+
+00:43:11.690 --> 00:43:13.430
+or how do I factor this?
+
+00:43:13.430 --> 00:43:16.550
+It's probably been a while since
+you got to think about this.
+
+00:43:16.550 --> 00:43:18.890
+Lambda minus 5, lambda minus 2.
+
+00:43:18.890 --> 00:43:22.070
+Good, lambda minus 5 and lambda
+minus 2.
+
+00:43:22.070 --> 00:43:27.290
+So that tells you that the
+characteristic polynomial is 0
+
+00:43:27.290 --> 00:43:32.150
+when either lambda is 5 or
+lambda is 2, which matches what
+
+00:43:32.150 --> 00:43:34.400
+we saw before.
+
+00:43:39.950 --> 00:43:42.830
+So that's the characteristic
+polynomial.
+
+00:43:42.830 --> 00:43:47.330
+Let's look at two examples of
+how we might use this.
+
+00:43:47.420 --> 00:43:51.920
+Why don't I consider the matrix
+4, 1,
+
+00:43:52.030 --> 00:43:53.530
+0, 4,
+
+00:43:54.110 --> 00:43:57.070
+and just pretend it has zeros
+everywhere else.
+
+00:43:57.070 --> 00:44:00.820
+So it's a diagonal matrix.
+
+00:44:04.750 --> 00:44:07.000
+What's its characteristic
+polynomial?
+
+00:44:24.650 --> 00:44:27.650
+What is its characteristic
+polynomial?
+
+00:44:39.330 --> 00:44:42.270
+Well, as an aside, why don't we
+answer the question, what is the
+
+00:44:42.270 --> 00:44:45.390
+determinant of the matrix one,
+
+00:44:45.390 --> 00:44:45.850
+two,
+
+00:44:45.850 --> 00:44:47.310
+three, four,
+
+00:44:47.310 --> 00:44:50.310
+both zeros everywhere else?
+
+00:44:54.810 --> 00:44:57.810
+What is that thing's
+determinant?
+
+00:45:01.330 --> 00:45:03.970
+If you had to guess, yeah.
+It is 24.
+
+00:45:03.970 --> 00:45:05.570
+It is 24.
+It's the product of the
+
+00:45:05.570 --> 00:45:06.570
+diagonal.
+
+00:45:10.390 --> 00:45:11.890
+In general,
+
+00:45:12.010 --> 00:45:14.170
+for a diagonal matrix,
+
+00:45:14.170 --> 00:45:19.050
+or an upper triangular matrix,
+or a lower triangular matrix,
+
+00:45:19.690 --> 00:45:23.440
+the determinant is the product
+of the diagonal.
+
+00:45:26.830 --> 00:45:30.580
+What's the way to conceptualize
+why this makes sense here?
+
+00:45:34.670 --> 00:45:37.190
+Why does it make sense the
+determinant is the product of
+
+00:45:37.190 --> 00:45:37.970
+the diagonal?
+
+00:45:37.970 --> 00:45:40.890
+This is not directly related to
+eigenvalues here.
+
+00:45:40.890 --> 00:45:43.770
+I'm just asking, why is this the
+case?
+
+00:45:43.770 --> 00:45:44.130
+Yeah?
+
+00:45:44.130 --> 00:45:47.190
+You think of it as a diagonal
+matrix scales things.
+
+00:45:47.190 --> 00:45:49.250
+Exactly.
+You think of it as like the 2D
+
+00:45:49.250 --> 00:45:50.470
+box.
+Yeah, exactly.
+
+00:45:50.510 --> 00:45:51.430
+It's going to stretch it.
+
+00:45:51.430 --> 00:45:52.310
+Exactly.
+Remember, you should think of
+
+00:45:52.310 --> 00:45:55.930
+the determinant as being the
+factor by which
+
+00:45:55.930 --> 00:45:59.680
+the volume of the n-dimensional
+box is multiplied.
+
+00:46:01.310 --> 00:46:04.870
+So if we think of a smaller
+example, like 1,
+
+00:46:04.870 --> 00:46:05.350
+0,
+
+00:46:05.350 --> 00:46:06.850
+0, 2,
+
+00:46:06.970 --> 00:46:08.450
+what is this doing?
+
+00:46:08.450 --> 00:46:10.450
+Well, it's taking the unit
+square,
+
+00:46:10.450 --> 00:46:13.330
+formed by the vectors 1, 0, and
+0, 1,
+
+00:46:13.330 --> 00:46:17.080
+and it's stretching the y-axis
+of it.
+
+00:46:17.130 --> 00:46:19.570
+So the resulting area,
+
+00:46:19.570 --> 00:46:21.910
+in that case, because we're in
+2D, is doubled.
+
+00:46:21.910 --> 00:46:23.470
+If we had 1, 2, 3,
+
+00:46:23.470 --> 00:46:26.110
+the resulting volume is
+multiplied by, if you take a box
+
+00:46:26.110 --> 00:46:27.810
+that's 1 by 1 by 1
+
+00:46:27.810 --> 00:46:31.550
+and transform it into a box
+that's 1 by 2 by 3, its volume
+
+00:46:31.550 --> 00:46:33.610
+gets multiplied by 6.
+
+00:46:33.610 --> 00:46:37.290
+Similarly here, if you had a
+four-dimensional box that was
+
+00:46:37.290 --> 00:46:40.570
+one by one by one by one and
+changed it to be one that's one
+
+00:46:40.570 --> 00:46:42.070
+by two by three by four,
+
+00:46:42.070 --> 00:46:46.570
+its volume in R4 gets multiplied
+by 24.
+
+00:46:47.030 --> 00:46:50.350
+So the determinant of a diagonal
+matrix.
+
+00:46:50.350 --> 00:46:53.350
+Let me write this.
+
+00:47:00.570 --> 00:47:05.070
+is a product of the diagonal.
+
+00:47:11.420 --> 00:47:15.920
+And I'll say same with upper,
+
+00:47:16.330 --> 00:47:20.090
+lower triangular, but I'm not
+going to justify that now.
+
+00:47:20.390 --> 00:47:24.010
+You'll explore this in upcoming
+topics.
+
+00:47:24.010 --> 00:47:29.260
+So back to here, what is the
+characteristic polynomial?
+
+00:47:31.870 --> 00:47:32.870
+Yeah.
+
+00:47:33.230 --> 00:47:37.310
+4 minus lambda times 1 minus
+lambda times negative lambda
+
+00:47:37.310 --> 00:47:38.670
+times 1 minus lambda.
+
+00:47:38.670 --> 00:47:39.350
+Good.
+
+00:47:39.350 --> 00:47:42.350
+I just minus lambda from all of
+the diagonal entries and
+
+00:47:42.350 --> 00:47:43.630
+multiply that.
+
+00:47:43.630 --> 00:47:49.630
+So I have 4 minus lambda times 1
+minus lambda times
+
+00:47:50.290 --> 00:47:51.070
+lambda,
+
+00:47:51.070 --> 00:47:54.630
+or 0 minus lambda, let's write
+it that way,
+
+00:47:54.630 --> 00:47:57.630
+and 4 minus lambda.
+
+00:48:01.570 --> 00:48:03.820
+Do we agree?
+
+00:48:04.610 --> 00:48:09.860
+Okay, so if I collect some terms
+here, I have 0 minus lambda,
+
+00:48:09.990 --> 00:48:11.530
+1 minus lambda,
+
+00:48:11.530 --> 00:48:15.280
+times 4 minus lambda squared.
+
+00:48:15.770 --> 00:48:19.330
+And just because I like writing
+the lambda first,
+
+00:48:19.330 --> 00:48:22.490
+when looking at the final
+version of this,
+
+00:48:22.490 --> 00:48:27.290
+4 minus lambda squared is the
+same as lambda minus 4 squared,
+
+00:48:27.290 --> 00:48:30.650
+And here I can pull out a
+negative 1 and a negative 1 here
+
+00:48:30.650 --> 00:48:35.150
+to write this as lambda times
+lambda minus 1
+
+00:48:36.710 --> 00:48:40.460
+So what degree polynomial is
+this
+
+00:48:43.490 --> 00:48:46.310
+And how about this just to make
+the number 4 not appear
+
+00:48:46.310 --> 00:48:49.310
+everywhere here, let's change
+this to 7
+
+00:48:49.470 --> 00:48:55.470
+So this would be a 7 so with
+that
+
+00:48:58.990 --> 00:49:02.740
+What degree of polynomial is
+this again?
+
+00:49:05.130 --> 00:49:06.130
+Yeah,
+
+00:49:06.150 --> 00:49:07.150
+4.
+
+00:49:07.510 --> 00:49:09.730
+And how do I find that? Well,
+one way to think about it is
+
+00:49:09.730 --> 00:49:11.890
+that it's the sum of all of
+these exponents,
+
+00:49:11.890 --> 00:49:14.890
+1, 1, and 2.
+
+00:49:17.730 --> 00:49:19.230
+In general,
+
+00:49:23.090 --> 00:49:26.090
+the characteristic polynomial p
+of lambda
+
+00:49:26.750 --> 00:49:30.950
+is a degree n polynomial
+
+00:49:30.950 --> 00:49:36.850
+and sort of like pre-calc logic
+tells us
+
+00:49:36.850 --> 00:49:40.690
+that I did well I don't know if
+it's a pre-calc exactly but a
+
+00:49:40.690 --> 00:49:46.090
+degree n polynomial always has
+exactly n roots some may be
+
+00:49:46.090 --> 00:49:49.840
+repeated and some may be
+imaginary OK,
+
+00:49:50.770 --> 00:49:53.890
+so that applies to eigenvalues
+now too.
+
+00:49:53.890 --> 00:49:58.350
+A degree n polynomial has
+exactly n roots.
+
+00:49:59.010 --> 00:50:03.570
+Some may be imaginary, so those
+correspond to non-real
+
+00:50:03.570 --> 00:50:04.570
+eigenvalues,
+
+00:50:04.790 --> 00:50:07.570
+and some may be repeated.
+
+00:50:07.570 --> 00:50:09.530
+And so notice here,
+
+00:50:09.530 --> 00:50:13.570
+the exponent for lambda equals 7
+is 2.
+
+00:50:13.570 --> 00:50:19.570
+What this tells us is that
+lambda equals 7
+
+00:50:19.570 --> 00:50:22.190
+has an,
+
+00:50:22.630 --> 00:50:23.690
+here's a new term,
+
+00:50:23.690 --> 00:50:24.990
+we'll define it again on
+Tuesday,
+
+00:50:24.990 --> 00:50:26.650
+but we'll say it now,
+
+00:50:26.650 --> 00:50:29.950
+an algebraic multiplicity
+
+00:50:29.950 --> 00:50:35.830
+of
+
+00:50:35.830 --> 00:50:36.830
+2.
+
+00:50:37.030 --> 00:50:41.750
+So the algebraic multiplicity of
+an eigenvalue is the exponent on
+
+00:50:41.750 --> 00:50:45.310
+the term for that eigenvalue in
+the characteristic polynomial.
+
+00:50:45.310 --> 00:50:48.250
+So if that squared was a 15,
+
+00:50:48.250 --> 00:50:52.750
+then lambda equals 7 has an
+algebraic multiplicity of 15.
+
+00:50:54.830 --> 00:50:58.580
+Real quick, is this matrix
+invertible?
+
+00:50:59.010 --> 00:51:01.270
+We should be able to look at
+this very quickly and see the
+
+00:51:01.270 --> 00:51:03.520
+answer to that.
+Is it invertible?
+
+00:51:07.350 --> 00:51:10.350
+What do we think?
+
+00:51:14.330 --> 00:51:17.330
+Why'd you say no?
+
+00:51:17.610 --> 00:51:20.510
+One of the eigenvalues is 0.
+Yeah, because it has 0 as an
+
+00:51:20.510 --> 00:51:21.510
+eigenvalue.
+
+00:51:21.870 --> 00:51:24.810
+But what does having 0 as an
+eigenvalue tell you?
+
+00:51:24.810 --> 00:51:28.610
+It tells you that there is a
+non-zero vector v where Av
+
+00:51:28.610 --> 00:51:30.710
+equals 0 times v.
+
+00:51:30.710 --> 00:51:33.990
+But that means Av equals the 0
+vector.
+
+00:51:33.990 --> 00:51:36.230
+That means v is in the null
+space of A,
+
+00:51:36.230 --> 00:51:39.890
+which means it has actual
+vectors in its null space,
+
+00:51:39.890 --> 00:51:42.290
+so it can't be invertible.
+
+00:51:42.290 --> 00:51:44.530
+All right? Sort of another way
+of looking at this is that a
+
+00:51:44.530 --> 00:51:46.630
+diagonal matrix is invertible
+
+00:51:46.630 --> 00:51:49.630
+if and only if there are no
+zeros on its diagonal.
+
+00:51:49.630 --> 00:51:51.550
+If this was some other number,
+
+00:51:51.550 --> 00:51:52.570
+then this wouldn't,
+
+00:51:52.570 --> 00:51:54.810
+then zero wouldn't have been an
+eigenvalue.
+
+00:51:54.810 --> 00:51:55.430
+All right,
+
+00:51:55.430 --> 00:51:59.070
+but again remember this
+connection between an eigenvalue
+
+00:51:59.070 --> 00:52:01.090
+of zero existing
+
+00:52:01.090 --> 00:52:04.510
+and the matrix being invertible.
+
+00:52:04.510 --> 00:52:06.010
+All right.
+
+00:52:06.730 --> 00:52:07.730
+Good.
+
+00:52:14.350 --> 00:52:18.330
+This is not directly related,
+but good review of prior math.
+
+00:52:18.710 --> 00:52:23.170
+If you had to graph this
+polynomial out,
+
+00:52:23.170 --> 00:52:25.790
+lambda times lambda minus one
+times lambda minus seven
+
+00:52:25.790 --> 00:52:26.790
+squared,
+
+00:52:26.890 --> 00:52:28.710
+what would it look like?
+
+00:52:28.710 --> 00:52:30.890
+In the...
+Let's center this differently.
+
+00:52:36.980 --> 00:52:40.550
+The lambda p lambda space.
+
+00:52:40.550 --> 00:52:43.370
+What is this going to look like?
+Yeah.
+
+00:52:43.370 --> 00:52:44.550
+It would cross 0,
+
+00:52:44.550 --> 00:52:47.550
+it would cross 1, and it would
+touch 7.
+
+00:52:47.550 --> 00:52:48.550
+Good.
+
+00:52:49.110 --> 00:52:50.250
+At 0,
+
+00:52:50.250 --> 00:52:51.170
+it's going to cross.
+
+00:52:51.170 --> 00:52:51.510
+First,
+
+00:52:51.510 --> 00:52:57.070
+this is a degree 4 polynomial
+with a positive leading
+
+00:52:57.070 --> 00:52:58.070
+scalar.
+
+00:52:58.690 --> 00:53:03.050
+So the ends are going to go up
+to infinity.
+
+00:53:03.050 --> 00:53:04.810
+So somewhere over here,
+
+00:53:04.810 --> 00:53:06.310
+it's going to be going up.
+
+00:53:06.310 --> 00:53:10.060
+But indeed, it crosses the
+x-axis or the lambda axis at 0,
+
+00:53:10.410 --> 00:53:14.010
+crosses it again at 1,
+
+00:53:14.010 --> 00:53:15.790
+and then at 7,
+
+00:53:15.790 --> 00:53:17.230
+it's going to do something
+funky.
+
+00:53:17.230 --> 00:53:21.730
+So it's going to look something
+like this.
+
+00:53:23.610 --> 00:53:28.110
+That's because we have a double
+root at lambda equals 7.
+
+00:53:30.630 --> 00:53:32.130
+Sound OK?
+
+00:53:32.470 --> 00:53:33.630
+All right.
+
+00:53:33.630 --> 00:53:37.380
+Now, here's another example I
+want you to think about.
+
+00:53:38.150 --> 00:53:41.710
+I'm going to have you do this
+while you do attendance.
+
+00:53:41.710 --> 00:53:44.150
+It's related to things we've
+seen, but I want you to put it
+
+00:53:44.150 --> 00:53:47.150
+in your own words.
+
+00:53:52.830 --> 00:53:56.110
+That's a fine characteristic
+polynomial,
+
+00:53:56.930 --> 00:54:00.050
+and eigenvalues.
+
+00:54:44.590 --> 00:55:10.690
+sort
+
+00:55:10.690 --> 00:55:16.270
+of Once you find the
+
+00:55:16.270 --> 00:55:17.770
+characteristic polynomial
+
+00:55:18.710 --> 00:55:22.460
+and think about what the
+eigenvalues of the matrix are,
+
+00:55:22.470 --> 00:55:26.450
+I want you to try and relate
+this to ideas we've already seen
+
+00:55:26.450 --> 00:55:27.450
+before.
+
+00:55:31.790 --> 00:55:35.890
+There are properties that we can
+see by looking at it that tell
+
+00:55:35.890 --> 00:55:41.140
+us what we would find with the
+characteristic polynomial.
+
+00:56:05.110 --> 00:56:11.110
+All right, I think we can do the
+more simple check.
+
+00:56:11.270 --> 00:56:15.770
+We have half to six multiplied
+to 45,
+
+00:56:20.210 --> 00:56:23.210
+where is that six?
+
+00:56:35.670 --> 00:56:36.110
+Let me
+
+00:56:36.110 --> 00:56:47.950
+try
+
+00:56:47.950 --> 00:56:52.450
+it a little bit, let's see.
+
+00:57:43.690 --> 00:57:45.190
+All right,
+
+00:57:46.330 --> 00:57:48.170
+everyone checked in here?
+
+00:57:48.170 --> 00:57:49.050
+No?
+
+00:57:49.050 --> 00:57:50.030
+Okay.
+
+00:57:50.030 --> 00:57:53.630
+Let me know if not.
+
+00:57:53.630 --> 00:57:53.990
+OK,
+
+00:57:53.990 --> 00:57:55.490
+so firstly,
+
+00:57:55.630 --> 00:57:56.170
+OK,
+
+00:57:56.170 --> 00:58:00.590
+let's do the characteristic
+polynomial.
+
+00:58:00.690 --> 00:58:04.440
+Then we'll interpret what we
+see.
+
+00:58:04.710 --> 00:58:07.030
+What I'll tell you is that we
+should be able to look at this
+
+00:58:07.030 --> 00:58:07.970
+matrix
+
+00:58:07.970 --> 00:58:12.470
+and immediately see that it will
+have no real eigenvalues.
+
+00:58:12.570 --> 00:58:17.070
+What sticks out to you about
+this matrix when you look at it?
+
+00:58:23.030 --> 00:58:24.670
+That was not true about,
+
+00:58:24.670 --> 00:58:24.950
+say,
+
+00:58:24.950 --> 00:58:28.700
+any of the previous examples
+we've seen.
+
+00:58:30.210 --> 00:58:32.290
+That's true of one of the
+examples, but not the most
+
+00:58:32.290 --> 00:58:34.030
+recent thing.
+Like, it's not true of this,
+
+00:58:34.910 --> 00:58:37.070
+not true of this, not true of
+this.
+
+00:58:37.070 --> 00:58:40.820
+But there is something true
+about this matrix.
+
+00:58:42.170 --> 00:58:42.550
+Yeah?
+
+00:58:42.550 --> 00:58:45.450
+The columns are orthogonal? The
+columns are orthogonal.
+
+00:58:45.450 --> 00:58:47.770
+OK, and what you should think
+about when you think of a a
+
+00:58:47.770 --> 00:58:49.730
+matrix whose columns are
+orthogonal
+
+00:58:49.730 --> 00:58:51.270
+is some sort of rotation,
+
+00:58:51.270 --> 00:58:53.090
+which like we discussed earlier,
+
+00:58:53.090 --> 00:58:57.330
+will not keep vectors in the
+same line.
+
+00:58:57.330 --> 00:58:59.690
+We'll think about that in just a
+moment.
+
+00:58:59.690 --> 00:59:02.770
+But for now, let's find the
+characteristic polynomial.
+
+00:59:02.770 --> 00:59:08.750
+That comes from the determinant
+of A minus lambda I, which
+
+00:59:08.750 --> 00:59:11.750
+looks like the determinant of 3
+minus lambda,
+
+00:59:11.750 --> 00:59:13.950
+3 minus lambda on the diagonals,
+
+00:59:13.950 --> 00:59:16.550
+and negative 4 and 4 over here.
+
+00:59:16.550 --> 00:59:18.050
+All right.
+
+00:59:18.890 --> 00:59:20.390
+What does this end up being?
+
+00:59:20.390 --> 00:59:26.330
+You get 3 minus lambda squared
+minus this
+
+00:59:26.330 --> 00:59:27.070
+4.
+
+00:59:27.070 --> 00:59:30.710
+We would have gone down and made
+a mistake there.
+
+00:59:30.710 --> 00:59:31.810
+That's a 4.
+
+00:59:31.810 --> 00:59:36.630
+So you have 3 minus lambda
+squared plus 16.
+
+00:59:40.210 --> 00:59:44.210
+This alone actually just tells
+you that the polynomial has no
+
+00:59:44.210 --> 00:59:45.610
+real roots.
+
+00:59:45.610 --> 00:59:47.630
+You could expand this out,
+
+00:59:47.630 --> 00:59:50.050
+and then try and factor and see
+that it fails,
+
+00:59:50.050 --> 00:59:52.630
+and then try and use the
+quadratic formula.
+
+00:59:52.630 --> 00:59:55.690
+But why is stopping here enough
+to conclude that there are no
+
+00:59:55.690 --> 00:59:58.590
+real roots to this polynomial?
+
+00:59:58.590 --> 01:00:01.310
+What is this telling you?
+
+01:00:01.310 --> 01:00:02.130
+Yeah?
+
+01:00:02.130 --> 01:00:05.010
+We need it to be equal to 0 and
+square and something that's
+
+01:00:05.010 --> 01:00:07.450
+always positive, so we can't
+have 16 with positive numbers
+
+01:00:07.450 --> 01:00:08.290
+and 0.
+Exactly.
+
+01:00:08.290 --> 01:00:13.530
+This is telling you that the
+characteristic polynomial is
+
+01:00:13.530 --> 01:00:16.210
+minimized at the point 3 comma
+16.
+
+01:00:16.210 --> 01:00:19.010
+So it looks something like this
+
+01:00:19.010 --> 01:00:24.260
+So it's not going to cross the
+lambda axis it has no real roots
+
+01:00:26.370 --> 01:00:31.350
+So P lambda has no real roots
+
+01:00:31.350 --> 01:00:36.950
+So a has no real eigenvalues
+
+01:00:44.270 --> 01:00:45.210
+OK.
+
+01:00:45.210 --> 01:00:48.290
+So how is this related to it
+being orthogonal?
+
+01:00:48.290 --> 01:00:49.030
+Well,
+
+01:00:49.030 --> 01:00:53.530
+is A what we called an
+orthogonal matrix?
+
+01:00:54.550 --> 01:00:59.050
+What was the definition of an
+orthogonal matrix?
+
+01:01:02.070 --> 01:01:04.030
+Yeah.
+Columns and rows have to be unit
+
+01:01:04.030 --> 01:01:04.830
+vectors.
+
+01:01:04.830 --> 01:01:09.110
+Yeah, the columns and rows have
+to be unit vectors and?
+
+01:01:09.110 --> 01:01:10.190
+Parewise or orthogonal.
+
+01:01:10.190 --> 01:01:13.090
+Yeah, if you take the dot
+product of any column with any
+
+01:01:13.090 --> 01:01:15.490
+other column you get zero.
+
+01:01:15.490 --> 01:01:19.240
+A is not quite that.
+
+01:01:21.290 --> 01:01:24.390
+But it turns out if you factor
+out a five from every component,
+
+01:01:24.390 --> 01:01:27.390
+then you get that.
+
+01:01:34.890 --> 01:01:38.110
+Okay.
+Okay, this piece here is an
+
+01:01:38.110 --> 01:01:39.610
+orthogonal matrix.
+
+01:01:44.190 --> 01:01:49.930
+So there is some theta for which
+cosine theta is three-fifths
+
+01:01:49.930 --> 01:01:52.890
+and sine theta is four-fifths.
+
+01:01:52.890 --> 01:01:55.490
+Cos inverse of three-fifths,
+it's like 44 degrees or
+
+01:01:55.490 --> 01:01:57.230
+something like that,
+
+01:01:57.230 --> 01:02:01.110
+okay? So multiplying by a
+
+01:02:01.110 --> 01:02:07.010
+corresponds to a rotation,
+
+01:02:07.970 --> 01:02:09.770
+then stretch.
+
+01:02:11.070 --> 01:02:16.530
+And in general, a rotation
+doesn't have real eigenvalues or
+
+01:02:16.530 --> 01:02:17.610
+real eigenvectors.
+
+01:02:17.610 --> 01:02:19.450
+Think about it from the vector
+perspective.
+
+01:02:19.450 --> 01:02:21.290
+When you rotate,
+
+01:02:21.290 --> 01:02:23.550
+you're shifted to live on a
+different line, unless you
+
+01:02:23.550 --> 01:02:27.630
+rotated by 180 degrees, which is
+like a reflection.
+
+01:02:27.630 --> 01:02:30.990
+This is not that.
+This is a rotation by some other
+
+01:02:30.990 --> 01:02:31.990
+theta.
+
+01:02:32.410 --> 01:02:35.810
+And so I wouldn't expect any
+eigenvectors,
+
+01:02:35.810 --> 01:02:38.210
+any real-valued eigenvectors at
+least for this matrix, because
+
+01:02:38.210 --> 01:02:41.250
+what is going to still point in
+the same direction if I rotate
+
+01:02:41.250 --> 01:02:42.990
+everybody by like 40 degrees?
+
+01:02:42.990 --> 01:02:43.990
+Nothing.
+
+01:02:45.450 --> 01:02:50.970
+So this alone could have told us
+that there wouldn't be any real
+
+01:02:50.970 --> 01:02:51.970
+eigenvalues.
+
+01:02:52.890 --> 01:02:56.950
+Do we kind of see the connection
+between A being made up of an
+
+01:02:56.950 --> 01:02:58.390
+orthogonal matrix
+
+01:02:58.390 --> 01:03:01.390
+and this polynomial not having
+real roots?
+
+01:03:01.390 --> 01:03:03.410
+These seem like totally
+unrelated ideas, like this
+
+01:03:03.410 --> 01:03:06.470
+polynomial just being a
+rotation, but they're all
+
+01:03:06.470 --> 01:03:07.470
+connected.
+
+01:03:08.310 --> 01:03:11.350
+And you should think about these
+ideas physically,
+
+01:03:11.350 --> 01:03:14.430
+especially when it comes to
+these orthogonal matrices which
+
+01:03:14.430 --> 01:03:16.680
+correspond to rotations.
+
+01:03:17.430 --> 01:03:19.670
+Okay, questions so far?
+
+01:03:19.670 --> 01:03:24.170
+We just covered a lot here.
+What questions do we have?
+
+01:03:30.490 --> 01:03:32.050
+Feeling OK-ish?
+
+01:03:48.050 --> 01:03:53.300
+Just so we have a picture here.
+
+01:03:54.030 --> 01:03:58.550
+What this matrix is doing is
+taking this V and it's turning
+
+01:03:58.550 --> 01:04:04.110
+it into AV after rotating it by
+some
+
+01:04:04.110 --> 01:04:05.110
+theta.
+
+01:04:05.390 --> 01:04:08.110
+No vector is still going to live
+on the same line by doing that.
+
+01:04:08.110 --> 01:04:10.010
+So there will be no real
+eigenvector,
+
+01:04:10.010 --> 01:04:12.260
+no real eigenvalue.
+
+01:04:13.910 --> 01:04:15.410
+You okay?
+
+01:04:15.750 --> 01:04:17.250
+All right.
+
+01:04:17.910 --> 01:04:18.590
+So,
+
+01:04:18.590 --> 01:04:20.690
+that's all I wanted to discuss
+when it came to the
+
+01:04:20.690 --> 01:04:23.150
+characteristic polynomial,
+though again you'll get a lot of
+
+01:04:23.150 --> 01:04:26.850
+practice with this in the final
+few lectures,
+
+01:04:26.850 --> 01:04:27.410
+or no,
+
+01:04:27.410 --> 01:04:30.070
+labs and homeworks.
+
+01:04:30.650 --> 01:04:33.370
+What I want to introduce now for
+our final 15-ish minutes
+
+01:04:33.370 --> 01:04:36.370
+together is the cool,
+
+01:04:36.470 --> 01:04:38.970
+I think a lot of things are
+cool, but the main cool
+
+01:04:38.970 --> 01:04:43.690
+application of eigenvalues and
+eigenvectors, which is that of a
+
+01:04:43.690 --> 01:04:44.630
+Markov chain,
+
+01:04:44.630 --> 01:04:45.630
+okay?
+
+01:04:49.830 --> 01:04:51.210
+And related,
+
+01:04:51.210 --> 01:04:52.690
+let's start by calling that,
+
+01:04:52.690 --> 01:04:53.430
+okay.
+
+01:04:53.430 --> 01:04:55.490
+So here's the example I have
+written in the notes, so I'll
+
+01:04:55.490 --> 01:04:59.240
+use the same thing here.
+
+01:04:59.670 --> 01:05:01.170
+Let's pretend
+
+01:05:02.670 --> 01:05:03.670
+Michigan
+
+01:05:04.370 --> 01:05:06.390
+and Ohio State,
+
+01:05:06.390 --> 01:05:07.810
+well this is where you don't
+need to pretend,
+
+01:05:07.810 --> 01:05:09.450
+play a football game every year.
+
+01:05:09.450 --> 01:05:09.950
+All right,
+
+01:05:09.950 --> 01:05:12.450
+and let's suppose now here's the
+hypothetical.
+
+01:05:12.450 --> 01:05:17.930
+That if in a given year Michigan
+wins then 80% of the time
+
+01:05:18.450 --> 01:05:21.730
+They win that same game again
+next year
+
+01:05:21.730 --> 01:05:25.810
+How I'm gonna represent that is
+with a graph
+
+01:05:25.810 --> 01:05:29.560
+in which the Michigan node
+
+01:05:33.110 --> 01:05:35.850
+Has a self loop
+
+01:05:35.850 --> 01:05:39.330
+With weight 0.8
+This is telling me the
+
+01:05:39.330 --> 01:05:43.090
+probability of Michigan winning
+next year given that they would
+
+01:05:43.090 --> 01:05:46.590
+won the game this year or
+Equivalently the probability
+
+01:05:46.590 --> 01:05:50.410
+that they win this year given
+that they won last year
+
+01:05:50.410 --> 01:05:52.350
+Comfortable with that
+
+01:05:52.350 --> 01:05:57.890
+Okay, so that weight being 0.8
+automatically tells me another
+
+01:05:57.890 --> 01:06:01.030
+edge in this graph with its
+weight What else should I have
+
+01:06:01.030 --> 01:06:03.280
+to draw here?
+
+01:06:03.770 --> 01:06:06.290
+80% of the time Michigan wins
+and then wins again.
+
+01:06:06.290 --> 01:06:09.030
+What's the other day?
+
+01:06:09.030 --> 01:06:10.010
+Good,
+
+01:06:10.010 --> 01:06:14.790
+then 20% of the time, if
+Michigan wins in one year, Ohio
+
+01:06:14.790 --> 01:06:17.990
+State will win the next year.
+
+01:06:17.990 --> 01:06:20.050
+Now for Ohio State,
+
+01:06:20.050 --> 01:06:21.310
+let's just say they're shittier,
+
+01:06:21.310 --> 01:06:25.790
+so they win consecutive years
+less frequently,
+
+01:06:26.630 --> 01:06:28.290
+unfortunately not really true in
+practice,
+
+01:06:28.290 --> 01:06:32.390
+but hypothetically 70% of the
+time if they win in a given
+
+01:06:32.390 --> 01:06:34.530
+year, they win the following
+year.
+
+01:06:34.530 --> 01:06:35.910
+That tells you,
+
+01:06:35.910 --> 01:06:40.430
+what is the final edge I have to
+draw here?
+
+01:06:40.430 --> 01:06:43.070
+Back to Michigan, if Ohio State
+wins,
+
+01:06:43.070 --> 01:06:46.890
+Michigan wins the following year
+30% of the time.
+
+01:06:47.490 --> 01:06:51.240
+This is a directed graph.
+
+01:06:52.450 --> 01:06:56.950
+Here's the question I want to
+try and answer with this setup.
+
+01:06:57.810 --> 01:07:00.810
+In the long run,
+
+01:07:02.170 --> 01:07:05.810
+what fraction of games
+
+01:07:05.810 --> 01:07:11.070
+will Michigan
+
+01:07:11.070 --> 01:07:12.010
+win
+
+01:07:12.010 --> 01:07:17.770
+against Ohio State?
+
+01:07:22.330 --> 01:07:23.830
+That's the question I want to
+try and answer.
+
+01:07:23.830 --> 01:07:26.810
+If you think of the four
+decimals that are on the page,
+
+01:07:26.810 --> 01:07:27.810
+0.8,
+0.2,
+
+01:07:27.810 --> 01:07:28.810
+0.7,
+0.3,
+
+01:07:29.190 --> 01:07:32.570
+you can think of them all as
+conditional probabilities.
+
+01:07:32.570 --> 01:07:35.770
+Given that team A won last year,
+
+01:07:35.770 --> 01:07:39.170
+what is the probability that
+team B wins this year?
+
+01:07:39.170 --> 01:07:42.210
+All four numbers on the page are
+of that form.
+
+01:07:42.210 --> 01:07:44.850
+What I want to do is somehow use
+those conditional probabilities
+
+01:07:44.850 --> 01:07:47.100
+to find an
+
+01:07:47.590 --> 01:07:48.830
+unconditional probability.
+
+01:07:48.830 --> 01:07:50.350
+Just in general,
+
+01:07:50.350 --> 01:07:52.730
+if I fast forward a million
+years into the future, what is
+
+01:07:52.730 --> 01:07:54.790
+the probability Michigan is
+going to win,
+
+01:07:54.790 --> 01:07:55.670
+all right?
+
+01:07:55.670 --> 01:07:59.250
+Now there are ways to use laws
+of probability to answer this
+
+01:07:59.250 --> 01:08:00.250
+question,
+
+01:08:00.330 --> 01:08:01.330
+okay?
+
+01:08:01.450 --> 01:08:03.390
+But I want to think of this,
+
+01:08:03.390 --> 01:08:05.330
+if we can,
+
+01:08:05.330 --> 01:08:08.330
+through a linear algebraic
+perspective,
+
+01:08:09.110 --> 01:08:13.170
+okay? And this linear algebraic
+perspective will scale to cases
+
+01:08:13.170 --> 01:08:17.070
+where we don't have just two
+possible outcomes,
+
+01:08:17.070 --> 01:08:19.370
+but three or four or a million
+or a billion.
+
+01:08:19.370 --> 01:08:22.830
+It turns out that you can think
+of the internet as being a
+
+01:08:22.830 --> 01:08:25.970
+network similar to this one
+Where you have a bunch of pages
+
+01:08:25.970 --> 01:08:28.970
+linked to other pages
+
+01:08:29.950 --> 01:08:33.700
+Okay, and so some terminology
+here
+
+01:08:36.690 --> 01:08:41.190
+Michigan and Ohio State you may
+call
+
+01:08:42.490 --> 01:08:45.690
+By state here, I mean the math
+term state not like the state of
+
+01:08:45.690 --> 01:08:48.690
+the United States, okay
+
+01:08:49.110 --> 01:08:53.410
+and The why this is called a
+Markov chain is because of
+
+01:08:53.410 --> 01:08:57.160
+something called the Markov rule
+in probability
+
+01:08:57.250 --> 01:09:02.510
+or the Markov property which
+just says, you know, a you know,
+
+01:09:02.510 --> 01:09:08.390
+a system obeys the Markov
+property if state t plus one
+
+01:09:10.310 --> 01:09:15.890
+Only depends on state t that is
+you know knowing who wins next
+
+01:09:15.890 --> 01:09:19.770
+year only depends on who wins
+this year not the year before or
+
+01:09:19.770 --> 01:09:22.950
+any other information before
+that right and so this Markov
+
+01:09:22.950 --> 01:09:26.070
+chain tells you how to find or
+you know it tells you what it
+
+01:09:26.070 --> 01:09:28.830
+thinks the chances of whoever
+wins next year is given who won
+
+01:09:28.830 --> 01:09:32.270
+this year it's not using
+information before that all
+
+01:09:32.270 --> 01:09:37.750
+right so I want to try and pose
+
+01:09:37.750 --> 01:09:38.750
+this
+
+01:09:38.990 --> 01:09:42.250
+in terms of linear algebra in
+the long run what fraction of
+
+01:09:42.250 --> 01:09:46.000
+games will Michigan win against
+Ohio State.
+
+01:09:47.040 --> 01:09:52.970
+How I'm going to do this is
+
+01:09:52.970 --> 01:09:57.470
+I'm going to take this Markov
+chain,
+
+01:09:57.690 --> 01:10:02.530
+copy this, hopefully.
+
+01:10:15.230 --> 01:10:17.230
+And I'm going
+
+01:10:17.230 --> 01:10:27.950
+to
+
+01:10:27.950 --> 01:10:32.130
+construct what's called an
+adjacency matrix
+
+01:10:32.130 --> 01:10:37.990
+so those of you who have taken
+281 this idea will be
+
+01:10:37.990 --> 01:10:40.690
+familiar it's totally fine if
+you haven't I haven't taken 281
+
+01:10:40.690 --> 01:10:44.830
+either it's good and the way
+this is going to be set up
+
+01:10:44.830 --> 01:10:50.250
+is each column
+
+01:10:50.250 --> 01:10:55.990
+is going to describe the flow
+flow
+
+01:10:55.990 --> 01:10:58.990
+out of a state.
+
+01:11:01.010 --> 01:11:06.260
+So this is going to describe the
+flow out of Michigan and out of,
+
+01:11:07.510 --> 01:11:10.190
+the first column will describe
+the flow out of the Michigan
+
+01:11:10.190 --> 01:11:15.440
+state and the second will be out
+of the Ohio state.
+
+01:11:17.890 --> 01:11:21.730
+The rows, then, will describe
+the flow into
+
+01:11:21.730 --> 01:11:24.950
+these places.
+
+01:11:33.130 --> 01:11:37.290
+So the top left entry is 0.8.
+
+01:11:37.290 --> 01:11:41.070
+What is the bottom left entry?
+
+01:11:41.070 --> 01:11:42.570
+Point two,
+
+01:11:42.970 --> 01:11:43.970
+okay?
+
+01:11:46.610 --> 01:11:49.810
+Similarly the top right is point
+seven and the bottom right is
+
+01:11:49.810 --> 01:11:51.310
+point three
+
+01:11:54.430 --> 01:11:58.930
+What do you notice like what
+property does this matrix have
+
+01:12:00.590 --> 01:12:04.340
+And let's call this a
+
+01:12:06.890 --> 01:12:11.750
+What property does a have Yeah.
+Either is the both columns add
+
+01:12:11.750 --> 01:12:13.250
+to one.
+Good.
+
+01:12:14.270 --> 01:12:18.020
+A's columns add to one.
+
+01:12:20.730 --> 01:12:24.480
+So what property must an
+adjacency matrix have?
+
+01:12:25.110 --> 01:12:27.070
+Its columns must add up to one,
+
+01:12:27.070 --> 01:12:31.610
+and none of its entries can be
+negative.
+
+01:12:31.610 --> 01:12:33.670
+If a matrix obeys those
+properties, then it is an
+
+01:12:33.670 --> 01:12:35.170
+adjacency matrix.
+
+01:12:35.850 --> 01:12:37.190
+Yeah.
+Wait,
+
+01:12:37.390 --> 01:12:42.210
+why would it be going out of OSU
+and into U of M, like the top
+
+01:12:42.210 --> 01:12:45.590
+right entry is your point? Yes,
+
+01:12:45.590 --> 01:12:46.410
+yes, yes.
+
+01:12:46.410 --> 01:12:47.910
+Good call.
+
+01:12:48.370 --> 01:12:50.620
+This is reversed.
+
+01:12:51.470 --> 01:12:55.150
+That's what you're getting at,
+right? Yeah, thank you.
+
+01:12:55.150 --> 01:13:00.690
+The diagonals here are the flows
+from Michigan to Michigan and
+
+01:13:00.690 --> 01:13:02.170
+Ohio State to Ohio State,
+
+01:13:02.170 --> 01:13:03.190
+like self loops.
+
+01:13:03.190 --> 01:13:04.690
+Good call.
+
+01:13:13.550 --> 01:13:19.550
+So, what am I going to do with
+this adjacency matrix?
+
+01:13:19.810 --> 01:13:24.590
+Here's the way that I want to
+try and approach this.
+
+01:13:24.590 --> 01:13:27.190
+Instead of trying to work out a
+bunch of probability,
+
+01:13:27.190 --> 01:13:29.770
+why don't we try and run a
+simulation
+
+01:13:29.770 --> 01:13:34.370
+Okay, over 10 or 100 or 1,000
+years.
+
+01:13:34.370 --> 01:13:36.650
+What I'll do is I'll just say,
+okay, let's just pretend
+
+01:13:36.650 --> 01:13:40.270
+Michigan wins the first game.
+
+01:13:40.270 --> 01:13:42.230
+What that tells you is that,
+okay,
+
+01:13:42.230 --> 01:13:45.230
+80% of the time they'll win the
+next game and 20% of the time
+
+01:13:45.230 --> 01:13:46.730
+they'll lose.
+
+01:13:47.690 --> 01:13:48.270
+Okay,
+
+01:13:48.270 --> 01:13:51.110
+then what does that tell you
+about the third game?
+
+01:13:51.110 --> 01:13:52.170
+Well then,
+
+01:13:52.170 --> 01:13:55.630
+80% of the time they'll win
+again, 80% of the time, and 20%
+
+01:13:55.630 --> 01:13:57.830
+of the time,
+
+01:13:57.830 --> 01:14:03.550
+Michigan will win back again 30%
+of the time, right? There's this
+
+01:14:03.550 --> 01:14:06.550
+whole web of conditional
+probabilities,
+
+01:14:06.570 --> 01:14:10.890
+but it turns out you can just
+express that using matrix
+
+01:14:10.890 --> 01:14:11.890
+multiplication.
+
+01:14:21.910 --> 01:14:27.170
+So what I'm going to introduce
+is
+
+01:14:32.910 --> 01:14:36.190
+consider time t is equal to 0.
+And at that time, I'm going to
+
+01:14:36.190 --> 01:14:39.190
+introduce the vector x0
+
+01:14:40.810 --> 01:14:43.490
+as being 1, 0.
+
+01:14:43.490 --> 01:14:45.910
+As we will soon see, it doesn't
+actually matter if you assume
+
+01:14:45.910 --> 01:14:48.950
+Michigan wins the first game or
+Ohio State wins the first game.
+
+01:14:48.950 --> 01:14:54.200
+You end up with the same long
+run probability.
+
+01:15:16.310 --> 01:15:17.790
+Here's my question.
+
+01:15:17.790 --> 01:15:22.750
+Suppose we start off with this
+initial distribution where
+
+01:15:22.750 --> 01:15:24.310
+Michigan wins the first game.
+
+01:15:24.310 --> 01:15:27.390
+The probability they win the
+first game, which happens in
+
+01:15:27.390 --> 01:15:28.430
+year zero,
+
+01:15:28.430 --> 01:15:32.010
+is one, and the probability Ohio
+State wins in the first game is
+
+01:15:32.010 --> 01:15:33.010
+zero.
+
+01:15:33.230 --> 01:15:37.510
+What percentage of games would
+we expect each team to win the
+
+01:15:37.510 --> 01:15:39.010
+next year?
+
+01:15:48.410 --> 01:15:50.970
+Point eight and point two.
+How'd you get that? Now,
+
+01:15:50.970 --> 01:15:52.890
+you can multiply
+
+01:15:52.890 --> 01:16:00.810
+that
+
+01:16:00.810 --> 01:16:06.060
+initial vector of 1, 0 by the
+adjacency matrix.
+
+01:16:07.850 --> 01:16:12.830
+Now, we have an updated vector
+who contains, up until year one,
+
+01:16:13.790 --> 01:16:16.630
+the percentage of games we'd
+expect Michigan and Ohio State
+
+01:16:16.630 --> 01:16:18.130
+to win.
+
+01:16:18.350 --> 01:16:22.390
+Now, how do we simulate one more
+step forward in the chain?
+
+01:16:22.390 --> 01:16:24.830
+Say, okay, well, what is the
+space of possibilities in year
+
+01:16:24.830 --> 01:16:25.830
+two?
+
+01:16:26.130 --> 01:16:28.410
+What do you think we do?
+
+01:16:28.410 --> 01:16:31.150
+How do we advance this chain one
+step further?
+
+01:16:31.150 --> 01:16:32.150
+B-A-X-1.
+
+01:16:32.310 --> 01:16:33.310
+Good.
+
+01:16:33.670 --> 01:16:34.890
+We say, well,
+
+01:16:34.890 --> 01:16:39.030
+let's advance one step in the
+future and say, okay, we were
+
+01:16:39.030 --> 01:16:40.390
+already at year one,
+
+01:16:40.390 --> 01:16:42.550
+let's simulate from here.
+
+01:16:42.550 --> 01:16:43.890
+So if Michigan won,
+
+01:16:43.890 --> 01:16:45.450
+then 80% of the time they'll win
+again.
+
+01:16:45.450 --> 01:16:47.510
+If Ohio State won,
+
+01:16:47.510 --> 01:16:50.130
+then 70% of the time, they'll
+win again.
+
+01:16:50.130 --> 01:16:54.090
+But this is the same as doing
+what?
+
+01:16:54.090 --> 01:16:58.590
+Since A x1 is already itself
+equal to something else,
+
+01:16:58.670 --> 01:17:03.170
+what is a simpler way of
+thinking of x2?
+
+01:17:08.250 --> 01:17:09.250
+Yeah?
+
+01:17:09.270 --> 01:17:10.790
+A squared x0?
+
+01:17:10.790 --> 01:17:12.570
+A squared x0.
+
+01:17:12.570 --> 01:17:13.570
+Awesome.
+
+01:17:15.450 --> 01:17:19.950
+So what about time step k?
+
+01:17:21.730 --> 01:17:23.730
+a to the k,
+
+01:17:23.730 --> 01:17:25.230
+x naught.
+
+01:17:25.690 --> 01:17:28.570
+So now you see why we thought
+about raising a matrix to
+
+01:17:28.570 --> 01:17:29.570
+powers,
+
+01:17:29.570 --> 01:17:30.570
+okay?
+
+01:17:31.090 --> 01:17:32.950
+And these vectors,
+
+01:17:32.950 --> 01:17:36.700
+x naught, x1, x2, xk,
+
+01:17:36.890 --> 01:17:41.390
+we will call them state vectors.
+
+01:17:51.150 --> 01:17:52.250
+All right,
+
+01:17:52.250 --> 01:17:55.510
+so one way we could answer the
+question of what is the long run
+
+01:17:55.510 --> 01:17:58.630
+fraction of games Michigan wins
+is to just,
+
+01:17:58.630 --> 01:17:59.690
+in NumPy,
+
+01:17:59.690 --> 01:18:01.330
+take the matrix A, write it out,
+
+01:18:01.330 --> 01:18:03.490
+start with the vector 1, 0,
+
+01:18:03.490 --> 01:18:08.130
+and then multiply A by x like
+1,000 times and just see what it
+
+01:18:08.130 --> 01:18:09.630
+tells us.
+
+01:18:10.310 --> 01:18:13.630
+Where equivalently, we can just
+raise A to the power of 1,000,
+
+01:18:13.630 --> 01:18:15.850
+and maybe there's There's some
+efficient way to do that, and it
+
+01:18:15.850 --> 01:18:18.970
+turns out there is, and we'll
+study that next class.
+
+01:18:18.970 --> 01:18:20.570
+And let's just see what the
+result ends up being.
+
+01:18:20.570 --> 01:18:21.090
+Okay,
+
+01:18:21.090 --> 01:18:24.390
+so I already did that,
+
+01:18:24.390 --> 01:18:27.390
+and check it out.
+
+01:18:28.450 --> 01:18:31.450
+What do you notice?
+
+01:18:32.130 --> 01:18:33.630
+Pretty quickly,
+
+01:18:33.850 --> 01:18:36.100
+the chain converges,
+
+01:18:37.650 --> 01:18:41.810
+but perhaps not to what you'd
+expect.
+
+01:18:41.810 --> 01:18:43.570
+Or maybe you expected it.
+
+01:18:43.570 --> 01:18:47.630
+But it converges to a vector who
+has none of the original
+
+01:18:47.630 --> 01:18:52.290
+numbers in the problem in it.
+
+01:18:54.450 --> 01:18:56.700
+Converges to this.
+
+01:19:01.110 --> 01:19:05.610
+So it says, it seems like,
+
+01:19:06.430 --> 01:19:08.680
+as k increases,
+
+01:19:09.830 --> 01:19:14.270
+a to the k times x naught
+approaches the vector
+
+01:19:14.270 --> 01:19:16.490
+three-fifths,
+
+01:19:16.930 --> 01:19:17.930
+two-fifths.
+
+01:19:19.150 --> 01:19:21.910
+Do we agree with that? That's
+what this is telling us.
+
+01:19:21.910 --> 01:19:24.790
+It started off as something
+totally different.
+
+01:19:24.790 --> 01:19:27.730
+It started off as 1, 0.
+But after multiplying it by a,
+
+01:19:27.730 --> 01:19:30.450
+and a again, then a again, and a
+again, and a again,
+
+01:19:30.450 --> 01:19:34.200
+it seems like this approaches
+the vector 3 fifths, 2 fifths.
+
+01:19:35.910 --> 01:19:37.770
+Do we agree with that?
+
+01:19:37.770 --> 01:19:39.130
+All right.
+
+01:19:39.130 --> 01:19:43.630
+What do we think is special
+about this vector?
+
+01:19:43.750 --> 01:19:45.930
+3 fifths, 2 fifths.
+
+01:19:45.930 --> 01:19:48.590
+And yes, it's true that the
+components in it add up to 1.
+
+01:19:48.590 --> 01:19:50.010
+But that's not the special part.
+
+01:19:50.010 --> 01:19:52.030
+We'd expect them to add up to 1
+because they're supposed to
+
+01:19:52.030 --> 01:19:54.770
+describe probabilities.
+So this is telling us the long
+
+01:19:54.770 --> 01:19:57.730
+run fraction of time we would
+expect Michigan to win is 60%,
+
+01:19:57.730 --> 01:20:01.030
+Ohio State is 40%.
+So the fact that they add up to
+
+01:20:01.030 --> 01:20:02.230
+one is not the special part.
+
+01:20:02.230 --> 01:20:06.730
+What do you think is special
+about this?
+
+01:20:11.810 --> 01:20:13.730
+How is it related to the matrix
+A?
+
+01:20:13.730 --> 01:20:16.290
+Like is there some math
+connection?
+
+01:20:16.290 --> 01:20:18.570
+Or is it just like a cool thing
+that NumPy told us?
+
+01:20:18.570 --> 01:20:19.570
+Yeah?
+
+01:20:20.150 --> 01:20:20.830
+Yes,
+
+01:20:20.830 --> 01:20:25.330
+this is an eigenvector of A.
+
+01:20:31.930 --> 01:20:35.680
+And what is the eigenvalue?
+
+01:20:36.250 --> 01:20:39.390
+This is a conceptual question,
+not like you have to do math to
+
+01:20:39.390 --> 01:20:41.640
+answer a question.
+
+01:20:42.050 --> 01:20:44.650
+It would be true no matter what
+adjacency matrix we made up.
+
+01:20:44.650 --> 01:20:49.370
+The thing it converges to is
+always an eigenvector for one
+
+01:20:49.370 --> 01:20:51.950
+very specific eigenvalue.
+And what is that eigenvalue?
+
+01:20:53.630 --> 01:20:56.630
+It's a conceptual question.
+
+01:21:01.130 --> 01:21:02.550
+Give you that.
+
+01:21:02.550 --> 01:21:07.050
+You could count the number on
+your fingers.
+
+01:21:07.270 --> 01:21:08.810
+Give you another hand.
+You only need one finger to
+
+01:21:08.810 --> 01:21:10.310
+count it.
+
+01:21:14.110 --> 01:21:17.430
+It's an eigenvector of A with
+lambda equals 1.
+
+01:21:17.430 --> 01:21:19.170
+Why does that make sense? Well,
+
+01:21:19.170 --> 01:21:22.910
+really all we were doing is we
+were trying to find a vector X
+
+01:21:22.910 --> 01:21:27.350
+Where if you multiply it by a it
+doesn't do anything
+
+01:21:27.350 --> 01:21:30.550
+That's what it would mean for
+this chain to converge we get to
+
+01:21:30.550 --> 01:21:33.610
+a point where Simulating one
+time step in the future doesn't
+
+01:21:33.610 --> 01:21:34.610
+change
+
+01:21:34.650 --> 01:21:36.900
+the state vector
+
+01:21:37.150 --> 01:21:41.190
+But this is really just telling
+you
+
+01:21:41.190 --> 01:21:44.940
+That that's vector that we
+converge to
+
+01:21:46.030 --> 01:21:49.790
+Which I'll call a steady state
+vector,
+
+01:21:49.790 --> 01:21:52.790
+or the steady state
+distribution,
+
+01:21:57.010 --> 01:22:03.010
+it is where multiplying
+
+01:22:03.010 --> 01:22:07.470
+it by the adjacency matrix does
+not change the distribution.
+
+01:22:07.470 --> 01:22:08.470
+Okay?
+
+01:22:08.730 --> 01:22:09.950
+Now you might say,
+
+01:22:09.950 --> 01:22:10.270
+well,
+
+01:22:10.270 --> 01:22:13.890
+hold up, is this specific to the
+fact that you started the
+
+01:22:13.890 --> 01:22:16.430
+simulation at the vector 1, 0.
+
+01:22:16.430 --> 01:22:18.680
+And it's not.
+It turns out,
+
+01:22:18.710 --> 01:22:22.350
+if I started at a half,
+
+01:22:22.350 --> 01:22:23.310
+a half,
+
+01:22:23.310 --> 01:22:24.930
+and there's code for this in
+chapter 9.3.
+
+01:22:24.930 --> 01:22:26.970
+You can look at it.
+If I started at 1, half, 1,
+
+01:22:26.970 --> 01:22:27.510
+half,
+
+01:22:27.510 --> 01:22:30.610
+it still converges to 3, fifths,
+2, fifths.
+
+01:22:30.610 --> 01:22:33.410
+See that? I got the same
+convergence at the bottom.
+
+01:22:33.410 --> 01:22:35.890
+If I start with 0, 1, if you
+assume Ohio State wins in the
+
+01:22:35.890 --> 01:22:38.310
+first year, it still converges
+to 0.6,
+
+01:22:38.310 --> 01:22:39.310
+0.4.
+
+01:22:39.630 --> 01:22:43.770
+If you start with something that
+isn't even a valid probability
+
+01:22:43.770 --> 01:22:47.890
+vector right 50 comma negative
+15 what does it converge to
+
+01:22:50.070 --> 01:22:55.310
+it seems like it converges to 21
+comma 14 what do you notice
+
+01:22:55.310 --> 01:22:56.810
+about that
+
+01:23:00.330 --> 01:23:01.330
+yeah
+
+01:23:12.310 --> 01:23:15.150
+Yeah, it's still a scalar
+multiple of 3, 2.
+
+01:23:15.150 --> 01:23:18.770
+So regardless of what we start
+with, if we multiply the vector
+
+01:23:18.770 --> 01:23:20.750
+we start with by A enough times,
+
+01:23:20.750 --> 01:23:23.190
+it seems like what it will
+converge to is a scalar multiple
+
+01:23:23.190 --> 01:23:24.950
+of the vector 3, 2.
+
+01:23:24.950 --> 01:23:28.530
+If we start with a vector whose
+components are probabilities,
+
+01:23:28.530 --> 01:23:30.810
+it seems like the thing it
+converges to is also another
+
+01:23:30.810 --> 01:23:33.170
+vector whose components are
+probabilities and proportional
+
+01:23:33.170 --> 01:23:36.610
+to 3, 2, which only gives one
+possibility, which is 3 fifths,
+
+01:23:36.610 --> 01:23:38.010
+2 fifths.
+So the thing we're going to
+
+01:23:38.010 --> 01:23:40.630
+investigate on Tuesday, if
+you're here, otherwise you can
+
+01:23:40.630 --> 01:23:46.310
+watch us investigate it on the
+leg cap website, is why does
+
+01:23:46.310 --> 01:23:47.810
+this happen?
+
+01:23:48.170 --> 01:23:51.530
+You could have written this
+simulation code and done this
+
+01:23:51.530 --> 01:23:54.850
+without knowing anything about
+eigenvalues and eigenvectors.
+
+01:23:54.850 --> 01:23:56.410
+But this is still what it would
+have converged to.
+
+01:23:56.410 --> 01:24:00.050
+And the question is, why does it
+converge to the eigenvalue for
+
+01:24:00.050 --> 01:24:02.050
+an eigenvector of 1 here.
+And that's what we'll
+
+01:24:02.050 --> 01:24:03.050
+investigate.
+
+01:24:03.470 --> 01:24:05.650
+All right, sorry for going a
+little bit over.
+
+01:24:05.650 --> 01:24:08.750
+If I don't see you before the
+break, enjoy your Thanksgiving
+
+01:24:08.750 --> 01:24:09.390
+break.
+
+01:24:09.390 --> 01:24:11.810
+And we'll see you here.
+
+01:24:11.810 --> 01:24:15.560
+I'll see you on Tuesday.
+
+01:24:27.530 --> 01:24:30.470
+I can't do this thing.
+
+01:24:30.470 --> 01:24:30.910
+Hey,
+
+01:24:30.910 --> 01:24:32.090
+do you still have the R's?
+
+01:24:32.090 --> 01:24:33.470
+Yeah, yeah.
+Just in your office.
+
+01:24:33.470 --> 01:24:33.810
+Yeah,
+
+01:24:33.810 --> 01:24:34.410
+I can do it.
+
+01:24:34.410 --> 01:24:35.870
+I don't think both of them have
+it.
+
+01:24:35.870 --> 01:24:37.590
+The R's are open, I think.
+
+01:24:37.590 --> 01:24:40.190
+I think you're supposed to use
+all of his apps.
+
+01:24:40.190 --> 01:24:40.830
+Yeah,
+
+01:24:40.830 --> 01:24:42.870
+yeah, yeah.
+I think the last time I think it
+
+01:24:42.870 --> 01:24:45.150
+was only for the R's.
+The R's have to stay here,
+
+01:24:45.150 --> 01:24:46.570
+so I skip every class.
+
+01:24:46.570 --> 01:24:47.610
+That's so true.
+
+01:24:47.610 --> 01:24:49.030
+I don't.
+I don't.
+
+01:24:49.030 --> 01:24:50.030
+Yeah.
+
+01:24:50.270 --> 01:24:52.150
+Yeah, yeah, yeah.
+If I don't do a lab roll, that's
+
+01:24:52.150 --> 01:24:53.890
+going to be okay.
+
+01:24:53.890 --> 01:24:54.710
+But like,
+
+01:24:54.710 --> 01:24:56.690
+yeah, it went really well.
+I don't think that.
+
+01:24:56.690 --> 01:25:01.190
+Who else should I talk to?
