@@ -1,0 +1,61 @@
+name: Release Lab 11 homepage link
+
+on:
+  schedule:
+    # December 2, 2026, 5:31 PM Ann Arbor time = 22:31 UTC.
+    - cron: "31 22 2 12 *"
+    # Retry if the first run is dropped or fails; the script enforces the year.
+    - cron: "15 23 2 12 *"
+    - cron: "15 2 3 12 *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: release-lab-11-link
+  cancel-in-progress: false
+
+jobs:
+  release-link:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout default branch
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+
+      - name: Link Lab 11 when due
+        id: release
+        run: python3 .github/scripts/release_lab_11_link.py
+
+      - name: Commit and push
+        if: steps.release.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add _modules/week-14.md
+          git commit -m "Link Lab 11 on the homepage"
+          git push
+
+      - name: Deploy the updated homepage
+        if: steps.release.outputs.due == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          # GITHUB_TOKEN pushes do not trigger the normal push workflow.
+          # Retry deployment even if a preceding attempt already committed.
+          gh workflow run build-site.yml --ref "$DEFAULT_BRANCH"
+
+      - name: Verify the live schedule link and both Lab 11 PDFs
+        if: steps.release.outputs.due == 'true'
+        run: python3 .github/scripts/verify_lab_11.py
+
+      - name: Disable the completed one-time release
+        if: steps.release.outputs.due == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow disable release-lab-11-link.yml
