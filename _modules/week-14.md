@@ -12,8 +12,6 @@ days:
         reading_text: Ch. 9.4
         reading2: https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/
         reading2_text: Ch. 9.5
-        reading3: https://notes.eecs245.org/singular-value-decomposition/computing-svd/
-        reading3_text: Ch. 10.1
         live_notes: resources/lecture-pdfs/lec23-filled.pdf
   - date: "2026-12-02"
     events:
@@ -25,10 +23,12 @@ days:
       - name: LEC 24
         type: lecture
         title: Spectral Theorem and SVD
-        reading: https://notes.eecs245.org/singular-value-decomposition/computing-svd/
-        reading_text: Ch. 10.1
-        reading2: https://notes.eecs245.org/singular-value-decomposition/low-rank-approximation/
-        reading2_text: Ch. 10.2
+        reading: https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/
+        reading_text: Ch. 9.5
+        reading2: https://notes.eecs245.org/singular-value-decomposition/computing-svd/
+        reading2_text: Ch. 10.1
+        reading3: https://notes.eecs245.org/singular-value-decomposition/low-rank-approximation/
+        reading3_text: Ch. 10.2
         live_notes: https://web.goodnotes.com/s/gmmmWblO08hJuWsGmALvg5
   - date: "2026-12-06"
     events:
