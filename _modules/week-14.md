@@ -6,7 +6,7 @@ days:
     events:
       - name: LEC 23
         type: lecture
-        title: Diagonalization, Spectral Theorem, SVD
+        title: Diagonalization
         recording: https://leccap.engin.umich.edu/leccap/player/r/pTkxfI
         reading: https://notes.eecs245.org/eigenvalues-and-eigenvectors/multiplicities-diagonalization/
         reading_text: Ch. 9.4
@@ -24,7 +24,7 @@ days:
     events:
       - name: LEC 24
         type: lecture
-        title: Singular Value Decomposition
+        title: Spectral Theorem and SVD
         reading: https://notes.eecs245.org/singular-value-decomposition/computing-svd/
         reading_text: Ch. 10.1
         reading2: https://notes.eecs245.org/singular-value-decomposition/low-rank-approximation/
