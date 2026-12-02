@@ -17,6 +17,7 @@ days:
         type: hw
         title: <b>Practical Machine Learning, Eigenvalues</b>
         problems: ../resources/homeworks/hw09/
+        solutions: true
   - date: "2026-11-25"
     events:
       - name: BREAK
