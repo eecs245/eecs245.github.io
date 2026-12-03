@@ -6,11 +6,13 @@ days:
     events:
       - name: LEC 25
         type: lecture
-        title: Principal Components Analysis
-        reading: https://notes.eecs245.org/singular-value-decomposition/best-direction/
-        reading_text: Ch. 10.3
-        reading2: https://notes.eecs245.org/singular-value-decomposition/principal-components-analysis/
-        reading2_text: Ch. 10.4
+        title: SVD and PCA
+        reading: https://notes.eecs245.org/singular-value-decomposition/low-rank-approximation/
+        reading_text: Ch. 10.2
+        reading2: https://notes.eecs245.org/singular-value-decomposition/best-direction/
+        reading2_text: Ch. 10.3
+        reading3: https://notes.eecs245.org/singular-value-decomposition/principal-components-analysis/
+        reading3_text: Ch. 10.4
   - date: "2026-12-09"
     events:
       - name: LAB 12
@@ -20,7 +22,7 @@ days:
     events:
       - name: LEC 26
         type: lecture
-        title: Principal Components Analysis, Continued
+        title: PCA, Continued
         reading: https://notes.eecs245.org/singular-value-decomposition/principal-components-analysis/
         reading_text: Ch. 10.4
         reading2: https://notes.eecs245.org/singular-value-decomposition/conclusion/
