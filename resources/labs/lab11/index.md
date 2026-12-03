@@ -252,15 +252,39 @@ This particular <span class="math-inline">\\(A\\)</span> is diagonalizable. Diag
 
 <details markdown="1"><summary>Solution</summary>
 
-In the previous part, we saw that <span class="math-inline">\\(\lambda&#95;1 = 1\\)</span> has the eigenvector <span class="math-inline">\\(\vec v&#95;1 = \begin{bmatrix} 1 \\\\ -1 \\\\ 0 \end{bmatrix}\\)</span>, while <span class="math-inline">\\(\lambda&#95;2 = 5\\)</span> corresponds to the linearly independent eigenvectors <span class="math-inline">\\(\begin{bmatrix} 1 \\\\ 1 \\\\ 0 \end{bmatrix}\\)</span> and <span class="math-inline">\\(\begin{bmatrix} 0 \\\\ 0 \\\\ 1 \end{bmatrix}\\)</span>. So, we can construct <span class="math-inline">\\(V\\)</span> and <span class="math-inline">\\(\Lambda\\)</span> as follows:
+Using the eigenvectors from part (b) as the columns of <span class="math-inline">\\(V\\)</span>, and putting their eigenvalues in the same order on the diagonal of <span class="math-inline">\\(\Lambda\\)</span>, gives
 
 <div class="math-display">
 $$
-V = \begin{bmatrix} 1 & 1 & 0 \\\\ -1 & 1 & 0 \\\\ 0 & 0 & 1 \end{bmatrix}, \quad \Lambda = \begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 5 & 0 \\\\ 0 & 0 & 5 \end{bmatrix}
+V=\begin{bmatrix}1&1&0\\\\-1&1&0\\\\0&0&1\end{bmatrix},
+\qquad
+\Lambda=\begin{bmatrix}1&0&0\\\\0&5&0\\\\0&0&5\end{bmatrix}.
 $$
 </div>
 
-And we have <span class="math-inline">\\(A = V \Lambda V^{-1} = \begin{bmatrix} 1 &amp; 1 &amp; 0 \\\\ -1 &amp; 1 &amp; 0 \\\\ 0 &amp; 0 &amp; 1 \end{bmatrix} \begin{bmatrix} 1 &amp; 0 &amp; 0 \\\\ 0 &amp; 5 &amp; 0 \\\\ 0 &amp; 0 &amp; 5 \end{bmatrix} \begin{bmatrix} 1/2 &amp; -1/2 &amp; 0 \\\\ 1/2 &amp; 1/2 &amp; 0 \\\\ 0 &amp; 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} 3 &amp; 2 &amp; 0 \\\\ 2 &amp; 3 &amp; 0 \\\\ 0 &amp; 0 &amp; 5 \end{bmatrix}\\)</span>.
+ Then <span class="math-inline">\\(AV=V\Lambda\\)</span>, so <span class="math-inline">\\(A=V\Lambda V^{-1}\\)</span>.
+
+Since <span class="math-inline">\\(A\\)</span> is symmetric, the **spectral theorem** tells us we can also write <span class="math-inline">\\(A=Q\Lambda Q^T\\)</span>, where the columns of <span class="math-inline">\\(Q\\)</span> are orthonormal eigenvectors of <span class="math-inline">\\(A\\)</span>. Eigenvectors for distinct eigenvalues are automatically orthogonal. Within the eigenspace for the repeated eigenvalue <span class="math-inline">\\(5\\)</span>, we need to choose two orthogonal vectors. Our choices <span class="math-inline">\\(\begin{bmatrix}1\\\\1\\\\0\end{bmatrix}\\)</span> and <span class="math-inline">\\(\begin{bmatrix}0\\\\0\\\\1\end{bmatrix}\\)</span> already have dot product zero.
+
+All three columns of <span class="math-inline">\\(V\\)</span> are therefore orthogonal, but the first two have length <span class="math-inline">\\(\sqrt{2}\\)</span>, so <span class="math-inline">\\(V^T\ne V^{-1}\\)</span>. Dividing each of those two columns by <span class="math-inline">\\(\sqrt{2}\\)</span> gives
+
+<div class="math-display">
+$$
+Q=\begin{bmatrix}1/\sqrt{2}&1/\sqrt{2}&0\\\\-1/\sqrt{2}&1/\sqrt{2}&0\\\\0&0&1\end{bmatrix}.
+$$
+</div>
+
+ Scaling an eigenvector preserves its eigenvalue, so we use the same <span class="math-inline">\\(\Lambda\\)</span>. Now <span class="math-inline">\\(Q^{-1}=Q^T\\)</span>, and multiplying gives
+
+<div class="math-display">
+$$
+Q\Lambda Q^T
+=\begin{bmatrix}1/\sqrt{2}&5/\sqrt{2}&0\\\\-1/\sqrt{2}&5/\sqrt{2}&0\\\\0&0&5\end{bmatrix}
+\begin{bmatrix}1/\sqrt{2}&-1/\sqrt{2}&0\\\\1/\sqrt{2}&1/\sqrt{2}&0\\\\0&0&1\end{bmatrix}
+=\begin{bmatrix}3&2&0\\\\2&3&0\\\\0&0&5\end{bmatrix}=A.
+$$
+</div>
+
 </details>
 
 </div>
@@ -675,7 +699,7 @@ How many rows and columns does <span class="math-inline">\\(X\\)</span> have? Wh
 
 <details markdown="1"><summary>Solution</summary>
 
-<span class="math-inline">\\(X\\)</span> is a <span class="math-inline">\\(2 \times 3\\)</span> matrix, matching the dimensions of <span class="math-inline">\\(\Sigma\\)</span>. <span class="math-inline">\\(\text{rank}(X)\\)</span> is 2, since there are 2 non-zero singular values.
+<span class="math-inline">\\(X\\)</span> has the same shape as <span class="math-inline">\\(\Sigma\\)</span>, so it has 2 rows and 3 columns. The singular values are in decreasing order, so <span class="math-inline">\\(\sigma&#95;1\geq\sigma&#95;2=2\\)</span>. Both are positive, which gives <span class="math-inline">\\(\operatorname{rank}(X)=2\\)</span>.
 </details>
 
 </div>
@@ -688,7 +712,16 @@ Find <span class="math-inline">\\(\vec v&#95;2\\)</span>.
 
 <details markdown="1"><summary>Solution</summary>
 
-<span class="math-inline">\\(\vec v&#95;2\\)</span> is a unit eigenvector of <span class="math-inline">\\(X^TX\\)</span> with eigenvalue <span class="math-inline">\\(\sigma&#95;2^2=4\\)</span>. It's also a unit vector, meaning we need to find a unit vector that's orthogonal to the other two columns, so <span class="math-inline">\\(\vec v&#95;2 = \begin{bmatrix}\sqrt{2} / 2 \\\\ 0 \\\\ -\sqrt{2} / 2 \end{bmatrix}\\)</span> or its negative.
+The columns of <span class="math-inline">\\(V\\)</span> are orthonormal. Since <span class="math-inline">\\(\vec v&#95;3=\begin{bmatrix}0\\\\1\\\\0\end{bmatrix}\\)</span>, the middle entry of <span class="math-inline">\\(\vec v&#95;2\\)</span> must be zero. And since <span class="math-inline">\\(\vec v&#95;1=\frac{1}{\sqrt{2}}\begin{bmatrix}1\\\\0\\\\1\end{bmatrix}\\)</span>, the first and third entries of <span class="math-inline">\\(\vec v&#95;2\\)</span> must sum to zero. That gives us the direction <span class="math-inline">\\(\begin{bmatrix}1\\\\0\\\\-1\end{bmatrix}\\)</span>.
+
+To turn this direction into a unit vector, divide by its length. The first and third coordinates each contribute <span class="math-inline">\\(1\\)</span> to the squared length, so the length is <span class="math-inline">\\(\sqrt{1^2+0^2+(-1)^2}=\sqrt{2}\\)</span>. Either sign works:
+
+<div class="math-display">
+$$
+\boxed{\vec v_2=\pm\frac{1}{\sqrt{2}}\begin{bmatrix}1\\\\0\\\\-1\end{bmatrix}}.
+$$
+</div>
+
 </details>
 
 </div>
@@ -701,27 +734,25 @@ Given that the first column of <span class="math-inline">\\(X\\)</span> and thir
 
 <details markdown="1"><summary>Solution</summary>
 
-<div class="math-display">
-$$
-\begin{align*}
-X\vec v_1 &= \sigma_1 \vec u_1
-\\\\X\begin{bmatrix}1/\sqrt{2} \\\\ 0 \\\\ 1/\sqrt{2}\end{bmatrix} &= \sigma_1 \begin{bmatrix}0 \\\\ 1\end{bmatrix}
-\end{align*}
-$$
-</div>
-
-The left side of the equation is the sum of <span class="math-inline">\\(X\\)</span>'s first and third columns, scaled by <span class="math-inline">\\(1 / \sqrt{2}\\)</span>, so we can use the fact given in the problem here:
+Multiplying <span class="math-inline">\\(X\\)</span> by <span class="math-inline">\\(\begin{bmatrix}1\\\\0\\\\1\end{bmatrix}\\)</span> adds its first and third columns. The problem tells us exactly what that sum is:
 
 <div class="math-display">
 $$
-\begin{align*}
-\frac{1}{\sqrt{2}}\begin{bmatrix}0 \\\\ 5\end{bmatrix} &= \sigma_1\begin{bmatrix}0 \\\\ 1\end{bmatrix}
-\\\\ \begin{bmatrix}0 \\\\ 5/\sqrt{2}\end{bmatrix} &= \begin{bmatrix}0 \\\\ \sigma_1\end{bmatrix}
-\\\\ \sigma_1 &= \frac{5\sqrt{2}}{2}
-\end{align*}
+X\begin{bmatrix}1\\\\0\\\\1\end{bmatrix}=\begin{bmatrix}0\\\\5\end{bmatrix}.
 $$
 </div>
 
+ This input has length <span class="math-inline">\\(\sqrt{2}\\)</span>. The singular value <span class="math-inline">\\(\sigma&#95;1\\)</span> tells us how far <span class="math-inline">\\(X\\)</span> stretches a unit vector in this direction. Dividing the input by <span class="math-inline">\\(\sqrt{2}\\)</span> gives exactly <span class="math-inline">\\(\vec v&#95;1\\)</span>. So the corresponding output is divided by <span class="math-inline">\\(\sqrt{2}\\)</span> as well.
+
+<div class="math-display">
+$$
+X\vec v_1=\frac{1}{\sqrt{2}}X\begin{bmatrix}1\\\\0\\\\1\end{bmatrix}
+=\frac{1}{\sqrt{2}}\begin{bmatrix}0\\\\5\end{bmatrix}
+=\frac{5}{\sqrt{2}}\underbrace{\begin{bmatrix}0\\\\1\end{bmatrix}}_{\vec u_1}.
+$$
+</div>
+
+ Comparing with <span class="math-inline">\\(X\vec v&#95;1=\sigma&#95;1\vec u&#95;1\\)</span> gives <span class="math-inline">\\(\boxed{\sigma&#95;1=5/\sqrt{2}}\\)</span>.
 </details>
 </div>
 </div>
