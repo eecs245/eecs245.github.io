@@ -18,6 +18,7 @@ days:
       - name: LAB 11
         type: lab
         title: Diagonalization, Spectral Theorem, SVD
+        problems: ../resources/labs/lab11/
   - date: "2026-12-03"
     events:
       - name: LEC 24
