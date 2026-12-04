@@ -162,7 +162,7 @@ mjx-container[jax="CHTML"][display="true"] {
 
 {: .yellow }
 <div markdown="1">
-Submit your Problem 1 video link separately. For Problems 2 through 7, write your solutions by hand on paper or on a tablet and submit one PDF. Include the requested notebook screenshots for Problems 5e and 6 in that PDF. Do not type your written answers in LaTeX, Google Docs, or other document creation software. Homeworks are due to Pensive by 11:59PM on the due date. See the [syllabus](https://eecs245.org/syllabus/#homeworks) for details on the slip day policy.
+Submit your Problem 1 video link separately. For Problems 2 through 6, write your solutions by hand on paper or on a tablet and submit one PDF. Include the requested notebook screenshots for Problems 5e and 6 in that PDF. Do not type your written answers in LaTeX, Google Docs, or other document creation software. Homeworks are due to Pensive by 11:59PM on the due date. See the [syllabus](https://eecs245.org/syllabus/#homeworks) for details on the slip day policy.
 
 Homework will be evaluated not only on the correctness of your answers, but on your ability to present your ideas clearly and logically. You should always explain and justify your conclusions, using sound reasoning. Your goal should be to convince the reader of your assertions. If a question does not require explanation, it will be explicitly stated.
 
@@ -174,16 +174,15 @@ Before proceeding, make sure you're familiar with the [collaboration policy](htt
 ## Problems
 
 - [Problem 1: Homework 10 Concept Video](#problem-1-homework-10-concept-video-10-pts)
-- [Problem 2: Reconstructing a Matrix from Its Eigenspace](#problem-2-reconstructing-a-matrix-from-its-eigenspace-15-pts)
-- [Problem 3: Rotate, Stretch, Rotate](#problem-3-rotate-stretch-rotate-8-pts)
-- [Problem 4: SVD Fundamentals](#problem-4-svd-fundamentals-18-pts)
-- [Problem 5: Frobenius Norm and Low-Rank Approximation](#problem-5-frobenius-norm-and-low-rank-approximation-22-pts)
-- [Problem 6: Principal Components Analysis](#problem-6-principal-components-analysis-15-pts)
-- [Problem 7: Matrix Multiplication, Another Way](#problem-7-matrix-multiplication-another-way-12-pts)
+- [Problem 2: A Matrix with a Given Eigenspace](#problem-2-a-matrix-with-a-given-eigenspace-16-pts)
+- [Problem 3: Rotations and Scaling](#problem-3-rotations-and-scaling-12-pts)
+- [Problem 4: SVD Fundamentals](#problem-4-svd-fundamentals-20-pts)
+- [Problem 5: Frobenius Norm and Low-Rank Approximation](#problem-5-frobenius-norm-and-low-rank-approximation-24-pts)
+- [Problem 6: Principal Components Analysis](#problem-6-principal-components-analysis-18-pts)
 
 ---
 
-Total Points: <span class="math-inline">\\(10 + 15 + 8 + 18 + 22 + 15 + 12 = 100\\)</span>
+Total Points: <span class="math-inline">\\(10 + 16 + 12 + 20 + 24 + 18 = 100\\)</span>
 
 ---
 
@@ -194,17 +193,17 @@ Record a **2- to 5-minute video** answering **one** of the prompts below. These 
 <ol class="assignment-list" markdown="1" data-item-count="3" start="1" style="list-style-type: decimal;">
 <li markdown="1" value="1">
 
-A friend says an orthogonal projection onto a line through the origin in <span class="math-inline">\\(\mathbb R^3\\)</span> has only two eigenvectors because it has only two distinct eigenvalues. How would you use the geometry of projection to explain how many independent eigenvectors you can find?
+You and a classmate diagonalize the same matrix and get different matrices <span class="math-inline">\\(V\\)</span>. Describe two ways both answers could be correct. How could you check your classmate's <span class="math-inline">\\(V\\)</span> and <span class="math-inline">\\(\Lambda\\)</span> without computing <span class="math-inline">\\(V^{-1}\\)</span>?
 
 </li>
 <li markdown="1" value="2">
 
-Suppose <span class="math-inline">\\(A\vec u=\vec u\\)</span> and <span class="math-inline">\\(A\vec v=-\vec v\\)</span>, where <span class="math-inline">\\(\vec u\\)</span> and <span class="math-inline">\\(\vec v\\)</span> are nonzero. Starting at <span class="math-inline">\\(\vec u+\vec v\\)</span>, what happens as you repeatedly multiply by <span class="math-inline">\\(A\\)</span>? How would the behavior change if the second eigenvalue were <span class="math-inline">\\(-1/2\\)</span> instead?
+Suppose you accidentally include the same feature twice in a regression model. One fit puts weights 6 and 0 on the two copies. Another puts weights 3 and 3 on them. Why do they make the same predictions? Which fit would ridge regression prefer, and why?
 
 </li>
 <li markdown="1" value="3">
 
-Imagine two webpages, each linking only to the other. Every visitor follows a link at each step. What split of visitors stays the same after one step? If everyone starts on the first page, will the split ever approach that stationary distribution? Explain.
+One webpage has ten incoming links. Another has only one. Could the page with one incoming link have a higher PageRank? Describe a network where you'd expect this to happen, and explain it in terms of a person clicking links.
 
 </li>
 </ol>
@@ -219,15 +218,15 @@ Your submission time for Homework 11 is the latest of your two submission times:
 
 ---
 
-## Problem 2: Reconstructing a Matrix from Its Eigenspace (15 pts)
+## Problem 2: A Matrix with a Given Eigenspace (16 pts)
 
-Let <span class="math-inline">\\(S\\)</span> be a real symmetric <span class="math-inline">\\(3 \times 3\\)</span> matrix. Its eigenspace for <span class="math-inline">\\(\lambda=7\\)</span> is the plane <span class="math-inline">\\(x+2y-2z=0\\)</span>.
+Suppose <span class="math-inline">\\(S\\)</span> is a <span class="math-inline">\\(3 \times 3\\)</span> **symmetric** matrix. The eigenspace of <span class="math-inline">\\(S\\)</span> corresponding to <span class="math-inline">\\(\lambda=7\\)</span> is the plane <span class="math-inline">\\(x+2y-2z=0\\)</span>.
 
 <div class="assignment-parts" markdown="1">
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">a)</div>
 <div class="assignment-part-content" markdown="1">
-(4 pts) Find two linearly independent eigenvectors in this plane whose dot product is nonzero. Why is this possible even though the spectral theorem guarantees an orthonormal eigenbasis?
+(4 pts) Find an orthogonal basis for this eigenspace.
 
 </div>
 </div>
@@ -235,7 +234,7 @@ Let <span class="math-inline">\\(S\\)</span> be a real symmetric <span class="ma
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">b)</div>
 <div class="assignment-part-content" markdown="1">
-(5 pts) What must the other eigenspace of <span class="math-inline">\\(S\\)</span> be? Give a basis for it and explain how you know. Which values are possible for its eigenvalue at this point?
+(5 pts) Find an eigenvector of <span class="math-inline">\\(S\\)</span> corresponding to an eigenvalue other than 7. How does the Spectral Theorem in [Chapter 9.5](https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/) tell you where to look?
 
 For part c), suppose <span class="math-inline">\\(\operatorname{trace}(S)=12\\)</span>.
 
@@ -245,7 +244,7 @@ For part c), suppose <span class="math-inline">\\(\operatorname{trace}(S)=12\\)<
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">c)</div>
 <div class="assignment-part-content" markdown="1">
-(6 pts) Find <span class="math-inline">\\(S\\)</span>.
+(7 pts) Find <span class="math-inline">\\(S\\)</span>.
 
 </div>
 </div>
@@ -254,13 +253,33 @@ For part c), suppose <span class="math-inline">\\(\operatorname{trace}(S)=12\\)<
 
 ---
 
-## Problem 3: Rotate, Stretch, Rotate (8 pts)
+## Problem 3: Rotations and Scaling (12 pts)
+
+Suppose multiplying a vector by <span class="math-inline">\\(S\\)</span> performs the following three steps, in order:
+
+<ol class="assignment-list" markdown="1" data-item-count="3" start="1" style="list-style-type: decimal;">
+<li markdown="1" value="1">
+
+Rotate clockwise by <span class="math-inline">\\(30^\circ\\)</span>.
+
+</li>
+<li markdown="1" value="2">
+
+Multiply the <span class="math-inline">\\(x\\)</span>-coordinate by 4 and the <span class="math-inline">\\(y\\)</span>-coordinate by <span class="math-inline">\\(-2\\)</span>.
+
+</li>
+<li markdown="1" value="3">
+
+Rotate counterclockwise by <span class="math-inline">\\(30^\circ\\)</span>.
+
+</li>
+</ol>
 
 <div class="assignment-parts" markdown="1">
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">a)</div>
 <div class="assignment-part-content" markdown="1">
-(3 pts) Rotate a vector in <span class="math-inline">\\(\mathbb R^2\\)</span> clockwise by <span class="math-inline">\\(30^\circ\\)</span>, multiply its horizontal coordinate by <span class="math-inline">\\(4\\)</span> and its vertical coordinate by <span class="math-inline">\\(-2\\)</span>, then rotate clockwise by <span class="math-inline">\\(30^\circ\\)</span> again. Can a symmetric matrix represent this transformation? Compute the two off-diagonal entries to justify your answer.
+(5 pts) Find the <span class="math-inline">\\(2 \times 2\\)</span> matrix <span class="math-inline">\\(S\\)</span>.
 
 </div>
 </div>
@@ -268,7 +287,15 @@ For part c), suppose <span class="math-inline">\\(\operatorname{trace}(S)=12\\)<
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">b)</div>
 <div class="assignment-part-content" markdown="1">
-(5 pts) Change only the final rotation to <span class="math-inline">\\(30^\circ\\)</span> counterclockwise. Before multiplying any matrices, identify the two lines of vectors that the first rotation sends onto the coordinate axes. Use those lines to find the eigenvalues and a unit eigenvector for each. Then compute the symmetric matrix <span class="math-inline">\\(S\\)</span> in standard coordinates.
+(4 pts) Use the three steps above to find the eigenvalues of <span class="math-inline">\\(S\\)</span> and an eigenvector corresponding to each. You shouldn't need to compute a characteristic polynomial. <em>Hint: Which vectors does the first rotation send to the coordinate axes?</em>
+
+</div>
+</div>
+
+<div class="assignment-part" markdown="1">
+<div class="assignment-part-label">c)</div>
+<div class="assignment-part-content" markdown="1">
+(3 pts) Compare the product you used in part a) with <span class="math-inline">\\(Q\Lambda Q^T\\)</span> in [Chapter 9.5](https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/). If we rotate **clockwise** in step 3 instead, is the resulting matrix still symmetric?
 
 </div>
 </div>
@@ -277,7 +304,7 @@ For part c), suppose <span class="math-inline">\\(\operatorname{trace}(S)=12\\)<
 
 ---
 
-## Problem 4: SVD Fundamentals (18 pts)
+## Problem 4: SVD Fundamentals (20 pts)
 
 Before getting started, make sure to refer to [Chapter 10.1](https://notes.eecs245.org/singular-value-decomposition/computing-svd/). These problems aren't as computationally intensive as they look; think about ways to be efficient.
 
@@ -313,7 +340,7 @@ Give one choice of <span class="math-inline">\\(U\\)</span>, <span class="math-i
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">b)</div>
 <div class="assignment-part-content" markdown="1">
-(6 pts) Let <span class="math-inline">\\(X = \begin{bmatrix} 1 &amp; 0 \\\\ 0 &amp; 1 \\\\ 2 &amp; -1 \\\\ 2 &amp; 2 \end{bmatrix}\\)</span>.
+(8 pts) Let <span class="math-inline">\\(X = \begin{bmatrix} 1 &amp; 0 \\\\ 0 &amp; 1 \\\\ 2 &amp; -1 \\\\ 2 &amp; 2 \end{bmatrix}\\)</span>.
 
 <ol class="assignment-list" markdown="1" data-item-count="2" start="1" style="list-style-type: decimal;">
 <li markdown="1" value="1">
@@ -353,9 +380,9 @@ Now, compute the singular value decomposition for <span class="math-inline">\\(X
 
 ---
 
-## Problem 5: Frobenius Norm and Low-Rank Approximation (22 pts)
+## Problem 5: Frobenius Norm and Low-Rank Approximation (24 pts)
 
-As we first saw in Chapter 3.2, the norm of a vector is a measure of its size. The "default" norm is the Euclidean, or <span class="math-inline">\\(L&#95;2\\)</span> norm, <span class="math-inline">\\(\lVert \vec v \rVert&#95;2 = \sqrt{v&#95;1^2 + v&#95;2^2 + \cdots + v&#95;n^2}\\)</span>.
+As we first saw in [Chapter 3.2](https://notes.eecs245.org/vectors/norms/), the norm of a vector is a measure of its size. The "default" norm is the Euclidean, or <span class="math-inline">\\(L&#95;2\\)</span> norm, <span class="math-inline">\\(\lVert \vec v \rVert&#95;2 = \sqrt{v&#95;1^2 + v&#95;2^2 + \cdots + v&#95;n^2}\\)</span>.
 
 Similarly, the norm of a matrix is a measure of its size. The most common matrix norm is the **Frobenius norm**, defined as
 
@@ -427,7 +454,7 @@ $$
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">d)</div>
 <div class="assignment-part-content" markdown="1">
-(6 pts) Let's illustrate the above with an example. Consider the <span class="math-inline">\\(3 \times 4\\)</span> matrix <span class="math-inline">\\(X\\)</span>, whose singular value decomposition is given by
+(7 pts) Let's illustrate the above with an example. Consider the <span class="math-inline">\\(3 \times 4\\)</span> matrix <span class="math-inline">\\(X\\)</span>, whose singular value decomposition is given by
 
 <div class="math-display">
 $$
@@ -445,7 +472,7 @@ Feel free to do the computations by hand or using `numpy`. If you use `numpy`, m
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">e)</div>
 <div class="assignment-part-content" markdown="1">
-(6 pts) Open the **supplemental Jupyter Notebook** we've created for Homework 11, which can either be found [here](https://github.com/eecs245/fa26-code/blob/main/homeworks/hw11/hw11.ipynb) in the course GitHub repository, or [here](https://datahub.eecs245.org/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Feecs245%2Ffa26-code&urlpath=tree%2Ffa26-code%2Fhomeworks%2Fhw11%2Fhw11.ipynb&branch=main) on DataHub.
+(7 pts) Open the **supplemental Jupyter Notebook** we've created for Homework 11, which can either be found [here](https://github.com/eecs245/fa26-code/blob/main/homeworks/hw11/hw11.ipynb) in the course GitHub repository, or [here](https://datahub.eecs245.org/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Feecs245%2Ffa26-code&urlpath=tree%2Ffa26-code%2Fhomeworks%2Fhw11%2Fhw11.ipynb&branch=main) on DataHub.
 
 There, you're asked to implement the rank-<span class="math-inline">\\(k\\)</span> approximation of an image of your choosing, similar to the [Image Compression example in Chapter 10.2](https://notes.eecs245.org/singular-value-decomposition/low-rank-approximation/#example-image-compression).
 
@@ -458,7 +485,7 @@ More instructions are provided in the notebook. This problem is **not autograded
 
 ---
 
-## Problem 6: Principal Components Analysis (15 pts)
+## Problem 6: Principal Components Analysis (18 pts)
 
 **Make sure you've completed Problem 5 before attempting this problem.**
 
@@ -480,65 +507,5 @@ There are two ways to access the supplemental Jupyter Notebook:
 </ul>
 
 **This problem is NOT autograded**. Instead, complete the five tasks mentioned in Problem 6 of the notebook, and include screenshots of all of your code and outputs here, along with your written answers to Tasks 3 and 5.
-
----
-
-## Problem 7: Matrix Multiplication, Another Way (12 pts)
-
-Consider
-
-<div class="math-display">
-$$
-A = \begin{bmatrix}1 & 0 \\\\ 2 & 1 \\\\ 0 & 1\end{bmatrix},
-\qquad
-B = \begin{bmatrix}1 & 2 & 0 \\\\ 0 & 1 & 2\end{bmatrix}
-$$
-</div>
-
- In this problem, we'll explore different ways of organizing the same matrix multiplication.
-
-<div class="assignment-parts" markdown="1">
-<div class="assignment-part" markdown="1">
-<div class="assignment-part-label">a)</div>
-<div class="assignment-part-content" markdown="1">
-(4 pts) Express the second row of <span class="math-inline">\\(AB\\)</span> as a linear combination of the rows of <span class="math-inline">\\(B\\)</span>, and use this to compute that row. Where in <span class="math-inline">\\(A\\)</span> do the coefficients of this linear combination appear?
-
-</div>
-</div>
-
-<div class="assignment-part" markdown="1">
-<div class="assignment-part-label">b)</div>
-<div class="assignment-part-content" markdown="1">
-(4 pts) Let <span class="math-inline">\\(\vec a&#95;1\\)</span> and <span class="math-inline">\\(\vec a&#95;2\\)</span> be the columns of <span class="math-inline">\\(A\\)</span>, and let <span class="math-inline">\\(\vec b&#95;1^T\\)</span> and <span class="math-inline">\\(\vec b&#95;2^T\\)</span> be the rows of <span class="math-inline">\\(B\\)</span>. Recall that the **outer product** <span class="math-inline">\\(\vec u\vec v^T\\)</span> is a matrix whose entry in row <span class="math-inline">\\(i\\)</span>, column <span class="math-inline">\\(j\\)</span> is <span class="math-inline">\\(u&#95;i v&#95;j\\)</span>.
-
-Compute the two outer products <span class="math-inline">\\(\vec a&#95;1\vec b&#95;1^T\\)</span> and <span class="math-inline">\\(\vec a&#95;2\vec b&#95;2^T\\)</span>, then add them. Check that the second row of your sum agrees with your answer to part a).
-
-</div>
-</div>
-
-<div class="assignment-part" markdown="1">
-<div class="assignment-part-label">c)</div>
-<div class="assignment-part-content" markdown="1">
-(4 pts) Now let <span class="math-inline">\\(A\\)</span> be any <span class="math-inline">\\(m \times d\\)</span> matrix and <span class="math-inline">\\(B\\)</span> be any <span class="math-inline">\\(d \times n\\)</span> matrix. Let <span class="math-inline">\\(\vec a&#95;k\\)</span> be column <span class="math-inline">\\(k\\)</span> of <span class="math-inline">\\(A\\)</span>, and let <span class="math-inline">\\(\vec b&#95;k^T\\)</span> be row <span class="math-inline">\\(k\\)</span> of <span class="math-inline">\\(B\\)</span>.
-
-Recall the entrywise formula for matrix multiplication:
-
-<div class="math-display">
-$$
-(AB)_{ij} = \sum_{k=1}^d a_{ik}b_{kj}
-$$
-</div>
-
- Use this formula to explain why
-
-<div class="math-display">
-$$
-AB = \sum_{k=1}^d \vec a_k\vec b_k^T
-$$
-</div>
-</div>
-</div>
-
-</div>
 
 {% endraw %}
