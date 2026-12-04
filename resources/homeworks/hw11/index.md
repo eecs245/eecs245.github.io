@@ -221,19 +221,13 @@ Your submission time for Homework 11 is the latest of your two submission times:
 
 ## Problem 2: Reconstructing a Matrix from Its Eigenspace (15 pts)
 
-Let <span class="math-inline">\\(S\\)</span> be a real symmetric <span class="math-inline">\\(3 \times 3\\)</span> matrix. Its eigenspace for <span class="math-inline">\\(\lambda=7\\)</span> is exactly the plane
-
-<div class="math-display">
-$$
-H=\left\{(x,y,z)^T\in\mathbb{R}^3 : x+2y-2z=0\right\}.
-$$
-</div>
+Let <span class="math-inline">\\(S\\)</span> be a real symmetric <span class="math-inline">\\(3 \times 3\\)</span> matrix. Its eigenspace for <span class="math-inline">\\(\lambda=7\\)</span> is the plane <span class="math-inline">\\(x+2y-2z=0\\)</span>.
 
 <div class="assignment-parts" markdown="1">
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">a)</div>
 <div class="assignment-part-content" markdown="1">
-(3 pts) Find two linearly independent eigenvectors in <span class="math-inline">\\(H\\)</span> whose dot product is nonzero. Why is this possible even though the spectral theorem guarantees an orthonormal eigenbasis?
+(4 pts) Find two linearly independent eigenvectors in this plane whose dot product is nonzero. Why is this possible even though the spectral theorem guarantees an orthonormal eigenbasis?
 
 </div>
 </div>
@@ -241,7 +235,9 @@ $$
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">b)</div>
 <div class="assignment-part-content" markdown="1">
-(3 pts) What must the other eigenspace of <span class="math-inline">\\(S\\)</span> be? Give a basis for it and explain how you know. Which values are possible for its eigenvalue at this point?
+(5 pts) What must the other eigenspace of <span class="math-inline">\\(S\\)</span> be? Give a basis for it and explain how you know. Which values are possible for its eigenvalue at this point?
+
+For part c), suppose <span class="math-inline">\\(\operatorname{trace}(S)=12\\)</span>.
 
 </div>
 </div>
@@ -249,15 +245,7 @@ $$
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">c)</div>
 <div class="assignment-part-content" markdown="1">
-(5 pts) You now learn that <span class="math-inline">\\(\operatorname{trace}(S)=12\\)</span>. Find <span class="math-inline">\\(S\\)</span> in standard coordinates. Explain how its action on the two eigenspaces determines all nine entries.
-
-</div>
-</div>
-
-<div class="assignment-part" markdown="1">
-<div class="assignment-part-label">d)</div>
-<div class="assignment-part-content" markdown="1">
-(4 pts) On the plane <span class="math-inline">\\(H\\)</span>, the function <span class="math-inline">\\(f(\vec x)=\vec x^TS\vec x\\)</span> equals <span class="math-inline">\\(7\lVert\vec x\rVert^2\\)</span>. Is <span class="math-inline">\\(f\\)</span> convex on all of <span class="math-inline">\\(\mathbb R^3\\)</span>? Justify your answer by examining <span class="math-inline">\\(f\\)</span> along a specific line. What is the smallest real number <span class="math-inline">\\(c\\)</span> for which <span class="math-inline">\\(\vec x^T(S+cI)\vec x\\)</span> is convex?
+(6 pts) Find <span class="math-inline">\\(S\\)</span>.
 
 </div>
 </div>
