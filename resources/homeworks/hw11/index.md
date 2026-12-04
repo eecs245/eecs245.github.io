@@ -193,17 +193,17 @@ Record a **2- to 5-minute video** answering **one** of the prompts below. These 
 <ol class="assignment-list" markdown="1" data-item-count="3" start="1" style="list-style-type: decimal;">
 <li markdown="1" value="1">
 
-In Problem 3 of Homework 10, the eigenvalues of <span class="math-inline">\\(S\\)</span> were 1 and 3. Why does subtracting <span class="math-inline">\\(\vec x\\)</span> from <span class="math-inline">\\(S\vec x\\)</span> isolate the part of <span class="math-inline">\\(\vec x\\)</span> in the eigenspace for 3? If the eigenvalues had been 2 and 3, what would you subtract instead?
+Suppose applying a linear transformation twice always gives you back the vector you started with. What are its possible eigenvalues? Give a geometric example in <span class="math-inline">\\(\mathbb R^2\\)</span> that has both, and describe its two eigenspaces.
 
 </li>
 <li markdown="1" value="2">
 
-In Problem 7f, you used height in inches and height in centimeters to predict weight. With the slider at <span class="math-inline">\\(\lambda=0\\)</span>, pick any two points along the bottom of the valley. What do those points represent? Would the two models predict the same weight for a new person? Why does the valley have just one lowest point when <span class="math-inline">\\(\lambda&gt;0\\)</span>?
+Suppose you change one feature in a regression model from meters to centimeters. How could you change its weight to keep every prediction the same? Would the ridge penalty stay the same, too? What does this tell you about the units you use for ridge regression?
 
 </li>
 <li markdown="1" value="3">
 
-In the PageRank notebook, Page 1 linked only to itself and ended up with a score near 1. A classmate says, "That means almost every page links to Page 1." How would you explain the score by tracing what happens to a visitor over many clicks? How would occasional jumps to a random page change the story?
+Pick a problem from Homework 10 where you changed your approach partway through. What did you try first? What did you notice that made you switch? Use one specific step from your work to explain why your second approach helped.
 
 </li>
 </ol>
