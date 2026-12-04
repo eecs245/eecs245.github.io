@@ -30,6 +30,7 @@ days:
   - date: "2026-12-13"
     events:
       - name: HW 11
+        problems: ../resources/homeworks/hw11/
         type: hw
-        title: SVD and PCA
+        title: <b>SVD and PCA</b>
 ---
