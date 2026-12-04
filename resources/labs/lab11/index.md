@@ -256,9 +256,9 @@ Using the eigenvectors from part (b) as the columns of <span class="math-inline"
 
 <div class="math-display">
 $$
-V=\begin{bmatrix}1&1&0\\\\-1&1&0\\\\0&0&1\end{bmatrix},
+V=\begin{bmatrix}1&1&0\\-1&1&0\\0&0&1\end{bmatrix},
 \qquad
-\Lambda=\begin{bmatrix}1&0&0\\\\0&5&0\\\\0&0&5\end{bmatrix}.
+\Lambda=\begin{bmatrix}1&0&0\\0&5&0\\0&0&5\end{bmatrix}.
 $$
 </div>
 
@@ -270,7 +270,7 @@ All three columns of <span class="math-inline">\\(V\\)</span> are therefore orth
 
 <div class="math-display">
 $$
-Q=\begin{bmatrix}1/\sqrt{2}&1/\sqrt{2}&0\\\\-1/\sqrt{2}&1/\sqrt{2}&0\\\\0&0&1\end{bmatrix}.
+Q=\begin{bmatrix}1/\sqrt{2}&1/\sqrt{2}&0\\-1/\sqrt{2}&1/\sqrt{2}&0\\0&0&1\end{bmatrix}.
 $$
 </div>
 
@@ -279,9 +279,9 @@ $$
 <div class="math-display">
 $$
 Q\Lambda Q^T
-=\begin{bmatrix}1/\sqrt{2}&5/\sqrt{2}&0\\\\-1/\sqrt{2}&5/\sqrt{2}&0\\\\0&0&5\end{bmatrix}
-\begin{bmatrix}1/\sqrt{2}&-1/\sqrt{2}&0\\\\1/\sqrt{2}&1/\sqrt{2}&0\\\\0&0&1\end{bmatrix}
-=\begin{bmatrix}3&2&0\\\\2&3&0\\\\0&0&5\end{bmatrix}=A.
+=\begin{bmatrix}1/\sqrt{2}&5/\sqrt{2}&0\\-1/\sqrt{2}&5/\sqrt{2}&0\\0&0&5\end{bmatrix}
+\begin{bmatrix}1/\sqrt{2}&-1/\sqrt{2}&0\\1/\sqrt{2}&1/\sqrt{2}&0\\0&0&1\end{bmatrix}
+=\begin{bmatrix}3&2&0\\2&3&0\\0&0&5\end{bmatrix}=A.
 $$
 </div>
 
@@ -718,7 +718,7 @@ To turn this direction into a unit vector, divide by its length. The first and t
 
 <div class="math-display">
 $$
-\boxed{\vec v_2=\pm\frac{1}{\sqrt{2}}\begin{bmatrix}1\\\\0\\\\-1\end{bmatrix}}.
+\boxed{\vec v_2=\pm\frac{1}{\sqrt{2}}\begin{bmatrix}1\\0\\-1\end{bmatrix}}.
 $$
 </div>
 
@@ -738,7 +738,7 @@ Multiplying <span class="math-inline">\\(X\\)</span> by <span class="math-inline
 
 <div class="math-display">
 $$
-X\begin{bmatrix}1\\\\0\\\\1\end{bmatrix}=\begin{bmatrix}0\\\\5\end{bmatrix}.
+X\begin{bmatrix}1\\0\\1\end{bmatrix}=\begin{bmatrix}0\\5\end{bmatrix}.
 $$
 </div>
 
@@ -746,9 +746,9 @@ $$
 
 <div class="math-display">
 $$
-X\vec v_1=\frac{1}{\sqrt{2}}X\begin{bmatrix}1\\\\0\\\\1\end{bmatrix}
-=\frac{1}{\sqrt{2}}\begin{bmatrix}0\\\\5\end{bmatrix}
-=\frac{5}{\sqrt{2}}\underbrace{\begin{bmatrix}0\\\\1\end{bmatrix}}_{\vec u_1}.
+X\vec v_1=\frac{1}{\sqrt{2}}X\begin{bmatrix}1\\0\\1\end{bmatrix}
+=\frac{1}{\sqrt{2}}\begin{bmatrix}0\\5\end{bmatrix}
+=\frac{5}{\sqrt{2}}\underbrace{\begin{bmatrix}0\\1\end{bmatrix}}_{\vec u_1}.
 $$
 </div>
 
