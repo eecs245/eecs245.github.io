@@ -193,17 +193,17 @@ Record a **2- to 5-minute video** answering **one** of the prompts below. These 
 <ol class="assignment-list" markdown="1" data-item-count="3" start="1" style="list-style-type: decimal;">
 <li markdown="1" value="1">
 
-You and a classmate diagonalize the same matrix and get different matrices <span class="math-inline">\\(V\\)</span>. Describe two ways both answers could be correct. How could you check your classmate's <span class="math-inline">\\(V\\)</span> and <span class="math-inline">\\(\Lambda\\)</span> without computing <span class="math-inline">\\(V^{-1}\\)</span>?
+In Problem 3 of Homework 10, the eigenvalues of <span class="math-inline">\\(S\\)</span> were 1 and 3. Why does subtracting <span class="math-inline">\\(\vec x\\)</span> from <span class="math-inline">\\(S\vec x\\)</span> isolate the part of <span class="math-inline">\\(\vec x\\)</span> in the eigenspace for 3? If the eigenvalues had been 2 and 3, what would you subtract instead?
 
 </li>
 <li markdown="1" value="2">
 
-Suppose you accidentally include the same feature twice in a regression model. One fit puts weights 6 and 0 on the two copies. Another puts weights 3 and 3 on them. Why do they make the same predictions? Which fit would ridge regression prefer, and why?
+In Problem 7f, you used height in inches and height in centimeters to predict weight. With the slider at <span class="math-inline">\\(\lambda=0\\)</span>, pick any two points along the bottom of the valley. What do those points represent? Would the two models predict the same weight for a new person? Why does the valley have just one lowest point when <span class="math-inline">\\(\lambda&gt;0\\)</span>?
 
 </li>
 <li markdown="1" value="3">
 
-One webpage has ten incoming links. Another has only one. Could the page with one incoming link have a higher PageRank? Describe a network where you'd expect this to happen, and explain it in terms of a person clicking links.
+In the PageRank notebook, Page 1 linked only to itself and ended up with a score near 1. A classmate says, "That means almost every page links to Page 1." How would you explain the score by tracing what happens to a visitor over many clicks? How would occasional jumps to a random page change the story?
 
 </li>
 </ol>
@@ -236,15 +236,13 @@ Suppose <span class="math-inline">\\(S\\)</span> is a <span class="math-inline">
 <div class="assignment-part-content" markdown="1">
 (5 pts) Find an eigenvector of <span class="math-inline">\\(S\\)</span> corresponding to an eigenvalue other than 7. How does the Spectral Theorem in [Chapter 9.5](https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/) tell you where to look?
 
-For part c), suppose <span class="math-inline">\\(\operatorname{trace}(S)=12\\)</span>.
-
 </div>
 </div>
 
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">c)</div>
 <div class="assignment-part-content" markdown="1">
-(7 pts) Find <span class="math-inline">\\(S\\)</span>.
+(7 pts) Suppose <span class="math-inline">\\(\operatorname{trace}(S)=12\\)</span>. Find <span class="math-inline">\\(S\\)</span>.
 
 </div>
 </div>
@@ -255,7 +253,7 @@ For part c), suppose <span class="math-inline">\\(\operatorname{trace}(S)=12\\)<
 
 ## Problem 3: Rotations and Scaling (12 pts)
 
-Suppose multiplying a vector by <span class="math-inline">\\(S\\)</span> performs the following three steps, in order:
+Consider the linear transformation <span class="math-inline">\\(T\colon \mathbb{R}^2 \rightarrow \mathbb{R}^2\\)</span> that performs the following three steps, in order:
 
 <ol class="assignment-list" markdown="1" data-item-count="3" start="1" style="list-style-type: decimal;">
 <li markdown="1" value="1">
@@ -275,11 +273,13 @@ Rotate counterclockwise by <span class="math-inline">\\(30^\circ\\)</span>.
 </li>
 </ol>
 
+Let <span class="math-inline">\\(S\\)</span> be the matrix associated with <span class="math-inline">\\(T\\)</span>, so that <span class="math-inline">\\(T(\vec x)=S\vec x\\)</span> for every <span class="math-inline">\\(\vec x\in\mathbb R^2\\)</span>.
+
 <div class="assignment-parts" markdown="1">
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">a)</div>
 <div class="assignment-part-content" markdown="1">
-(5 pts) Find the <span class="math-inline">\\(2 \times 2\\)</span> matrix <span class="math-inline">\\(S\\)</span>.
+(4 pts) From the description of <span class="math-inline">\\(T\\)</span>, find both eigenvalues of <span class="math-inline">\\(S\\)</span> and a unit eigenvector corresponding to each. <em>Hint: Which vectors does the first rotation send to the coordinate axes?</em>
 
 </div>
 </div>
@@ -287,7 +287,7 @@ Rotate counterclockwise by <span class="math-inline">\\(30^\circ\\)</span>.
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">b)</div>
 <div class="assignment-part-content" markdown="1">
-(4 pts) Use the three steps above to find the eigenvalues of <span class="math-inline">\\(S\\)</span> and an eigenvector corresponding to each. You shouldn't need to compute a characteristic polynomial. <em>Hint: Which vectors does the first rotation send to the coordinate axes?</em>
+(5 pts) Use your answers to part a) and the Spectral Theorem in [Chapter 9.5](https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/) to find <span class="math-inline">\\(S\\)</span>.
 
 </div>
 </div>
@@ -295,7 +295,7 @@ Rotate counterclockwise by <span class="math-inline">\\(30^\circ\\)</span>.
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">c)</div>
 <div class="assignment-part-content" markdown="1">
-(3 pts) Compare the product you used in part a) with <span class="math-inline">\\(Q\Lambda Q^T\\)</span> in [Chapter 9.5](https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/). If we rotate **clockwise** in step 3 instead, is the resulting matrix still symmetric?
+(3 pts) Suppose we change step 3 to a clockwise rotation by <span class="math-inline">\\(30^\circ\\)</span>. Is the matrix associated with this new transformation symmetric?
 
 </div>
 </div>
