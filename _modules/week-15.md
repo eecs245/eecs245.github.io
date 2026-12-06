@@ -34,4 +34,8 @@ days:
         type: hw
         title: <b>Spectral Theorem, SVD, and PCA</b>
         title_suffix: '<strong style="color: red;">(no slip days!)</strong>'
+      - name: SUR
+        type: survey
+        title: <b><a href="https://docs.google.com/forms/d/e/1FAIpQLScIZeWmVyYl5hC9mE4zZq8rFYCIz-4xjveNw5l78krsn0P8Gg/viewform?usp=preview" target="_blank" rel="noopener noreferrer">End-of-Semester Survey</a> and <a href="https://umich.bluera.com/umich/" target="_blank" rel="noopener noreferrer">Official Evals</a></b>
+        note: If 80% of the class fills out <b>both</b>, we will add 1% of extra credit to everyone's final grade.
 ---

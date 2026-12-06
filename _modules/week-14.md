@@ -24,6 +24,7 @@ days:
       - name: LEC 24
         type: lecture
         title: Spectral Theorem and SVD
+        recording: https://leccap.engin.umich.edu/leccap/player/r/xpDIIt
         reading: https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/
         reading_text: Ch. 9.5
         reading2: https://notes.eecs245.org/singular-value-decomposition/computing-svd/
