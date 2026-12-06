@@ -162,7 +162,7 @@ mjx-container[jax="CHTML"][display="true"] {
 
 {: .yellow }
 <div markdown="1">
-Submit your Problem 1 video link separately. For Problems 2 through 6, write your solutions by hand on paper or on a tablet and submit one PDF. Include the requested notebook screenshots for Problems 5e and 6 in that PDF. Do not type your written answers in LaTeX, Google Docs, or other document creation software. Homeworks are due to Pensive by 11:59PM on the due date. See the [syllabus](https://eecs245.org/syllabus/#homeworks) for details on the slip day policy.
+Submit your Problem 1 video link separately. For Problems 2 through 6, write your solutions by hand on paper or on a tablet and submit one PDF. Include the requested notebook screenshots for Problems 5e and 6 in that PDF. Do not type your written answers in LaTeX, Google Docs, or other document creation software. Both submissions are due on Pensive by 11:59PM Ann Arbor Time on Sunday, December 13th. **No slip days are allowed on Homework 11.**
 
 Homework will be evaluated not only on the correctness of your answers, but on your ability to present your ideas clearly and logically. You should always explain and justify your conclusions, using sound reasoning. Your goal should be to convince the reader of your assertions. If a question does not require explanation, it will be explicitly stated.
 
@@ -173,20 +173,20 @@ Before proceeding, make sure you're familiar with the [collaboration policy](htt
 
 ## Problems
 
-- [Problem 1: Homework 10 Concept Video](#problem-1-homework-10-concept-video-10-pts)
-- [Problem 2: A Matrix with a Given Eigenspace](#problem-2-a-matrix-with-a-given-eigenspace-16-pts)
-- [Problem 3: Rotations and Scaling](#problem-3-rotations-and-scaling-12-pts)
-- [Problem 4: SVD Fundamentals](#problem-4-svd-fundamentals-20-pts)
-- [Problem 5: Frobenius Norm and Low-Rank Approximation](#problem-5-frobenius-norm-and-low-rank-approximation-24-pts)
-- [Problem 6: Principal Components Analysis](#problem-6-principal-components-analysis-18-pts)
+- [Problem 1: Homework 10 Concept Video](#problem-1-homework-10-concept-video-15-pts)
+- [Problem 2: A Matrix with a Given Eigenspace](#problem-2-a-matrix-with-a-given-eigenspace-15-pts)
+- [Problem 3: Rotations and Scaling](#problem-3-rotations-and-scaling-11-pts)
+- [Problem 4: SVD Fundamentals](#problem-4-svd-fundamentals-19-pts)
+- [Problem 5: Frobenius Norm and Low-Rank Approximation](#problem-5-frobenius-norm-and-low-rank-approximation-23-pts)
+- [Problem 6: Principal Components Analysis](#problem-6-principal-components-analysis-17-pts)
 
 ---
 
-Total Points: <span class="math-inline">\\(10 + 16 + 12 + 20 + 24 + 18 = 100\\)</span>
+Total Points: <span class="math-inline">\\(15 + 15 + 11 + 19 + 23 + 17 = 100\\)</span>
 
 ---
 
-## Problem 1: Homework 10 Concept Video (10 pts)
+## Problem 1: Homework 10 Concept Video (15 pts)
 
 Record a **2- to 5-minute video** answering **one** of the prompts below. These prompts are related to the ideas in [Homework 10](https://eecs245.org/resources/homeworks/hw10/).
 
@@ -218,7 +218,7 @@ Your submission time for Homework 11 is the latest of your two submission times:
 
 ---
 
-## Problem 2: A Matrix with a Given Eigenspace (16 pts)
+## Problem 2: A Matrix with a Given Eigenspace (15 pts)
 
 Suppose <span class="math-inline">\\(S\\)</span> is a <span class="math-inline">\\(3 \times 3\\)</span> **symmetric** matrix. The eigenspace of <span class="math-inline">\\(S\\)</span> corresponding to <span class="math-inline">\\(\lambda=7\\)</span> is the plane <span class="math-inline">\\(x+2y-2z=0\\)</span>.
 
@@ -242,7 +242,7 @@ Suppose <span class="math-inline">\\(S\\)</span> is a <span class="math-inline">
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">c)</div>
 <div class="assignment-part-content" markdown="1">
-(7 pts) Suppose <span class="math-inline">\\(\operatorname{trace}(S)=12\\)</span>. Find <span class="math-inline">\\(S\\)</span>.
+(6 pts) Suppose <span class="math-inline">\\(\operatorname{trace}(S)=12\\)</span>. Find <span class="math-inline">\\(S\\)</span>.
 
 </div>
 </div>
@@ -251,7 +251,7 @@ Suppose <span class="math-inline">\\(S\\)</span> is a <span class="math-inline">
 
 ---
 
-## Problem 3: Rotations and Scaling (12 pts)
+## Problem 3: Rotations and Scaling (11 pts)
 
 Consider the linear transformation <span class="math-inline">\\(T\colon \mathbb{R}^2 \rightarrow \mathbb{R}^2\\)</span> that performs the following three steps, in order:
 
@@ -287,7 +287,7 @@ Let <span class="math-inline">\\(S\\)</span> be the matrix associated with <span
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">b)</div>
 <div class="assignment-part-content" markdown="1">
-(5 pts) Use your answers to part (a) and the [Spectral Theorem](https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/) to find <span class="math-inline">\\(S\\)</span>.
+(4 pts) Use your answers to part (a) and the Spectral Theorem to find <span class="math-inline">\\(S\\)</span>.
 
 </div>
 </div>
@@ -304,7 +304,7 @@ Let <span class="math-inline">\\(S\\)</span> be the matrix associated with <span
 
 ---
 
-## Problem 4: SVD Fundamentals (20 pts)
+## Problem 4: SVD Fundamentals (19 pts)
 
 Before getting started, make sure to refer to [Chapter 10.1](https://notes.eecs245.org/singular-value-decomposition/computing-svd/). These problems aren't as computationally intensive as they look; think about ways to be efficient.
 
@@ -340,7 +340,7 @@ Give one choice of <span class="math-inline">\\(U\\)</span>, <span class="math-i
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">b)</div>
 <div class="assignment-part-content" markdown="1">
-(8 pts) Let <span class="math-inline">\\(X = \begin{bmatrix} 1 &amp; 0 \\\\ 0 &amp; 1 \\\\ 2 &amp; -1 \\\\ 2 &amp; 2 \end{bmatrix}\\)</span>.
+(7 pts) Let <span class="math-inline">\\(X = \begin{bmatrix} 1 &amp; 0 \\\\ 0 &amp; 1 \\\\ 2 &amp; -1 \\\\ 2 &amp; 2 \end{bmatrix}\\)</span>.
 
 <ol class="assignment-list" markdown="1" data-item-count="2" start="1" style="list-style-type: decimal;">
 <li markdown="1" value="1">
@@ -380,7 +380,7 @@ Now, compute the singular value decomposition for <span class="math-inline">\\(X
 
 ---
 
-## Problem 5: Frobenius Norm and Low-Rank Approximation (24 pts)
+## Problem 5: Frobenius Norm and Low-Rank Approximation (23 pts)
 
 As we first saw in [Chapter 3.2](https://notes.eecs245.org/vectors/norms/), the norm of a vector is a measure of its size. The "default" norm is the Euclidean, or <span class="math-inline">\\(L&#95;2\\)</span> norm, <span class="math-inline">\\(\lVert \vec v \rVert&#95;2 = \sqrt{v&#95;1^2 + v&#95;2^2 + \cdots + v&#95;n^2}\\)</span>.
 
@@ -472,7 +472,7 @@ Feel free to do the computations by hand or using `numpy`. If you use `numpy`, m
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">e)</div>
 <div class="assignment-part-content" markdown="1">
-(7 pts) Open the **supplemental Jupyter Notebook** we've created for Homework 11, which can either be found [here](https://github.com/eecs245/fa26-code/blob/main/homeworks/hw11/hw11.ipynb) in the course GitHub repository, or [here](https://datahub.eecs245.org/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Feecs245%2Ffa26-code&urlpath=tree%2Ffa26-code%2Fhomeworks%2Fhw11%2Fhw11.ipynb&branch=main) on DataHub.
+(6 pts) Open the **supplemental Jupyter Notebook** we've created for Homework 11, which can either be found [here](https://github.com/eecs245/fa26-code/blob/main/homeworks/hw11/hw11.ipynb) in the course GitHub repository, or [here](https://datahub.eecs245.org/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Feecs245%2Ffa26-code&urlpath=tree%2Ffa26-code%2Fhomeworks%2Fhw11%2Fhw11.ipynb&branch=main) on DataHub.
 
 There, you're asked to implement the rank-<span class="math-inline">\\(k\\)</span> approximation of an image of your choosing, similar to the [Image Compression example in Chapter 10.2](https://notes.eecs245.org/singular-value-decomposition/low-rank-approximation/#example-image-compression).
 
@@ -485,26 +485,13 @@ More instructions are provided in the notebook. This problem is **not autograded
 
 ---
 
-## Problem 6: Principal Components Analysis (18 pts)
+## Problem 6: Principal Components Analysis (17 pts)
 
 **Make sure you've completed Problem 5 before attempting this problem.**
 
 This problem involves a practical exploration of principal components analysis (PCA), perhaps the most interesting application of the singular value decomposition.
 
-There are two ways to access the supplemental Jupyter Notebook:
-
-<ul class="assignment-list" markdown="1" data-item-count="2">
-<li markdown="1">
-
-**Option 1**: Set up a Jupyter Notebook environment locally, use `git` to clone our [course repository](https://github.com/eecs245/fa26-code/tree/main), and open `homeworks/hw11/hw11.ipynb`. For instructions on how to do this, see the [Tech Support](https://eecs245.org/env-setup/#option-1-local-setup) page of the course website.
-
-</li>
-<li markdown="1">
-
-**Option 2**: Click [here](https://datahub.eecs245.org/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Feecs245%2Ffa26-code&urlpath=tree%2Ffa26-code%2Fhomeworks%2Fhw11%2Fhw11.ipynb&branch=main) to open `hw11.ipynb` on DataHub. Before doing so, read the instructions on the [Tech Support](https://eecs245.org/env-setup/#option-2-using-the-eecs-245-datahub) page on how to use the DataHub.
-
-</li>
-</ul>
+Open the **supplemental Jupyter Notebook** we've created for Homework 11, which can either be found [here](https://github.com/eecs245/fa26-code/blob/main/homeworks/hw11/hw11.ipynb) in the course GitHub repository, or [here](https://datahub.eecs245.org/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Feecs245%2Ffa26-code&urlpath=tree%2Ffa26-code%2Fhomeworks%2Fhw11%2Fhw11.ipynb&branch=main) on DataHub.
 
 **This problem is NOT autograded**. Instead, complete the five tasks mentioned in Problem 6 of the notebook, and include screenshots of all of your code and outputs here, along with your written answers to Tasks 3 and 5.
 
