@@ -234,7 +234,7 @@ Suppose <span class="math-inline">\\(S\\)</span> is a <span class="math-inline">
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">b)</div>
 <div class="assignment-part-content" markdown="1">
-(5 pts) Find an eigenvector of <span class="math-inline">\\(S\\)</span> corresponding to an eigenvalue other than 7. How does the Spectral Theorem in [Chapter 9.5](https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/) tell you where to look?
+(5 pts) Find an eigenvector of <span class="math-inline">\\(S\\)</span> corresponding to an eigenvalue other than 7. <em>Hint: How does the Spectral Theorem in <a href="https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/">Chapter 9.5</a> help?</em>
 
 </div>
 </div>
@@ -279,7 +279,7 @@ Let <span class="math-inline">\\(S\\)</span> be the matrix associated with <span
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">a)</div>
 <div class="assignment-part-content" markdown="1">
-(4 pts) From the description of <span class="math-inline">\\(T\\)</span>, find both eigenvalues of <span class="math-inline">\\(S\\)</span> and a unit eigenvector corresponding to each. <em>Hint: Which vectors does the first rotation send to the coordinate axes?</em>
+(4 pts) Without explicitly finding <span class="math-inline">\\(S\\)</span>, find its two eigenvalues and a unit eigenvector corresponding to each eigenvalue. Explain your reasoning geometrically.
 
 </div>
 </div>
@@ -287,7 +287,7 @@ Let <span class="math-inline">\\(S\\)</span> be the matrix associated with <span
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">b)</div>
 <div class="assignment-part-content" markdown="1">
-(5 pts) Use your answers to part a) and the Spectral Theorem in [Chapter 9.5](https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/) to find <span class="math-inline">\\(S\\)</span>.
+(5 pts) Use your answers to part (a) and the [Spectral Theorem](https://notes.eecs245.org/eigenvalues-and-eigenvectors/symmetric-matrices-spectral-theorem/) to find <span class="math-inline">\\(S\\)</span>.
 
 </div>
 </div>
@@ -295,7 +295,7 @@ Let <span class="math-inline">\\(S\\)</span> be the matrix associated with <span
 <div class="assignment-part" markdown="1">
 <div class="assignment-part-label">c)</div>
 <div class="assignment-part-content" markdown="1">
-(3 pts) Suppose we change step 3 to a clockwise rotation by <span class="math-inline">\\(30^\circ\\)</span>. Is the matrix associated with this new transformation symmetric?
+(3 pts) Suppose we change step 3 to a clockwise rotation by <span class="math-inline">\\(30^\circ\\)</span> (i.e., steps 1 and 3 are identical). Is the matrix associated with this new transformation symmetric?
 
 </div>
 </div>
