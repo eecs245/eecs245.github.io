@@ -32,5 +32,6 @@ days:
       - name: HW 11
         problems: ../resources/homeworks/hw11/
         type: hw
-        title: <b>SVD and PCA</b>
+        title: <b>Spectral Theorem, SVD, and PCA</b>
+        title_suffix: '<strong style="color: red;">(no slip days!)</strong>'
 ---

@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Homework 11: SVD and PCA"
-description: "Homework 11: SVD and PCA problems."
+title: "Homework 11: Spectral Theorem, SVD, and PCA"
+description: "Homework 11: Spectral Theorem, SVD, and PCA problems."
 nav_exclude: true
 hide_footer_hr: true
 ---
@@ -152,9 +152,9 @@ mjx-container[jax="CHTML"][display="true"] {
 }
 </style>
 
-# Homework 11: SVD and PCA
+# Homework 11: Spectral Theorem, SVD, and PCA
 
-**due** Sunday, December 13th, 2026 at 11:59PM Ann Arbor Time
+**due** Sunday, December 13th, 2026 at 11:59PM Ann Arbor Time <span style="color: red;">(no slip days allowed!)</span>
 
 <div class="assignment-actions">
 <a class="btn btn-info assignment-pdf-button" href="/resources/homeworks/hw11/hw11.pdf" target="_blank">View as PDF ✏️</a>
@@ -162,7 +162,7 @@ mjx-container[jax="CHTML"][display="true"] {
 
 {: .yellow }
 <div markdown="1">
-Submit your Problem 1 video link separately. For Problems 2 through 6, write your solutions by hand on paper or on a tablet and submit one PDF. Include the requested notebook screenshots for Problems 5e and 6 in that PDF. Do not type your written answers in LaTeX, Google Docs, or other document creation software. Both submissions are due on Pensive by 11:59PM Ann Arbor Time on Sunday, December 13th. **No slip days are allowed on Homework 11.**
+Except for the video link in Problem 1, write your solutions to the following problems either by writing them on a piece of paper or on a tablet and scanning your answers as a PDF. Note that you are not allowed to use LaTeX, Google Docs, or any other digital document creation software to type your answers. Homeworks are due to Pensive by 11:59PM on the due date. See the [syllabus](https://eecs245.org/syllabus/#homeworks) for details on the slip day policy.
 
 Homework will be evaluated not only on the correctness of your answers, but on your ability to present your ideas clearly and logically. You should always explain and justify your conclusions, using sound reasoning. Your goal should be to convince the reader of your assertions. If a question does not require explanation, it will be explicitly stated.
 
@@ -203,7 +203,7 @@ Suppose you change one feature in a regression model from meters to centimeters.
 </li>
 <li markdown="1" value="3">
 
-Pick a problem from Homework 10 where you changed your approach partway through. What did you try first? What did you notice that made you switch? Use one specific step from your work to explain why your second approach helped.
+Suppose the only eigenvalue of a <span class="math-inline">\\(2 \times 2\\)</span> matrix is 1. A friend concludes that the matrix must leave every vector unchanged. Give an example where your friend is right and one where they are wrong. How can you tell the two cases apart by looking at the eigenspace?
 
 </li>
 </ol>
