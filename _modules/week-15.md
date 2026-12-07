@@ -13,6 +13,7 @@ days:
         reading2_text: Ch. 10.3
         reading3: https://notes.eecs245.org/singular-value-decomposition/principal-components-analysis/
         reading3_text: Ch. 10.4
+        live_notes: https://share.goodnotes.com/s/sHyOe3PFT7LkHSjB8hIlUB
   - date: "2026-12-09"
     events:
       - name: LAB 12
