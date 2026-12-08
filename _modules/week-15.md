@@ -7,6 +7,7 @@ days:
       - name: LEC 25
         type: lecture
         title: SVD and PCA
+        recording: https://leccap.engin.umich.edu/leccap/player/r/Esm48j
         reading: https://notes.eecs245.org/singular-value-decomposition/low-rank-approximation/
         reading_text: Ch. 10.2
         reading2: https://notes.eecs245.org/singular-value-decomposition/best-direction/
