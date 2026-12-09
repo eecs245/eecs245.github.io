@@ -38,4 +38,5 @@ days:
         type: hw
         title: <b>Diagonalization</b>
         problems: ../resources/homeworks/hw10/
+        solutions: true
 ---
