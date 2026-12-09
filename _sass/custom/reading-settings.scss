@@ -61,7 +61,7 @@ html[data-reading-appearance="dark"] .main-content span[style="color: red;"] {
   color: var(--reading-muted);
 
   &:hover,
-  > span:first-child {
+  > svg:first-child {
     color: var(--reading-accent);
   }
 

@@ -10,7 +10,7 @@ if(document.body.classList.contains('embedded')){
  if(pageFind){
   const hint=document.createElement('p');hint.className='page-find-hint';
   const platform=navigator.userAgentData?.platform||navigator.platform||navigator.userAgent;
-  hint.textContent=`Press ${/Mac/i.test(platform)?'⌘F':'Ctrl+F'} again to find on this page. Esc closes Smart Search.`;
+  hint.textContent=`Press ${/Mac/i.test(platform)?'⌘F':'Ctrl+F'} to find on this page. Esc closes Smart Search.`;
   document.querySelector('#search-form').after(hint);
  }
 
@@ -28,7 +28,22 @@ if(document.body.classList.contains('embedded')){
   root.dataset.readingAppearance = appearance;
  });
  parent.postMessage({type:'eecs245-search-font-request'},location.origin);
- document.addEventListener('keydown',event=>{if(event.key==='Escape'){event.preventDefault();parent.postMessage({type:'eecs245-search-close'},location.origin);}if((event.metaKey||event.ctrlKey)&&event.key.toLowerCase()==='f'){if(event.repeat){event.preventDefault();return;}if(pageFind){parent.postMessage({type:'eecs245-search-page-find'},location.origin);return;}event.preventDefault();input.focus();}});
+ document.addEventListener('keydown', event => {
+   if (event.key === 'Escape') {
+     event.preventDefault();
+     parent.postMessage({type: 'eecs245-search-close'}, location.origin);
+     return;
+   }
+   if (!(event.metaKey || event.ctrlKey) || event.altKey || event.shiftKey) return;
+   const key = event.key.toLowerCase();
+   if (key === 'f' && pageFind) {
+     if (event.repeat) event.preventDefault();
+     else parent.postMessage({type: 'eecs245-search-page-find'}, location.origin);
+   } else if (key === 'k') {
+     event.preventDefault();
+     input.focus();
+   }
+ });
 }
 
 let allResults=[],completedResults=null,timer,requestId=0,semanticReady=false,semanticFailed=false;

@@ -2,8 +2,8 @@
  const trigger=document.querySelector('.smart-search-trigger');if(!trigger)return;
  const platform=navigator.userAgentData?.platform || navigator.platform || navigator.userAgent;
  const modifier=/Mac/i.test(platform)?'⌘':'Ctrl';
- const shortcut=trigger.querySelector('kbd');if(shortcut)shortcut.textContent=modifier+' F';
- trigger.setAttribute('aria-keyshortcuts',modifier==='⌘'?'Meta+F':'Control+F');
+ const shortcut=trigger.querySelector('kbd');if(shortcut)shortcut.textContent=modifier+' K';
+ trigger.setAttribute('aria-keyshortcuts',modifier==='⌘'?'Meta+K':'Control+K');
  const header=document.querySelector('#main-header');const mobileHeader=document.querySelector('.site-header');const menu=document.querySelector('#menu-button');
  const mobile=window.matchMedia('(max-width:799px)');
  function placeTrigger(){if(mobile.matches&&mobileHeader&&menu)mobileHeader.insertBefore(trigger,menu);else header?.prepend(trigger);}
@@ -42,6 +42,16 @@
  frame.addEventListener('load',focusSearch);
  modal.addEventListener('click',event=>{if(event.target===modal){const r=modal.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dismiss();}});
  modal.addEventListener('close',()=>{document.body.classList.remove('smart-search-open');returnFocus?.focus();});
- document.addEventListener('keydown',event=>{if((event.metaKey||event.ctrlKey)&&event.key.toLowerCase()==='f'){if(event.repeat){event.preventDefault();return;}if(pageFind&&modal.open){dismiss();return;}event.preventDefault();open();}});
+ document.addEventListener('keydown', event => {
+   if (!(event.metaKey || event.ctrlKey) || event.altKey || event.shiftKey) return;
+   const key = event.key.toLowerCase();
+   if (key === 'f' && pageFind && modal.open) {
+     if (event.repeat) event.preventDefault();
+     else dismiss();
+   } else if (key === 'k') {
+     event.preventDefault();
+     if (!event.repeat) open();
+   }
+ });
  window.addEventListener('message',event=>{if(event.origin!==location.origin||event.source!==frame.contentWindow)return;if(event.data?.type==='eecs245-search-close'||(pageFind&&event.data?.type==='eecs245-search-page-find'))dismiss();if(event.data?.type==='eecs245-search-focus-parent')open();if(event.data?.type==='eecs245-search-font-request')syncReadingSettings();});
 })();

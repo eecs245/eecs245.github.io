@@ -10,13 +10,13 @@ for(const adapter of adapters){
  test('shortcut labels follow platform for '+adapter.pathname,async()=>{
   const code=await readFile(adapter,'utf8');
   for(const [navigator,label,key] of [
-   [{userAgentData:{platform:'macOS'},platform:'Win32'},'⌘ F','Meta+F'],
-   [{platform:'MacIntel'},'⌘ F','Meta+F'],
-   [{userAgentData:{platform:'Windows'},platform:'MacIntel'},'Ctrl F','Control+F'],
-   [{platform:'Win32'},'Ctrl F','Control+F'],
-   [{platform:'Linux x86_64'},'Ctrl F','Control+F']
+   [{userAgentData:{platform:'macOS'},platform:'Win32'},'⌘ K','Meta+K'],
+   [{platform:'MacIntel'},'⌘ K','Meta+K'],
+   [{userAgentData:{platform:'Windows'},platform:'MacIntel'},'Ctrl K','Control+K'],
+   [{platform:'Win32'},'Ctrl K','Control+K'],
+   [{platform:'Linux x86_64'},'Ctrl K','Control+K']
   ]){
-   const {document,window}=parseHTML('<html><body><div id="main-header"><button class="smart-search-trigger" data-search-url="https://rampure.org/course-search/v1/"><kbd>Ctrl F</kbd></button></div></body></html>');
+   const {document,window}=parseHTML('<html><body><div id="main-header"><button class="smart-search-trigger" data-search-url="https://rampure.org/course-search/v1/"><kbd>Ctrl K</kbd></button></div></body></html>');
    window.matchMedia=()=>({matches:false,addEventListener(){}});
    vm.runInNewContext(code,{document,window,navigator,location:{href:'https://math124.org',origin:'https://math124.org'},URL,MutationObserver:class{observe(){}},getComputedStyle:()=>({fontFamily:'sans-serif'})});
    const trigger=document.querySelector('.smart-search-trigger');
@@ -26,7 +26,7 @@ for(const adapter of adapters){
  });
 }
 
-test('page-find is opt-in and the second shortcut preserves native Find',async()=>{
+test('Smart Search uses K and native Find uses F',async()=>{
  const code=await readFile(adapters[0],'utf8');
  for(const enabled of [false,true]){
   const {document,window}=parseHTML(`<html><body><div id="main-header"><button class="smart-search-trigger" data-page-find="${enabled}" data-search-url="https://rampure.org/course-search/v1/?embedded=1"><kbd></kbd></button></div></body></html>`);
@@ -34,11 +34,14 @@ test('page-find is opt-in and the second shortcut preserves native Find',async()
   vm.runInNewContext(code,{document,window,navigator:{platform:'MacIntel'},location:{href:'https://math124.org',origin:'https://math124.org'},URL,MutationObserver:class{observe(){}},getComputedStyle:()=>({fontFamily:'sans-serif'})});
   const modal=document.querySelector('dialog'),frame=document.querySelector('iframe');
   modal.showModal=()=>{modal.open=true;};modal.close=()=>{modal.open=false;modal.dispatchEvent(new window.Event('close'));};
-  const key=(props={})=>{const e=new window.Event('keydown',{cancelable:true});Object.assign(e,{key:'f',metaKey:true,...props});document.dispatchEvent(e);return e;};
+  const key=(props={})=>{const e=new window.Event('keydown',{cancelable:true});Object.assign(e,{key:'k',metaKey:true,...props});document.dispatchEvent(e);return e;};
+  assert.equal(key({key:'f'}).defaultPrevented,false);assert.ok(!modal.open);
+  assert.equal(key({shiftKey:true}).defaultPrevented,false);assert.ok(!modal.open);
   assert.equal(key().defaultPrevented,true);assert.equal(modal.open,true);
   assert.equal(new URL(frame.src).searchParams.get('page-find'),enabled?'1':null);
   assert.equal(key({repeat:true}).defaultPrevented,true);assert.equal(modal.open,true);
-  assert.equal(key().defaultPrevented,!enabled);assert.equal(modal.open,!enabled);
+  assert.equal(key().defaultPrevented,true);assert.equal(modal.open,true);
+  assert.equal(key({key:'f'}).defaultPrevented,false);assert.equal(modal.open,!enabled);
   document.querySelector('.smart-search-trigger').click();assert.equal(modal.open,true);
   const message=(origin,source)=>{const e=new window.Event('message');Object.assign(e,{origin,source,data:{type:'eecs245-search-page-find'}});window.dispatchEvent(e);};
   message('https://untrusted.example',frame.contentWindow);assert.equal(modal.open,true);
