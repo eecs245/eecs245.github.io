@@ -26,6 +26,7 @@ days:
       - name: LEC 26
         type: lecture
         title: PCA, Continued
+        recording: https://leccap.engin.umich.edu/leccap/player/r/FTtBMR
         reading: https://notes.eecs245.org/singular-value-decomposition/principal-components-analysis/
         reading_text: Ch. 10.4
         reading2: https://notes.eecs245.org/singular-value-decomposition/conclusion/
