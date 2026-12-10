@@ -20,6 +20,7 @@ days:
       - name: LAB 12
         type: lab
         title: SVD and PCA
+        problems: ../resources/labs/lab12/
   - date: "2026-12-10"
     events:
       - name: LEC 26
