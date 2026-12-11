@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "builtAt": "2026-12-01T02:58:09.825961+00:00",
+    "builtAt": "2026-12-11T02:03:03.296889+00:00",
     "releaseMetadata": "first addition in committed public repository history",
     "commits": {
-      "notes": "5656c1181b04a272156a90ddd9ea74ec6c9c80c0",
-      "website": "b7821612989fc5afeff897f3666c7171fff61028",
-      "exams": "ef80973d628133d529f555d0ddca367eb090340c"
+      "notes": "a56337938c83d6e7bcc1eb07c147550335680263",
+      "website": "5aceb4f8f37afc84999e4d04f2f553eb04a18bd2",
+      "exams": "7d37a9f008a03795c855dc02493961d2b65634f6"
     },
-    "documents": 164,
-    "records": 8325,
-    "ocrPages": 427,
+    "documents": 170,
+    "records": 8485,
+    "ocrPages": 491,
     "recordings": {
-      "published": 22,
+      "published": 26,
       "available": 22,
       "recordings": [
         {
@@ -336,22 +336,66 @@
           "lectureDate": "2026-11-24",
           "releaseAt": "2026-11-24T12:54:21-05:00",
           "schedulePath": "_modules/week-13.md",
-          "scheduleSha256": "b6f3bd39bedc8a740a73649613ff35f1ae3db5c1c98f1163def2db6248512bbe",
+          "scheduleSha256": "e78cbd8004006bf7e4670582e95dd7bfc541103dadfc4a76e8f1199cac54cdfc",
           "status": "available",
           "reason": "",
           "cues": 1451,
           "passages": 252,
           "firstCaptionAt": 1.04,
           "lastCaptionAt": 5096.91
+        },
+        {
+          "recordingId": "pTkxfI",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/pTkxfI",
+          "title": "Lecture 23 \u00b7 Diagonalization",
+          "lectureDate": "2026-12-01",
+          "releaseAt": "2026-12-01T12:53:11-05:00",
+          "schedulePath": "_modules/week-14.md",
+          "scheduleSha256": "2e0c5fdd7e0f309f8bf490f4e4595e0807baf85fd9dbe84753b27b12b80e55f8",
+          "status": "missing",
+          "reason": "Caption export not cached"
+        },
+        {
+          "recordingId": "xpDIIt",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/xpDIIt",
+          "title": "Lecture 24 \u00b7 Spectral Theorem and SVD",
+          "lectureDate": "2026-12-03",
+          "releaseAt": "2026-12-03T13:16:30-05:00",
+          "schedulePath": "_modules/week-14.md",
+          "scheduleSha256": "2e0c5fdd7e0f309f8bf490f4e4595e0807baf85fd9dbe84753b27b12b80e55f8",
+          "status": "missing",
+          "reason": "Caption export not cached"
+        },
+        {
+          "recordingId": "Esm48j",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/Esm48j",
+          "title": "Lecture 25 \u00b7 SVD and PCA",
+          "lectureDate": "2026-12-08",
+          "releaseAt": "2026-12-08T13:01:18-05:00",
+          "schedulePath": "_modules/week-15.md",
+          "scheduleSha256": "58e1042749f79f445e82446c5cc158dd6187c88177d49d485dca14d9c448d471",
+          "status": "missing",
+          "reason": "Caption export not cached"
+        },
+        {
+          "recordingId": "FTtBMR",
+          "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/FTtBMR",
+          "title": "Lecture 26 \u00b7 PCA, Continued",
+          "lectureDate": "2026-12-10",
+          "releaseAt": "2026-12-10T16:36:41-05:00",
+          "schedulePath": "_modules/week-15.md",
+          "scheduleSha256": "58e1042749f79f445e82446c5cc158dd6187c88177d49d485dca14d9c448d471",
+          "status": "missing",
+          "reason": "Caption export not cached"
         }
       ]
     },
     "categories": {
-      "Notes": 1391,
-      "Lecture PDFs": 376,
+      "Notes": 1393,
+      "Lecture PDFs": 418,
       "Lecture recordings": 5306,
-      "Homeworks": 385,
-      "Labs": 238,
+      "Homeworks": 452,
+      "Labs": 287,
       "Past exams": 587,
       "Other videos": 42
     },
@@ -361,7 +405,7 @@
     {
       "repo": "notes",
       "path": "01_introduction_to_supervised_learning/01-what-is-machine-learning.ipynb",
-      "sha256": "b45ea3944e46eee501107ee3c344f16a448cb00fd3e0f5df308f84c9851a9961",
+      "sha256": "f94c993a024c1672b635af33f658664de0424cf8de4c5d7bf31d3eb8b51ee07e",
       "releaseAt": "2026-01-05T00:58:10-05:00"
     },
     {
@@ -451,7 +495,7 @@
     {
       "repo": "notes",
       "path": "04_linear_independence/03-vector-spaces-basis-dimension.ipynb",
-      "sha256": "ddaa6712cd145d2205d99746523256b135adfab2800a2995266ba17262481c0b",
+      "sha256": "ff36d91055cefb5710f03aef7caa778ef279c2bf65ef54d6374b6bd2f7d6b630",
       "releaseAt": "2026-01-05T00:58:10-05:00"
     },
     {
@@ -475,7 +519,7 @@
     {
       "repo": "notes",
       "path": "05_matrices/03-rank-and-column-space.ipynb",
-      "sha256": "ad525300ab16a2cc1fd131ba50d549d1d8e9fa0f23cc0c0526b5eceb4027f37e",
+      "sha256": "5a613605db921918a2a679b9970270bf8fce5ca96f1d9eedbb60f5591d50c8d3",
       "releaseAt": "2026-01-05T00:58:10-05:00"
     },
     {
@@ -493,7 +537,7 @@
     {
       "repo": "notes",
       "path": "06_linear_transformations_and_projections/02-inverses.ipynb",
-      "sha256": "8aa8e089e3bfba8a4e0a0fc1a2c1718f8d7ab828c107d41af7448f5ef1eff9ab",
+      "sha256": "b3d252a111d5ad2ad7b395c42d2abf3ca9f5d243dcac66167da54957a0021daa",
       "releaseAt": "2026-01-05T00:58:10-05:00"
     },
     {
@@ -511,7 +555,7 @@
     {
       "repo": "notes",
       "path": "06_linear_transformations_and_projections/05-gram-schmidt-process.ipynb",
-      "sha256": "ce1b8c66c023984809470f32716fdb19af17cdbb9ea83d8e126c2d0052ad4e03",
+      "sha256": "012772fbc8b2d6e9445eb38906e0beafbcbc77229d38a4e3cfb0e25ad393ab1e",
       "releaseAt": "2026-03-14T15:59:45-04:00"
     },
     {
@@ -577,7 +621,7 @@
     {
       "repo": "notes",
       "path": "09_eigenvalues_and_eigenvectors/04-multiplicities-diagonalization.ipynb",
-      "sha256": "9cc1dd1788ccbd3e88473ec701a0abd322d1171d013f29abd8117c839549bbba",
+      "sha256": "bb4849a074f8d625a62750a1e75dcccd8c02c89918a71fa0a3c50d35326febf6",
       "releaseAt": "2026-01-05T00:58:10-05:00"
     },
     {
@@ -595,25 +639,25 @@
     {
       "repo": "notes",
       "path": "10_singular_value_decomposition/01-computing-svd.ipynb",
-      "sha256": "b8296982e0a7c6acac961ca8ede2c3c84aaf22ee6b64f495c93b0e919021cd66",
+      "sha256": "76d1384171af6ffb0ae08e0d9b17861f9f7c438bde4e83bc27ddbbfce69cab11",
       "releaseAt": "2026-01-05T00:58:10-05:00"
     },
     {
       "repo": "notes",
       "path": "10_singular_value_decomposition/02-low-rank-approximation.ipynb",
-      "sha256": "10051621ffa654621fc232586ffea51db24d992b8664242b6949e23ae533c1dd",
+      "sha256": "48aece03deddacbf464ad8b7a01825b9fb0cbf9584344d2474bf97b47f3fe21e",
       "releaseAt": "2026-01-05T00:58:10-05:00"
     },
     {
       "repo": "notes",
       "path": "10_singular_value_decomposition/03-best-direction.ipynb",
-      "sha256": "5fbecaf65f67e1698168b6b0759cfe95e5b8b7f347ad06727557572923acf89a",
+      "sha256": "b7a78869e22c325f0b31ced2cd4b4ab0ab6b9fa3b71727a9c48974b616c2bf3d",
       "releaseAt": "2026-01-05T00:58:10-05:00"
     },
     {
       "repo": "notes",
       "path": "10_singular_value_decomposition/04-principal-components-analysis.ipynb",
-      "sha256": "35d01c716772d4af124741d17d6342d50fe28af2ee9969648ef81ee8021449bb",
+      "sha256": "eba2567fd8890aac759f12bacb351f8e3a9dc6b656acc78585de37a56930d22d",
       "releaseAt": "2026-01-05T00:58:10-05:00"
     },
     {
@@ -625,7 +669,7 @@
     {
       "repo": "notes",
       "path": "00_math_foundations/01-summation.ipynb",
-      "sha256": "2fd3c0b56efbfb1711e5919cea99e463dd73ab0c404eff8402e8cfe8362224b3",
+      "sha256": "ea509d512a3d186e8eee082db3903a8e8c18bfa775d9ef970efccbdd9e8247a3",
       "releaseAt": "2026-01-05T21:55:02-05:00"
     },
     {
@@ -691,14 +735,20 @@
     {
       "repo": "website",
       "path": "resources/homeworks/hw09/index.md",
-      "sha256": "6b948a66b773e1b65c15fbf1c5c69bfd7724177562d5198d49b4f6c0e8e651c0",
+      "sha256": "4f5aea6c7f11d44e69937d55f8359a3439f9ab4d8e94cc51d4a5f6a6cf5fba0a",
       "releaseAt": "2026-06-09T21:24:39-04:00"
     },
     {
       "repo": "website",
       "path": "resources/homeworks/hw10/index.md",
-      "sha256": "39d83c5a88844e394a04f362fc5ab0e07f13a5a78d92cb9fe8e2152e7515befa",
+      "sha256": "0bac9a855a13c7d18ad1b2e9b8077f4f961500680edf91b595728fafa5cb39bf",
       "releaseAt": "2026-06-14T16:36:18-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/homeworks/hw11/index.md",
+      "sha256": "f449e137c8806443245b66b71bcdde82c930cf4182db9d4351dec1f55f412aa4",
+      "releaseAt": "2026-04-13T23:45:10-04:00"
     },
     {
       "repo": "website",
@@ -758,6 +808,18 @@
       "repo": "website",
       "path": "resources/labs/lab10/index.md",
       "sha256": "189e143186665818dd8213ce2be2eba35e0d344667ce457d18ddc0c1419bb612",
+      "releaseAt": "2026-06-14T16:36:18-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/labs/lab11/index.md",
+      "sha256": "83ef4cd9857553ab29782191c13c812e9caff77b3c7a7f54db03d879bd7e3e73",
+      "releaseAt": "2026-06-14T16:36:18-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/labs/lab12/index.md",
+      "sha256": "45296df6b9badc3cf2c67d88852ff215549b8c3e7f8ec9ab1d6e70233bdc072d",
       "releaseAt": "2026-06-14T16:36:18-04:00"
     },
     {
@@ -2105,6 +2167,24 @@
       "releaseAt": "2026-04-08T13:25:47-04:00"
     },
     {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec23-filled.pdf",
+      "sha256": "8166f0a4a10f3c104e2aee9e0232425d8e69bcfde7e5ced982e29a9d4346295d",
+      "releaseAt": "2026-04-13T14:09:39-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec24-filled.pdf",
+      "sha256": "836ee3b978a449dcd889a34645e77c276671accee38ddd13067ffa3243f04a6a",
+      "releaseAt": "2026-04-15T13:45:49-04:00"
+    },
+    {
+      "repo": "website",
+      "path": "resources/lecture-pdfs/lec25-filled.pdf",
+      "sha256": "b27c78933a348f2b55d208e4d15ded67991c2885780e3ab6e035b4f23b03bd5a",
+      "releaseAt": "2026-04-20T13:25:29-04:00"
+    },
+    {
       "status": "available",
       "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/2iFFo0",
       "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/captions/i5bxzrl4yfn5ax843mh/534667",
@@ -2365,7 +2445,7 @@
       "sha256": "067c2cd24f3ed0cfacac4ff2e20d1f177b2c4a4d97e4268c0d14edb1e171754a",
       "path": "tools/course-search/scripts/caption-cache/hU6gi2.vtt",
       "schedulePath": "_modules/week-13.md",
-      "scheduleSha256": "b6f3bd39bedc8a740a73649613ff35f1ae3db5c1c98f1163def2db6248512bbe",
+      "scheduleSha256": "e78cbd8004006bf7e4670582e95dd7bfc541103dadfc4a76e8f1199cac54cdfc",
       "releaseAt": "2026-11-24T12:54:21-05:00"
     },
     {
