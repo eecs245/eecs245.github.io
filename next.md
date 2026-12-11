@@ -57,7 +57,7 @@ EECS 245, Winter 2027 at the University of Michigan
 {: .fs-6 .fw-300 .mb-2 }
 
 **Instructor**: <a href="https://rampure.org">Suraj Rampure</a>, rampure@umich.edu<br>
-**Lectures**: TuTh 12-1:30PM, 2365 Leinweber (LCSIB)<br>
+**Lectures**: TuTh 12-1:30PM, 2365 Leinweber<br>
 **Labs**: Wednesdays at <a href="https://crapuler.com/course/WN27/EECS/245">various times</a>
 
 {: .blue }
