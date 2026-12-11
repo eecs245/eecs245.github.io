@@ -1,0 +1,4654 @@
+WEBVTT
+
+00:00:02.780 --> 00:00:04.880
+All right. 1030, so we'll get started for
+
+00:00:04.880 --> 00:00:06.380
+the last time this semester.
+
+00:00:06.380 --> 00:00:09.040
+Good to see everyone again.
+
+00:00:09.040 --> 00:00:11.580
+Homework 11, as you know, is due on Saturday.
+
+00:00:11.580 --> 00:00:14.660
+You cannot use slip days on it.
+
+00:00:14.660 --> 00:00:15.900
+Also, as you know,
+
+00:00:15.900 --> 00:00:19.180
+if 80% of the class fills out both the end of semester survey
+
+00:00:19.180 --> 00:00:22.580
+and the official course evaluations by also Sunday,
+
+00:00:22.940 --> 00:00:25.600
+everyone will get 1% of extra credit added to their overall
+
+00:00:25.600 --> 00:00:26.260
+grade.
+
+00:00:26.260 --> 00:00:29.760
+If the official evals link that I put on Ed and the course
+
+00:00:29.760 --> 00:00:31.220
+website doesn't work for you,
+
+00:00:31.220 --> 00:00:35.660
+go to your email and find whatever email campus sent you
+
+00:00:35.660 --> 00:00:37.560
+telling you to fill out evaluations for all of your
+
+00:00:37.560 --> 00:00:38.060
+courses.
+
+00:00:38.060 --> 00:00:40.620
+That link should work. I'm looking into why this
+
+00:00:40.620 --> 00:00:42.900
+specific one doesn't work. But either way, in your email,
+
+00:00:42.900 --> 00:00:44.120
+you should have that link.
+
+00:00:44.120 --> 00:00:44.960
+And then,
+
+00:00:44.960 --> 00:00:47.280
+last but of course not least,
+
+00:00:47.280 --> 00:00:49.700
+our final exam is in a week from yesterday.
+
+00:00:49.700 --> 00:00:52.000
+So it's in six days from now, which is kind of crazy.
+
+00:00:52.000 --> 00:00:53.880
+It's from 1.30 to 3.30.
+
+00:00:53.880 --> 00:00:56.680
+There's a logistics post on ed, which details things like what
+
+00:00:56.680 --> 00:00:58.580
+rooms it's in. It's across multiple rooms.
+
+00:00:58.580 --> 00:00:59.280
+So there,
+
+00:00:59.280 --> 00:01:01.860
+you can look up what room you're in, based on the last digit of
+
+00:01:01.860 --> 00:01:03.340
+your UMID.
+
+00:01:03.340 --> 00:01:06.200
+All of the logistical details you need to know about it are
+
+00:01:06.200 --> 00:01:07.460
+there. And of course, hopefully,
+
+00:01:07.460 --> 00:01:10.920
+everybody knows about exams.eeks245.org,
+
+00:01:10.920 --> 00:01:14.400
+which has lots of old exams, plus a worksheet with even more
+
+00:01:14.400 --> 00:01:17.860
+eigenvalue, eigenvector, SVD, PCA problems, on top of whatever
+
+00:01:17.860 --> 00:01:19.120
+is already in the event.
+
+00:01:19.120 --> 00:01:22.260
+So make sure to look at those while studying.
+
+00:01:22.260 --> 00:01:22.820
+And I,
+
+00:01:22.820 --> 00:01:25.740
+in the ed post, put some tips on how I would recommend studying.
+
+00:01:25.740 --> 00:01:29.620
+The main thing that I would suggest is at the start of your
+
+00:01:29.620 --> 00:01:31.120
+study period
+
+00:01:31.140 --> 00:01:34.800
+Take one of the past exams just to begin with But take it as if
+
+00:01:34.800 --> 00:01:36.860
+it's a real exam like don't do the thing that I think most
+
+00:01:36.860 --> 00:01:39.400
+people do because I did it when I was an undergrad which is have
+
+00:01:39.400 --> 00:01:42.840
+the solutions open like think for a minute be like This is how
+
+00:01:42.840 --> 00:01:45.260
+I would do it then look at the solution and say okay.
+
+00:01:45.260 --> 00:01:47.660
+I would have got that No, you wouldn't have you have to try it
+
+00:01:47.660 --> 00:01:50.580
+yourself To try it yourself. You have to struggle with it
+
+00:01:50.580 --> 00:01:52.340
+figure it out. You have to time yourself You
+
+00:01:52.340 --> 00:01:55.440
+have to not listen to music. You have to sit somewhere that's
+
+00:01:55.440 --> 00:01:58.460
+quiet, but not super quiet, like the atrium or an empty
+
+00:01:58.460 --> 00:02:00.260
+classroom. You have to simulate all of
+
+00:02:00.260 --> 00:02:02.600
+those things to know how you would actually make decisions in
+
+00:02:02.600 --> 00:02:03.480
+the exam.
+
+00:02:03.480 --> 00:02:04.920
+Do all of that.
+
+00:02:04.920 --> 00:02:06.680
+Spend two hours.
+
+00:02:06.680 --> 00:02:09.640
+And then go through the solutions and use them to
+
+00:02:09.640 --> 00:02:13.120
+identify areas that you want to target your studying.
+
+00:02:13.120 --> 00:02:14.480
+And then at that point,
+
+00:02:14.480 --> 00:02:17.160
+the way that you should think about the hierarchy of material
+
+00:02:17.160 --> 00:02:19.980
+in the class from easiest to hardest
+
+00:02:19.980 --> 00:02:24.140
+is stuff we did in live lecture, then the course notes,
+
+00:02:24.140 --> 00:02:25.280
+then labs,
+
+00:02:25.280 --> 00:02:26.360
+then homeworks,
+
+00:02:26.360 --> 00:02:28.040
+then exams. So that's like,
+
+00:02:28.240 --> 00:02:29.780
+from easiest to hardest,
+
+00:02:29.780 --> 00:02:31.320
+the order in which I'd review.
+
+00:02:31.320 --> 00:02:33.120
+And when reviewing again, you want to spend as much of your
+
+00:02:33.120 --> 00:02:36.580
+time as possible actively thinking about questions rather
+
+00:02:36.580 --> 00:02:39.060
+than just reading or listening or watching.
+
+00:02:39.060 --> 00:02:40.780
+I mean you have to do those things as well to get a baseline
+
+00:02:40.780 --> 00:02:45.120
+understanding and to have some things click, but the way that
+
+00:02:45.120 --> 00:02:47.080
+you will learn and make connections in your brain is by
+
+00:02:47.080 --> 00:02:51.040
+trying problems, not knowing how to do them, and then later
+
+00:02:51.040 --> 00:02:52.680
+learning how to do them.
+
+00:02:52.680 --> 00:02:53.240
+OK,
+
+00:02:53.240 --> 00:02:54.500
+so all of that is on Ed.
+
+00:02:54.500 --> 00:02:55.940
+And then as a final announcement,
+
+00:02:55.940 --> 00:02:58.460
+I don't have office hours after lecture today because there's
+
+00:02:58.460 --> 00:03:00.920
+another meeting I have to go to and present at.
+
+00:03:00.920 --> 00:03:03.920
+But we have plenty of office hours every day between now
+
+00:03:03.920 --> 00:03:06.660
+and the final exam, including some Zoom office hours on the
+
+00:03:06.660 --> 00:03:07.660
+weekend.
+
+00:03:08.100 --> 00:03:10.000
+So come out. I have central campus office
+
+00:03:10.000 --> 00:03:14.500
+hours later today in case you want to come to those at 4.15.
+
+00:03:14.560 --> 00:03:15.480
+But yeah,
+
+00:03:15.480 --> 00:03:16.560
+the calendar has everything you need.
+
+00:03:16.560 --> 00:03:18.810
+Any logistical questions?
+
+00:03:20.460 --> 00:03:21.960
+All good?
+
+00:03:22.080 --> 00:03:23.080
+OK.
+
+00:03:23.520 --> 00:03:27.000
+All of today will be about principal components analysis.
+
+00:03:27.000 --> 00:03:31.080
+So if you came to lab yesterday,
+
+00:03:31.080 --> 00:03:34.540
+you will have gotten some hands-on practice with how this
+
+00:03:34.540 --> 00:03:35.200
+works.
+
+00:03:35.200 --> 00:03:38.420
+We briefly started talking about principal components analysis,
+
+00:03:38.420 --> 00:03:39.840
+or PCA, on Tuesday.
+
+00:03:39.840 --> 00:03:43.880
+But today will be a deep dive into how it works, and what you
+
+00:03:43.880 --> 00:03:47.060
+can do with it and some cool applications.
+
+00:03:47.060 --> 00:03:47.640
+OK,
+
+00:03:47.640 --> 00:03:49.120
+so remember,
+
+00:03:49.120 --> 00:03:53.620
+maybe before I go to that picture,
+
+00:03:54.960 --> 00:03:59.940
+I said that PCA was a tool for dimensionality
+
+00:03:59.940 --> 00:04:01.300
+reduction.
+
+00:04:04.100 --> 00:04:06.520
+Can you remind me, what is dimensionality reduction?
+
+00:04:06.520 --> 00:04:09.520
+What does that mean?
+
+00:04:11.820 --> 00:04:12.600
+Yeah.
+
+00:04:12.600 --> 00:04:15.380
+I'm using data from higher dimensions to lower dimensions.
+
+00:04:15.380 --> 00:04:16.380
+Good.
+
+00:04:16.560 --> 00:04:18.900
+The setting you should be thinking about is where we have
+
+00:04:18.900 --> 00:04:22.080
+a data set with n rows
+
+00:04:22.080 --> 00:04:26.580
+and a large number of features.
+
+00:04:29.760 --> 00:04:34.260
+And what we're doing is we're taking that data set.
+
+00:04:34.640 --> 00:04:36.820
+We're not getting rid of any of the rows.
+
+00:04:36.820 --> 00:04:37.820
+Rather,
+
+00:04:38.480 --> 00:04:43.900
+we're trying to come up with a smaller
+
+00:04:44.420 --> 00:04:48.400
+number of features that still captures as much information as
+
+00:04:48.400 --> 00:04:51.960
+possible in the original data set.
+
+00:04:51.960 --> 00:04:52.760
+OK?
+
+00:04:52.760 --> 00:04:54.960
+That is the problem of dimensionality reduction.
+
+00:04:54.960 --> 00:04:57.580
+Here's the question about something I said on the very
+
+00:04:57.580 --> 00:04:59.360
+first day of the semester.
+
+00:04:59.360 --> 00:05:01.680
+There, we talked about the different types of machine
+
+00:05:01.680 --> 00:05:02.660
+learning.
+
+00:05:02.660 --> 00:05:05.500
+One of them was supervised learning, which is what we spent
+
+00:05:05.500 --> 00:05:07.660
+most of our time of the semester doing,
+
+00:05:07.660 --> 00:05:09.980
+dimensionality reduction is not that.
+
+00:05:09.980 --> 00:05:12.230
+What is dimensionality reduction?
+
+00:05:13.820 --> 00:05:14.240
+Yeah?
+
+00:05:14.240 --> 00:05:15.540
+Unsupervised learning.
+
+00:05:15.540 --> 00:05:17.040
+Unsupervised learning.
+
+00:05:21.920 --> 00:05:24.080
+And what was the difference between supervised and
+
+00:05:24.080 --> 00:05:25.580
+unsupervised learning?
+
+00:05:27.100 --> 00:05:27.560
+Yeah?
+
+00:05:27.560 --> 00:05:28.760
+With supervised learning,
+
+00:05:28.760 --> 00:05:31.660
+the AI knew the correct answer. But with unsupervised, it was
+
+00:05:31.660 --> 00:05:33.420
+just detecting patterns. Yeah, exactly.
+
+00:05:33.420 --> 00:05:37.780
+With supervised learning, which is the paradigm that we've
+
+00:05:37.780 --> 00:05:40.960
+studied for the majority of the semester,
+
+00:05:40.960 --> 00:05:44.260
+our whole goal was to find models that made good
+
+00:05:44.260 --> 00:05:46.380
+predictions. And we measure that by computing
+
+00:05:46.380 --> 00:05:48.960
+the mean squared error of the model.
+
+00:05:48.960 --> 00:05:50.560
+It was all about making good predictions.
+
+00:05:50.560 --> 00:05:51.080
+Here,
+
+00:05:51.080 --> 00:05:54.180
+this dimensionality reduction task isn't in,
+
+00:05:54.580 --> 00:05:56.340
+you know, there's no prediction involved here.
+
+00:05:56.340 --> 00:05:58.480
+There's not like a right answer we need to get.
+
+00:05:58.480 --> 00:06:01.140
+Instead, this is more of a problem of trying to find
+
+00:06:01.140 --> 00:06:03.240
+patterns within data. OK?
+
+00:06:03.240 --> 00:06:05.240
+So that's what makes this unsupervised.
+
+00:06:05.240 --> 00:06:07.420
+There's no right answer that we're modeling.
+
+00:06:07.420 --> 00:06:09.580
+But there's still a right way and a wrong way to go about
+
+00:06:09.580 --> 00:06:11.640
+doing dimensionality reduction.
+
+00:06:11.640 --> 00:06:13.280
+Remember the hypothetical?
+
+00:06:13.280 --> 00:06:14.660
+Well, it's not hypothetical. It's a real data set.
+
+00:06:14.660 --> 00:06:19.760
+But the data set example we started with
+
+00:06:19.760 --> 00:06:24.900
+in class on Tuesday was this one, in which we have lots and
+
+00:06:24.900 --> 00:06:26.640
+lots of penguins.
+
+00:06:26.640 --> 00:06:29.200
+But for each penguin, we have four pieces of information.
+
+00:06:29.200 --> 00:06:30.880
+and we'd like to say,
+
+00:06:30.880 --> 00:06:31.260
+hey,
+
+00:06:31.260 --> 00:06:32.200
+it would be nice.
+
+00:06:32.200 --> 00:06:34.600
+It's hard to visualize data in R4.
+
+00:06:34.600 --> 00:06:37.420
+It would be nice if we just had one or two or three pieces of
+
+00:06:37.420 --> 00:06:40.420
+information per penguin, because that would make it easy to draw
+
+00:06:40.420 --> 00:06:41.300
+visuals.
+
+00:06:41.300 --> 00:06:45.620
+A naive way to go from four pieces of information to three,
+
+00:06:45.620 --> 00:06:48.020
+two, or one is to just delete one of the pieces of
+
+00:06:48.020 --> 00:06:48.880
+information.
+
+00:06:48.880 --> 00:06:51.520
+But it's not clear what you should delete here.
+
+00:06:51.520 --> 00:06:54.120
+And again, you have to imagine, what if you have 50 or 100 or a
+
+00:06:54.120 --> 00:06:55.800
+million pieces of information?
+
+00:06:55.800 --> 00:06:58.840
+You're not going to know in advance what seems useful and
+
+00:06:58.840 --> 00:07:00.460
+what isn't useful.
+
+00:07:00.460 --> 00:07:03.320
+So we're going to do dimensionality reduction not by
+
+00:07:03.320 --> 00:07:06.640
+picking and choosing from existing features.
+
+00:07:07.380 --> 00:07:09.880
+Instead, what we want to do is create new features.
+
+00:07:09.880 --> 00:07:14.080
+goal,
+
+00:07:16.040 --> 00:07:19.120
+produce new features
+
+00:07:19.120 --> 00:07:24.260
+that best
+
+00:07:24.260 --> 00:07:30.140
+capture trends in existing
+
+00:07:30.140 --> 00:07:31.140
+data.
+
+00:07:35.900 --> 00:07:41.820
+And the j-th new feature we produce, like j could be 1,
+
+00:07:41.880 --> 00:07:43.480
+or j could be 2, or j could be 3,
+
+00:07:43.480 --> 00:07:47.980
+is called principal component
+
+00:07:47.980 --> 00:07:50.180
+j,
+
+00:07:51.240 --> 00:07:54.240
+which we'll call Pcj,
+
+00:07:54.840 --> 00:07:55.740
+OK?
+
+00:07:55.740 --> 00:07:56.980
+So the question is,
+
+00:07:56.980 --> 00:08:01.480
+how do we produce these new features?
+
+00:08:03.620 --> 00:08:05.640
+And the answer,
+
+00:08:05.640 --> 00:08:06.540
+which is,
+
+00:08:06.540 --> 00:08:07.080
+you know,
+
+00:08:07.080 --> 00:08:09.280
+there are lots of ways you could think about doing this,
+
+00:08:09.280 --> 00:08:12.680
+but the answer that feels most natural given the progression
+
+00:08:12.680 --> 00:08:18.400
+we've studied this semester is by taking linear
+
+00:08:18.400 --> 00:08:23.920
+combinations of existing
+
+00:08:23.920 --> 00:08:24.920
+features,
+
+00:08:29.320 --> 00:08:29.980
+okay? OK,
+
+00:08:29.980 --> 00:08:32.460
+so my first new feature,
+
+00:08:32.460 --> 00:08:36.560
+I will produce by going to my original data set, in which I
+
+00:08:36.560 --> 00:08:39.020
+had four features per penguin.
+
+00:08:39.020 --> 00:08:42.100
+And I'll come up with that new feature
+
+00:08:42.100 --> 00:08:46.580
+by taking the bill lengths and multiplying it by some number,
+
+00:08:46.580 --> 00:08:47.580
+A,
+
+00:08:47.960 --> 00:08:50.900
+and the bill depths and multiplying it by some number,
+
+00:08:50.900 --> 00:08:51.400
+B,
+
+00:08:51.400 --> 00:08:54.500
+and the flipper lengths and multiplying that by some number,
+
+00:08:54.500 --> 00:08:57.480
+C, and the body masses and multiplying that by some number,
+
+00:08:57.480 --> 00:08:58.980
+D. So you can think, for each
+
+00:08:58.980 --> 00:08:59.840
+penguin,
+
+00:08:59.840 --> 00:09:02.100
+I'm taking its four characteristics,
+
+00:09:02.100 --> 00:09:05.540
+multiplying each one by a number, and adding those up.
+
+00:09:05.540 --> 00:09:08.440
+So it's like I'm coming up with this vector that I'm dot
+
+00:09:08.440 --> 00:09:12.000
+producting with all four of the penguins' characteristics.
+
+00:09:12.000 --> 00:09:14.380
+That dot product will give me one number.
+
+00:09:14.380 --> 00:09:17.000
+And that one number tells me the new feature value for this
+
+00:09:17.000 --> 00:09:18.000
+penguin.
+
+00:09:18.800 --> 00:09:20.700
+That's the general approach here.
+
+00:09:20.700 --> 00:09:23.310
+And what I want to do is come up with a way
+
+00:09:23.310 --> 00:09:24.960
+to pick these As,
+
+00:09:24.960 --> 00:09:29.400
+Bs, Cs, and Ds so that I retain as much of the information as
+
+00:09:29.400 --> 00:09:31.940
+possible in the data set.
+
+00:09:31.940 --> 00:09:33.700
+And that's sort of like a vague idea.
+
+00:09:33.700 --> 00:09:36.600
+What do you mean by retaining the information in the data set?
+
+00:09:36.600 --> 00:09:39.900
+Aren't you losing information because you're combining the
+
+00:09:39.900 --> 00:09:42.300
+flipper lengths and flipper depths and stuff?
+
+00:09:42.300 --> 00:09:43.540
+Yes, and that's true.
+
+00:09:43.540 --> 00:09:46.380
+If what I'm trying to do is take my data set from having lots of
+
+00:09:46.380 --> 00:09:48.520
+features to having fewer features,
+
+00:09:48.520 --> 00:09:51.440
+necessarily I'm going to have to throw some information away.
+
+00:09:51.440 --> 00:09:55.620
+If I have 50 things per penguin, 50 pieces of information per
+
+00:09:55.620 --> 00:09:56.620
+penguin,
+
+00:09:56.780 --> 00:10:01.280
+the only way to keep all 50 of those pieces of information is
+
+00:10:01.280 --> 00:10:02.900
+to not remove anything.
+
+00:10:02.900 --> 00:10:04.920
+So if I remove some information,
+
+00:10:04.920 --> 00:10:07.520
+some information is going to be lost by definition.
+
+00:10:07.520 --> 00:10:10.900
+The question is, is there a way that we could take some sort of
+
+00:10:10.900 --> 00:10:14.100
+optimal linear combination of these penguin pieces of
+
+00:10:14.100 --> 00:10:16.980
+information so that we still retain some of the structure in
+
+00:10:16.980 --> 00:10:18.480
+the data?
+
+00:10:19.080 --> 00:10:20.740
+So to illustrate,
+
+00:10:20.740 --> 00:10:24.420
+let's suppose We start with the data set that just has two
+
+00:10:24.420 --> 00:10:27.480
+features, okay? So we even though it looks like I went from
+
+00:10:27.480 --> 00:10:30.520
+a four feature data set to a two feature data set
+
+00:10:30.520 --> 00:10:33.420
+That's what I want you to think of is this as being our original
+
+00:10:33.420 --> 00:10:36.320
+data set and from here Let's try and come up with one new
+
+00:10:36.320 --> 00:10:37.760
+feature. It's easiest to just draw
+
+00:10:37.760 --> 00:10:40.320
+starting here. So suppose our original data set
+
+00:10:47.900 --> 00:10:52.400
+Has just these two features body mass and flipper length
+
+00:10:52.580 --> 00:10:57.940
+What I want to do is come up with a new feature that
+
+00:10:57.940 --> 00:11:02.500
+is measured something like A times body mass
+
+00:11:02.500 --> 00:11:07.140
+plus B times flipper length.
+
+00:11:10.200 --> 00:11:12.640
+That's going to give me some number for each penguin.
+
+00:11:12.640 --> 00:11:15.340
+For each penguin, I'm going to take its body mass, its flipper
+
+00:11:15.340 --> 00:11:16.100
+length,
+
+00:11:16.100 --> 00:11:18.620
+multiply the body mass by A, the flipper length by B, and that's
+
+00:11:18.620 --> 00:11:22.280
+going to give me its new feature value for this pattern.
+
+00:11:22.280 --> 00:11:23.280
+OK?
+
+00:11:24.180 --> 00:11:29.280
+Now, another way to think about this is to say,
+
+00:11:31.570 --> 00:11:37.540
+why don't we find a line that is best aligned with
+
+00:11:37.540 --> 00:11:39.040
+the data?
+
+00:11:41.020 --> 00:11:44.020
+So something like this.
+
+00:11:47.120 --> 00:11:51.020
+Really, what we're saying is, if we can find a line that looks
+
+00:11:51.020 --> 00:11:55.520
+aligned with the data that matches the trend in the data,
+
+00:11:57.120 --> 00:12:02.100
+then we can represent each penguin by its position on the
+
+00:12:02.100 --> 00:12:03.040
+line.
+
+00:12:03.040 --> 00:12:05.920
+So rather than needing to store both the body mass and the
+
+00:12:05.920 --> 00:12:06.900
+flipper length,
+
+00:12:06.900 --> 00:12:12.120
+we can just write down the equation of this line plus how
+
+00:12:12.120 --> 00:12:15.240
+far along it each penguin is.
+
+00:12:15.240 --> 00:12:17.960
+That's one way to go from storing two pieces of
+
+00:12:17.960 --> 00:12:21.710
+information per penguin to just one.
+
+00:12:21.780 --> 00:12:24.200
+I say, I have this line, you can think of this as being our new
+
+00:12:24.200 --> 00:12:25.500
+number line,
+
+00:12:25.500 --> 00:12:27.700
+and for each penguin,
+
+00:12:27.700 --> 00:12:33.020
+what I can do is take its point and figure out the closest ...
+
+00:12:33.020 --> 00:12:34.900
+Let me do it right here.
+
+00:12:34.900 --> 00:12:36.140
+For each penguin,
+
+00:12:36.140 --> 00:12:40.900
+take its original data point and figure out the closest point on
+
+00:12:40.900 --> 00:12:45.400
+this line to the original data point?
+
+00:12:46.840 --> 00:12:48.080
+So for this,
+
+00:12:48.080 --> 00:12:49.580
+you know,
+
+00:12:49.740 --> 00:12:53.740
+let me isolate a penguin that's more sort of on its own.
+
+00:12:53.740 --> 00:12:58.960
+For that penguin, what is the closest point on this line?
+
+00:13:02.100 --> 00:13:05.920
+And what makes this different than lines of best fit we've
+
+00:13:05.920 --> 00:13:07.420
+seen before?
+
+00:13:07.520 --> 00:13:10.660
+Because you might say, hold up. Like did I forget about the
+
+00:13:10.660 --> 00:13:11.760
+first week of the class?
+
+00:13:11.760 --> 00:13:13.660
+Like didn't we already do lines of best fit?
+
+00:13:13.660 --> 00:13:15.740
+This is different than that
+
+00:13:15.740 --> 00:13:19.660
+Okay, there what I was trying to do is find the line that best
+
+00:13:19.660 --> 00:13:23.420
+predicts Y from X I was trying to minimize mean squared error
+
+00:13:23.420 --> 00:13:28.100
+But now here the act of neither the X nor the Y that is the body
+
+00:13:28.100 --> 00:13:30.380
+mass or the flipper length Neither one of them is more
+
+00:13:30.380 --> 00:13:32.560
+important We're not predicting anything instead I'm trying to
+
+00:13:32.560 --> 00:13:36.760
+find a line that is as close to the data as possible in some
+
+00:13:36.760 --> 00:13:37.980
+other sense
+
+00:13:37.980 --> 00:13:43.340
+which is that the shortest distance from each point to this
+
+00:13:43.340 --> 00:13:45.860
+line should be small.
+
+00:13:45.860 --> 00:13:48.920
+So for this red point that I've circled here, we can zoom in
+
+00:13:48.920 --> 00:13:50.420
+even further,
+
+00:13:51.000 --> 00:13:54.260
+where is the close, like try and visualize or describe to me in
+
+00:13:54.260 --> 00:13:55.260
+words,
+
+00:13:55.300 --> 00:13:58.420
+what point on this orange line is closest to that point I've
+
+00:13:58.420 --> 00:13:59.420
+circled?
+
+00:14:00.920 --> 00:14:04.600
+Is it this?
+
+00:14:05.780 --> 00:14:06.780
+No.
+
+00:14:07.540 --> 00:14:10.320
+It would be like if you draw a perpendicular line from the
+
+00:14:10.320 --> 00:14:11.740
+orange line to the red.
+
+00:14:11.740 --> 00:14:12.740
+Good.
+
+00:14:13.080 --> 00:14:17.300
+It's the point on a line you'd get if you drew a perpendicular
+
+00:14:17.300 --> 00:14:20.720
+vector off the line.
+
+00:14:24.100 --> 00:14:26.960
+This is the closest point.
+
+00:14:26.960 --> 00:14:29.960
+Why is it that?
+
+00:14:30.400 --> 00:14:32.580
+Because I think there's the whole thing where if you draw
+
+00:14:32.580 --> 00:14:33.880
+the triangle,
+
+00:14:33.880 --> 00:14:37.740
+if you pick any other point, then they'll be that shorter.
+
+00:14:37.740 --> 00:14:38.360
+Exactly.
+
+00:14:38.360 --> 00:14:42.960
+This is really just a rebranded version of projecting a vector
+
+00:14:42.960 --> 00:14:44.820
+onto another vector.
+
+00:14:44.820 --> 00:14:47.540
+You can think about us taking,
+
+00:14:47.540 --> 00:14:50.260
+for a second, pretend this is the origin,
+
+00:14:50.260 --> 00:14:52.510
+projecting that vector
+
+00:14:53.740 --> 00:14:56.300
+onto a vector that spans the line.
+
+00:14:56.300 --> 00:14:58.960
+And the projection is this point exactly here.
+
+00:14:58.960 --> 00:15:00.960
+And the reason that that's the projection is because the error
+
+00:15:00.960 --> 00:15:02.340
+is perpendicular.
+
+00:15:02.340 --> 00:15:03.300
+Okay?
+
+00:15:03.300 --> 00:15:04.300
+Similarly,
+
+00:15:06.200 --> 00:15:07.420
+just to make sure,
+
+00:15:07.420 --> 00:15:10.700
+and let me annotate this here,
+
+00:15:10.700 --> 00:15:16.560
+let's just make sure we're comfortable with the closest
+
+00:15:16.560 --> 00:15:20.040
+point on the line for this point.
+
+00:15:20.040 --> 00:15:23.320
+Again, is it this point right here, the one that's vertically
+
+00:15:23.320 --> 00:15:25.120
+above it? No.
+
+00:15:25.120 --> 00:15:26.120
+Rather,
+
+00:15:27.120 --> 00:15:28.940
+it's gonna be somewhere over here.
+
+00:15:28.940 --> 00:15:33.440
+And That's because the error is perpendicular.
+
+00:15:35.200 --> 00:15:40.720
+And so the key point here is we are not
+
+00:15:40.720 --> 00:15:45.220
+finding a line of best fit.
+
+00:15:48.800 --> 00:15:50.500
+Well, I shouldn't say that.
+
+00:15:50.500 --> 00:15:53.220
+It is a line of best fit, but not the same line of best fit
+
+00:15:53.220 --> 00:15:56.220
+that you saw before.
+
+00:15:57.300 --> 00:16:01.440
+So maybe I'll annotate this to say we want
+
+00:16:01.440 --> 00:16:06.780
+orthogonal errors
+
+00:16:06.780 --> 00:16:12.040
+to be short as possible.
+
+00:16:17.080 --> 00:16:20.920
+I have a sticker that I'll better describe what's going on
+
+00:16:20.920 --> 00:16:21.920
+here.
+
+00:16:25.460 --> 00:16:29.300
+Well, here's another picture that may help put this into
+
+00:16:29.300 --> 00:16:30.300
+context.
+
+00:16:34.800 --> 00:16:40.100
+Are we clear on the difference between the two philosophies for
+
+00:16:40.100 --> 00:16:41.260
+finding a line?
+
+00:16:41.260 --> 00:16:42.120
+Before,
+
+00:16:42.120 --> 00:16:45.780
+we were trying to find a line whose mean squared error,
+
+00:16:45.780 --> 00:16:48.600
+but with errors calculated vertical,
+
+00:16:48.600 --> 00:16:52.180
+was as small as possible. That's different than finding a
+
+00:16:52.180 --> 00:16:57.660
+line whose mean squared orthogonal error is a
+
+00:16:57.660 --> 00:17:00.440
+different objective, so there's no reason to think you'd end up
+
+00:17:00.440 --> 00:17:03.300
+with the same line.
+
+00:17:03.300 --> 00:17:05.880
+Here, we were predicting y from x.
+
+00:17:05.880 --> 00:17:08.320
+The goal was to get as close to the y as possible.
+
+00:17:08.320 --> 00:17:09.200
+Here,
+
+00:17:09.200 --> 00:17:11.660
+the goal is not to be particularly close to the y's or
+
+00:17:11.660 --> 00:17:13.760
+x's. It's to be just close to the
+
+00:17:13.760 --> 00:17:16.010
+data in general.
+
+00:17:16.260 --> 00:17:19.320
+Now, what happens once we do that?
+
+00:17:19.320 --> 00:17:23.980
+Once we find this line how does this help us?
+
+00:17:23.980 --> 00:17:27.280
+Well remember our goal was to take all of the information we
+
+00:17:27.280 --> 00:17:32.480
+have per penguin and turn it into just one number.
+
+00:17:34.200 --> 00:17:40.180
+So imagine for a second I took the graph on the right
+
+00:17:40.180 --> 00:17:45.820
+here where I find my line that is optimal in some
+
+00:17:45.820 --> 00:17:48.140
+sense. We're going to more formalize
+
+00:17:48.140 --> 00:17:50.820
+what it means to have the smallest mean square orthogonal
+
+00:17:50.820 --> 00:17:52.040
+error in a second.
+
+00:17:52.040 --> 00:17:55.790
+Take this picture and imagine yourself looking at it sideways.
+
+00:17:55.940 --> 00:17:58.120
+Tilt your head 30 degrees to the left
+
+00:17:58.120 --> 00:17:59.500
+and look at this graph,
+
+00:17:59.500 --> 00:18:01.000
+this graph.
+
+00:18:01.040 --> 00:18:04.790
+I'm copying this graph over here.
+
+00:18:05.360 --> 00:18:08.280
+Do you see how all we've done really is just rotate the graph,
+
+00:18:08.280 --> 00:18:10.100
+and now we're looking at it flat on?
+
+00:18:10.100 --> 00:18:15.960
+So this tilted orange line I want you to think of as our
+
+00:18:15.960 --> 00:18:18.210
+new number line.
+
+00:18:18.220 --> 00:18:21.280
+Once we've found that new number line,
+
+00:18:21.280 --> 00:18:25.400
+what I can do is I can just represent each penguin by its
+
+00:18:25.400 --> 00:18:28.400
+position on the number line.
+
+00:18:28.400 --> 00:18:29.240
+So previously,
+
+00:18:29.240 --> 00:18:29.980
+I was using,
+
+00:18:29.980 --> 00:18:31.700
+for this penguin,
+
+00:18:31.700 --> 00:18:35.980
+I was using two pieces of information to document it in my
+
+00:18:35.980 --> 00:18:37.960
+data set. I had its body mass and its
+
+00:18:37.960 --> 00:18:39.140
+flipper length.
+
+00:18:39.140 --> 00:18:41.460
+What I've done is I've taken away those two pieces of
+
+00:18:41.460 --> 00:18:44.160
+information, and instead I'm saying,
+
+00:18:44.160 --> 00:18:48.080
+this penguin, I'm just going to represent it with the number
+
+00:18:48.080 --> 00:18:49.200
+1.11.
+
+00:18:49.560 --> 00:18:52.460
+That is the one new feature value,
+
+00:18:52.460 --> 00:18:55.620
+or the principal component value, for this penguin.
+
+00:18:59.020 --> 00:19:04.260
+And the reason I've chosen this line as my number line
+
+00:19:04.260 --> 00:19:05.940
+is because,
+
+00:19:07.340 --> 00:19:08.840
+two reasons.
+
+00:19:08.900 --> 00:19:13.760
+Well, one, it seems to pass through the data as closely as
+
+00:19:13.760 --> 00:19:18.300
+possible, but there's another equivalent interpretation.
+
+00:19:22.000 --> 00:19:25.940
+Yes, it's true that it seems like this is the line along
+
+00:19:25.940 --> 00:19:26.680
+which,
+
+00:19:26.680 --> 00:19:32.360
+if I had to find the closest point on the line for every one
+
+00:19:32.360 --> 00:19:33.640
+of my data points,
+
+00:19:33.640 --> 00:19:36.920
+this line would have the smallest typical error.
+
+00:19:36.920 --> 00:19:41.420
+But there's another reason why I chose this line in particular.
+
+00:19:42.160 --> 00:19:46.480
+It's not just that it has small orthogonal projection errors,
+
+00:19:46.480 --> 00:19:49.960
+but what else seems to be true about this line rather than this
+
+00:19:49.960 --> 00:19:50.900
+one,
+
+00:19:50.900 --> 00:19:52.160
+or this one,
+
+00:19:52.160 --> 00:19:53.700
+or this one?
+
+00:19:53.700 --> 00:19:58.950
+Why does this one seem to be particularly good?
+
+00:19:59.620 --> 00:20:04.120
+Think about the shape of the original data set.
+
+00:20:04.220 --> 00:20:08.720
+What are we seeing with this line, specifically?
+
+00:20:17.380 --> 00:20:19.920
+Here's what I'm getting at.
+
+00:20:19.920 --> 00:20:21.440
+What we're going to show,
+
+00:20:21.440 --> 00:20:25.020
+or we'll give you a high level of the proof in just a little
+
+00:20:25.020 --> 00:20:26.020
+bit,
+
+00:20:26.660 --> 00:20:32.220
+is that the
+
+00:20:32.220 --> 00:20:36.060
+shorter these orthogonal projection errors are,
+
+00:20:36.460 --> 00:20:41.780
+the more spread out these projected orange points are.
+
+00:20:42.280 --> 00:20:43.160
+Check it out.
+
+00:20:43.160 --> 00:20:46.160
+Right now, the orthogonal projection errors,
+
+00:20:46.210 --> 00:20:50.710
+which are these dotted lines in pink, are relatively short.
+
+00:20:50.940 --> 00:20:54.500
+And these orange points, which again, you can think of as being
+
+00:20:54.500 --> 00:20:57.800
+the new feature values for our penguins.
+
+00:20:57.800 --> 00:21:00.020
+These are very spread out.
+
+00:21:00.020 --> 00:21:05.270
+Check out what happens if I drag this slider a little.
+
+00:21:05.900 --> 00:21:09.520
+As these errors get longer and longer,
+
+00:21:09.520 --> 00:21:13.270
+what's happening to the orange points?
+
+00:21:16.480 --> 00:21:18.700
+What's happening to the orange points as the errors get longer
+
+00:21:18.700 --> 00:21:19.300
+and longer?
+
+00:21:19.300 --> 00:21:20.300
+Yeah. They get closer together.
+
+00:21:20.320 --> 00:21:22.860
+Yeah, they get closer together. OK?
+
+00:21:22.860 --> 00:21:26.680
+So my point is that this orange line would be a terrible choice
+
+00:21:26.680 --> 00:21:30.320
+of line to project our data onto.
+
+00:21:30.320 --> 00:21:33.700
+Because what this does is it makes all of the penguins look
+
+00:21:33.700 --> 00:21:35.160
+mostly the same.
+
+00:21:35.160 --> 00:21:39.220
+All of their new feature values would be really close to 0.
+
+00:21:39.220 --> 00:21:41.400
+It would be like taking this diverse data set of penguins,
+
+00:21:41.400 --> 00:21:43.180
+where they have lots of different body masses and lots
+
+00:21:43.180 --> 00:21:44.760
+of different flipper lengths,
+
+00:21:44.760 --> 00:21:45.580
+and saying,
+
+00:21:45.580 --> 00:21:48.720
+let's just say you all have some random number between negative 1
+
+00:21:48.720 --> 00:21:50.480
+and 1 associated with you,
+
+00:21:50.480 --> 00:21:52.880
+that being your position along this line.
+
+00:21:52.880 --> 00:21:55.880
+That would be a bad choice to do so, right? Because the data is
+
+00:21:55.880 --> 00:21:58.680
+very spread out, sort of going from the bottom left to the top
+
+00:21:58.680 --> 00:21:59.660
+right,
+
+00:21:59.660 --> 00:22:00.580
+OK?
+
+00:22:00.580 --> 00:22:03.000
+So the point I'm getting at here
+
+00:22:03.000 --> 00:22:08.560
+is minimizing these orthogonal projection
+
+00:22:08.560 --> 00:22:14.460
+errors is the same as maximizing how spread out the new feature
+
+00:22:14.460 --> 00:22:17.120
+values are. Or in other words, maximizing
+
+00:22:17.120 --> 00:22:18.120
+variance,
+
+00:22:19.000 --> 00:22:23.580
+OK? So this is how this connects to the ideas about variance that
+
+00:22:23.580 --> 00:22:26.060
+you saw in yesterday's lab worksheet.
+
+00:22:26.060 --> 00:22:27.560
+So really,
+
+00:22:27.960 --> 00:22:33.000
+what we can think of our goal here is to find the direction
+
+00:22:33.000 --> 00:22:38.250
+in the data set along which the data is most varied.
+
+00:22:39.180 --> 00:22:44.430
+What angle in the data is the data most spread out through?
+
+00:22:45.980 --> 00:22:49.700
+And in this data set that we're looking at where
+
+00:22:49.700 --> 00:22:54.200
+it's roughly the same shape in all of these,
+
+00:22:55.320 --> 00:23:01.180
+you'd agree something like this is the direction along which the
+
+00:23:01.180 --> 00:23:04.440
+data is most spread out,
+
+00:23:04.440 --> 00:23:04.820
+which
+
+00:23:04.820 --> 00:23:10.720
+is why it is the axis that I'm choosing to use as
+
+00:23:10.720 --> 00:23:15.120
+my first new feature value. If I had to take this rich data
+
+00:23:15.120 --> 00:23:19.060
+set of penguins and condense it to just one number per penguin,
+
+00:23:19.060 --> 00:23:23.560
+what I'm claiming makes the most sense is to just say, OK,
+
+00:23:24.080 --> 00:23:26.600
+let's draw this as our new axis.
+
+00:23:26.600 --> 00:23:29.520
+And the number we're going to use for each penguin is how far
+
+00:23:29.520 --> 00:23:32.100
+along this new axis it is. It's like our new number line
+
+00:23:32.100 --> 00:23:33.600
+for penguins.
+
+00:23:33.720 --> 00:23:36.740
+And that captures the variability in the data.
+
+00:23:37.260 --> 00:23:39.920
+Versus if I picked this as my number line,
+
+00:23:39.920 --> 00:23:42.100
+well, all the penguins will be pretty close to each other.
+
+00:23:42.100 --> 00:23:44.240
+So I'm not really going to be able to tell apart my penguins
+
+00:23:44.240 --> 00:23:46.700
+now, whereas in the original data set, they were all very
+
+00:23:46.700 --> 00:23:47.580
+different.
+
+00:23:47.580 --> 00:23:52.160
+If the thing I decide to use to summarize my penguin data is
+
+00:23:52.160 --> 00:23:54.300
+their position along this line,
+
+00:23:54.300 --> 00:23:56.080
+once I project onto this line,
+
+00:23:56.080 --> 00:23:58.820
+well, the penguins will still all look very different.
+
+00:23:58.820 --> 00:24:02.320
+There will be some data loss because this penguin and this
+
+00:24:02.320 --> 00:24:05.660
+penguin are both going to be reduced to the same data point.
+
+00:24:05.660 --> 00:24:09.120
+But that's better than doing this or any other thing, Because
+
+00:24:09.120 --> 00:24:12.300
+this is the direction along which the data is most varied.
+
+00:24:12.300 --> 00:24:14.920
+So we've reduced our problem here
+
+00:24:14.920 --> 00:24:18.820
+to trying to find the direction along which the data is most
+
+00:24:18.820 --> 00:24:21.820
+varied, which is equivalent to finding the direction along
+
+00:24:21.820 --> 00:24:25.540
+which the orthogonal projection errors are minimal.
+
+00:24:27.420 --> 00:24:32.420
+Now, if you think back to the start of the semester when we
+
+00:24:32.420 --> 00:24:34.740
+were studying chapter 3 and we first learned how to project one
+
+00:24:34.740 --> 00:24:36.580
+vector onto another,
+
+00:24:36.580 --> 00:24:40.380
+The assumption was that all of the vectors we were drawing
+
+00:24:40.380 --> 00:24:41.860
+started at the origin.
+
+00:24:41.860 --> 00:24:43.340
+Or like when you did the math,
+
+00:24:43.340 --> 00:24:45.240
+you assume that if you multiply a vector by 0,
+
+00:24:45.240 --> 00:24:48.240
+you're at the origin.
+
+00:24:48.440 --> 00:24:52.190
+But our data doesn't necessarily live at the origin.
+
+00:24:52.540 --> 00:24:54.540
+So if I tried to find,
+
+00:24:54.540 --> 00:24:58.640
+if I tried to project my data,
+
+00:24:58.640 --> 00:25:03.890
+if you think of each data point as its own vector,
+
+00:25:04.140 --> 00:25:08.780
+If I try to project each data point onto a line through the
+
+00:25:08.780 --> 00:25:09.780
+origin,
+
+00:25:10.240 --> 00:25:13.640
+you don't necessarily end up with something meaningful.
+
+00:25:13.640 --> 00:25:16.820
+What I'm getting at is if I consider all possible scalar
+
+00:25:16.820 --> 00:25:20.740
+multiples of the vector v, let's say the vector we're projecting
+
+00:25:20.740 --> 00:25:22.990
+onto is v,
+
+00:25:23.620 --> 00:25:26.100
+all scalar multiples of v
+
+00:25:26.100 --> 00:25:30.980
+are forced to go through 0, 0, which means the set of lines I
+
+00:25:30.980 --> 00:25:32.460
+could project onto
+
+00:25:32.460 --> 00:25:34.660
+are the set of lines that go through 0, 0.
+
+00:25:34.660 --> 00:25:37.080
+But this data lives nowhere near 0, 0,
+
+00:25:37.080 --> 00:25:39.800
+so I'd have to slice it at a weird angle that doesn't best
+
+00:25:39.800 --> 00:25:41.300
+represent its trend.
+
+00:25:41.300 --> 00:25:43.200
+Do you see what I mean by that?
+
+00:25:43.200 --> 00:25:44.080
+OK.
+
+00:25:44.080 --> 00:25:50.080
+So the fact that the span of a single vector
+
+00:25:52.620 --> 00:25:56.560
+always goes through 0, 0.
+
+00:25:57.700 --> 00:26:02.100
+And if what we're trying to do is find a line to project onto,
+
+00:26:02.100 --> 00:26:02.860
+or equivalently,
+
+00:26:02.860 --> 00:26:05.160
+a vector to project onto,
+
+00:26:05.160 --> 00:26:08.120
+useful if our data was also located near 0, 0.
+
+00:26:08.120 --> 00:26:12.360
+So we don't have this weird effect where the position of the
+
+00:26:12.360 --> 00:26:14.700
+data happens to matter, which we really don't care about, right?
+
+00:26:14.700 --> 00:26:17.280
+All we care about is the shape of the data set.
+
+00:26:17.280 --> 00:26:19.560
+So what's the solution?
+
+00:26:19.560 --> 00:26:24.020
+If there's a limitation in our math that forces the span of a
+
+00:26:24.020 --> 00:26:28.660
+vector to go through 0, 0, So one easy solution is to just
+
+00:26:28.660 --> 00:26:31.640
+move the data so that it lives here, but keep its shape the
+
+00:26:31.640 --> 00:26:32.640
+same.
+
+00:26:32.940 --> 00:26:35.140
+And that's what we're going to do.
+
+00:26:35.140 --> 00:26:39.640
+And that process is called mean centering the data.
+
+00:26:40.800 --> 00:26:43.300
+So take a look at the x-axis here.
+
+00:26:43.300 --> 00:26:46.520
+Previously, I had body mass in grams.
+
+00:26:46.520 --> 00:26:48.860
+Of course, they're all positive. You can't weigh a negative
+
+00:26:48.860 --> 00:26:50.560
+amount, at least if you're a penguin.
+
+00:26:50.560 --> 00:26:53.880
+And the flipper lengths were all also positive numbers.
+
+00:26:53.880 --> 00:26:57.480
+What I'm doing here, is I'm bringing the data so that it's
+
+00:26:57.480 --> 00:26:59.360
+centered at the origin.
+
+00:26:59.360 --> 00:27:02.420
+And what I'm doing here is from each penguin's body mass,
+
+00:27:02.420 --> 00:27:05.240
+I'm subtracting the average body mass.
+
+00:27:05.240 --> 00:27:06.160
+So now notice,
+
+00:27:06.160 --> 00:27:09.220
+just look at the x-axis shape here.
+
+00:27:09.220 --> 00:27:10.540
+I'm taking these,
+
+00:27:10.540 --> 00:27:12.040
+this scatter plot,
+
+00:27:12.040 --> 00:27:13.380
+you know, this cloud here,
+
+00:27:13.380 --> 00:27:16.380
+and I'm bringing it somewhere over here, horizontally.
+
+00:27:16.380 --> 00:27:17.300
+And then similarly,
+
+00:27:17.300 --> 00:27:19.120
+from each flipper length,
+
+00:27:19.120 --> 00:27:21.500
+I'm subtracting the average flipper length, which seems to
+
+00:27:21.500 --> 00:27:22.920
+be like, I don't know,
+
+00:27:22.920 --> 00:27:24.680
+200 millimeters. So what I'm going to do is from
+
+00:27:24.680 --> 00:27:26.960
+each y value, I'm going to subtract 200.
+
+00:27:26.960 --> 00:27:29.700
+From each x value, I'm going to subtract, I don't know, 4,000.
+
+00:27:29.700 --> 00:27:32.660
+And what that does is it keeps the shape exactly the same,
+
+00:27:32.660 --> 00:27:34.120
+but it makes it
+
+00:27:34.120 --> 00:27:38.880
+so that the new average body mass is zero and the new average
+
+00:27:38.880 --> 00:27:41.680
+flipper length is zero.
+
+00:27:41.680 --> 00:27:44.540
+Another way to think about this is pretend we took everyone in
+
+00:27:44.540 --> 00:27:45.440
+this room,
+
+00:27:45.440 --> 00:27:48.280
+we calculated all of our heights and found the average.
+
+00:27:48.280 --> 00:27:50.340
+Let's say it's, I don't know, five, six.
+
+00:27:50.340 --> 00:27:55.040
+If we subtracted 5 foot 6 from everyone's height here and took
+
+00:27:55.040 --> 00:27:56.540
+the new average,
+
+00:27:56.540 --> 00:28:00.160
+what would the new average be?
+
+00:28:00.160 --> 00:28:01.160
+Yeah?
+
+00:28:01.420 --> 00:28:02.420
+0.
+
+00:28:02.760 --> 00:28:03.760
+OK.
+
+00:28:04.120 --> 00:28:06.980
+And this is just another way of saying the fact that we've used
+
+00:28:06.980 --> 00:28:09.700
+in lots of derivations throughout the semester, which
+
+00:28:09.700 --> 00:28:13.900
+is that n times the average of a data set is just equal to the
+
+00:28:13.900 --> 00:28:18.880
+sum of the data set. Okay, and so we are going to
+
+00:28:18.880 --> 00:28:23.200
+mean center our data set first, okay
+
+00:28:23.200 --> 00:28:28.620
+And so now suppose let me just write this down suppose X is an
+
+00:28:28.620 --> 00:28:31.620
+N by D matrix
+
+00:28:33.520 --> 00:28:40.270
+X tilde will be an N by D matrix
+
+00:28:41.520 --> 00:28:43.020
+Whose columns
+
+00:28:45.160 --> 00:28:46.800
+are mean-centered
+
+00:28:46.800 --> 00:28:51.700
+have
+
+00:28:51.700 --> 00:28:55.560
+a mean of 0.
+
+00:28:59.240 --> 00:29:01.490
+Here's a question.
+
+00:29:04.340 --> 00:29:06.660
+Can you tell me the value of this expression? So
+
+00:29:06.660 --> 00:29:12.500
+suppose
+
+00:29:12.500 --> 00:29:17.000
+x tilde is this mean centered data matrix,
+
+00:29:18.360 --> 00:29:20.180
+n by d.
+
+00:29:20.180 --> 00:29:22.740
+And suppose the one vector,
+
+00:29:22.740 --> 00:29:25.300
+as you might guess, is a vector whose every component is equal
+
+00:29:25.300 --> 00:29:26.800
+to 1.
+
+00:29:28.120 --> 00:29:31.870
+What do you think this expression results in?
+
+00:29:32.080 --> 00:29:33.080
+x,
+
+00:29:33.540 --> 00:29:35.940
+from now on, instead of saying x tilde, I'm just going to say x.
+
+00:29:35.940 --> 00:29:41.100
+What is x transpose times the 1 vector?
+
+00:29:41.100 --> 00:29:42.660
+Sum of every column.
+
+00:29:42.660 --> 00:29:44.620
+Good. It's the sum of every column of
+
+00:29:44.620 --> 00:29:45.540
+this x,
+
+00:29:45.540 --> 00:29:47.790
+which is what?
+
+00:29:49.840 --> 00:29:50.840
+Pardon?
+
+00:29:52.060 --> 00:29:53.560
+Just the.
+
+00:29:54.080 --> 00:29:55.080
+Here,
+
+00:29:55.520 --> 00:29:57.900
+let me put it this way.
+
+00:29:57.900 --> 00:30:02.400
+Something on this page tells us the sum of every column of x.
+
+00:30:03.120 --> 00:30:05.020
+I know the sum of x's first column.
+
+00:30:05.020 --> 00:30:06.680
+I know the sum of x is second column.
+
+00:30:06.680 --> 00:30:07.500
+What is it?
+
+00:30:07.500 --> 00:30:08.480
+Yeah? It would be 0.
+
+00:30:08.480 --> 00:30:09.240
+0, why?
+
+00:30:09.240 --> 00:30:11.560
+Because if the mean is 0, then they have to sum to 0.
+
+00:30:11.560 --> 00:30:12.560
+Exactly.
+
+00:30:12.560 --> 00:30:15.820
+Here, the whole assumption is that we started with the data
+
+00:30:15.820 --> 00:30:17.300
+set that lives somewhere here.
+
+00:30:17.300 --> 00:30:20.260
+And from the first column, we subtracted the average of the
+
+00:30:20.260 --> 00:30:21.120
+first column.
+
+00:30:21.120 --> 00:30:23.520
+From the second column, we subtracted the average of the
+
+00:30:23.520 --> 00:30:25.100
+second column. So now our data lives here.
+
+00:30:26.080 --> 00:30:30.340
+If I took all of these new x-axis values, which are my
+
+00:30:30.340 --> 00:30:33.180
+centered body masses, and averaged them, I'd get 0.
+
+00:30:33.180 --> 00:30:36.400
+Which means if I summed them, I would also get 0.
+
+00:30:36.400 --> 00:30:39.340
+And if I summed the new y-axis values,
+
+00:30:39.340 --> 00:30:40.520
+I'd also get 0.
+
+00:30:40.520 --> 00:30:44.270
+Why is it the transpose?
+
+00:30:44.820 --> 00:30:46.000
+Because remember,
+
+00:30:46.000 --> 00:30:48.740
+when you multiply a matrix by a vector,
+
+00:30:48.740 --> 00:30:50.900
+one interpretation is that you're taking the dot products
+
+00:30:50.900 --> 00:30:52.980
+of the rows of this with the vector.
+
+00:30:52.980 --> 00:30:55.940
+But the rows of x transpose are the columns of x.
+
+00:30:55.940 --> 00:30:56.940
+OK,
+
+00:31:01.180 --> 00:31:05.820
+sum of row one of x,
+
+00:31:09.820 --> 00:31:13.800
+those are all 0.
+
+00:31:17.680 --> 00:31:20.940
+Are you comfortable with how we do the mean centering process?
+
+00:31:20.940 --> 00:31:23.000
+From the first column, you subtract the average of the
+
+00:31:23.000 --> 00:31:24.760
+first column. From the second column,
+
+00:31:25.180 --> 00:31:29.680
+you subtract the average of the second column.
+
+00:31:32.780 --> 00:31:38.760
+Subtract 200 grams or 2,000 grams from average
+
+00:31:38.760 --> 00:31:40.260
+of 4,000.
+
+00:31:44.380 --> 00:31:47.640
+Are we comfortable with this mean centric process and what
+
+00:31:47.640 --> 00:31:49.660
+that means for our data set?
+
+00:31:49.660 --> 00:31:50.660
+Yeah. So in this case,
+
+00:31:50.940 --> 00:31:54.780
+is one column like the x-axis, and one's the y-axis?
+
+00:31:54.780 --> 00:31:56.020
+Currently, yes. OK.
+
+00:31:56.020 --> 00:31:57.020
+Yeah.
+
+00:31:59.920 --> 00:32:00.920
+Remember,
+
+00:32:01.340 --> 00:32:05.780
+we need to use the x- and y-axes if we want to draw two features,
+
+00:32:05.780 --> 00:32:08.340
+but none of these are a y-variable.
+
+00:32:08.340 --> 00:32:11.180
+The letter y is not going to appear as a vector anywhere in
+
+00:32:11.180 --> 00:32:12.680
+today's lecture.
+
+00:32:13.800 --> 00:32:15.900
+Because y typically means something we're trying to
+
+00:32:15.900 --> 00:32:16.500
+predict.
+
+00:32:16.500 --> 00:32:18.460
+We're not predicting anything here.
+
+00:32:18.460 --> 00:32:19.460
+OK.
+
+00:32:19.940 --> 00:32:23.960
+So now the goal is to try and figure out the optimal vector to
+
+00:32:23.960 --> 00:32:25.460
+project onto.
+
+00:32:25.900 --> 00:32:28.780
+So we have this data set.
+
+00:32:28.780 --> 00:32:29.780
+Again,
+
+00:32:29.900 --> 00:32:34.500
+now we get to assume it's mean centered of vectors.
+
+00:32:34.500 --> 00:32:36.540
+We can first think of them as points.
+
+00:32:36.540 --> 00:32:39.540
+They live somewhere here.
+
+00:32:49.780 --> 00:32:53.100
+Let's call this the vector x1.
+
+00:32:53.100 --> 00:32:57.140
+This is going to be a slightly strange notation, but I'm going
+
+00:32:57.140 --> 00:33:01.980
+to use x tilde i to represent rho i
+
+00:33:01.980 --> 00:33:05.220
+of the matrix x tilde.
+
+00:33:05.220 --> 00:33:09.800
+Now it's weird because this is a vector,
+
+00:33:09.800 --> 00:33:12.220
+but it's just like this notation is a little weird to like write
+
+00:33:12.220 --> 00:33:14.220
+the tilde and then also write the vector half.
+
+00:33:14.220 --> 00:33:15.740
+So I'm just gonna write the w,
+
+00:33:15.740 --> 00:33:17.240
+but that's a vector.
+
+00:33:17.240 --> 00:33:20.980
+So you can think of that as x1,
+
+00:33:20.980 --> 00:33:23.160
+this is the vector x2,
+
+00:33:23.160 --> 00:33:25.120
+this is the vector x3,
+
+00:33:25.120 --> 00:33:27.700
+and so on and so forth.
+
+00:33:27.700 --> 00:33:29.200
+Our goal,
+
+00:33:29.460 --> 00:33:33.740
+as we described earlier, is to find the best line to project
+
+00:33:33.740 --> 00:33:34.740
+onto.
+
+00:33:35.020 --> 00:33:37.240
+Do we agree with that? We're trying to find the best line to
+
+00:33:37.240 --> 00:33:38.340
+project onto,
+
+00:33:38.340 --> 00:33:42.240
+which is equivalent to finding the best vector to project onto.
+
+00:33:53.980 --> 00:33:59.640
+Goal, find the best vector
+
+00:33:59.640 --> 00:34:03.700
+v to project onto,
+
+00:34:05.060 --> 00:34:06.060
+OK?
+
+00:34:09.640 --> 00:34:12.680
+So are we comfortable with this setup?
+
+00:34:12.680 --> 00:34:16.980
+The reason I'm taking my time to work this out is because we
+
+00:34:16.980 --> 00:34:19.880
+haven't looked at a problem in these terms before.
+
+00:34:19.880 --> 00:34:20.880
+Before,
+
+00:34:20.880 --> 00:34:23.480
+if we were ever projecting onto something,
+
+00:34:23.480 --> 00:34:25.320
+we knew what we were projecting onto.
+
+00:34:25.320 --> 00:34:28.120
+We were given the column space of x, or we were given a vector
+
+00:34:28.120 --> 00:34:29.120
+to project onto.
+
+00:34:29.120 --> 00:34:29.960
+Here,
+
+00:34:29.960 --> 00:34:33.840
+the thing we are given is lots of data vectors that are these
+
+00:34:33.840 --> 00:34:34.920
+vectors,
+
+00:34:35.140 --> 00:34:36.800
+x to the i.
+
+00:34:36.800 --> 00:34:40.800
+What we don't yet have is the best vector to project onto.
+
+00:34:40.800 --> 00:34:43.460
+So that is the unknown. The unknown thing here is this
+
+00:34:43.460 --> 00:34:45.680
+v. I want to try and figure out the
+
+00:34:45.680 --> 00:34:50.120
+vector to project on to so that my Projection errors are as
+
+00:34:50.120 --> 00:34:51.520
+small as possible
+
+00:34:51.520 --> 00:34:53.960
+Okay, which again I'm gonna formalize with the formula in
+
+00:34:53.960 --> 00:34:58.980
+just a second Let me zoom in on just one Picture here.
+
+00:34:58.980 --> 00:35:01.640
+Let's pretend this is
+
+00:35:01.640 --> 00:35:03.890
+X tilde I
+
+00:35:05.100 --> 00:35:08.280
+Which let me treat as a vector from the origin and let's
+
+00:35:08.280 --> 00:35:12.200
+suppose this is my vector V
+
+00:35:12.200 --> 00:35:17.450
+If I just have one data point,
+
+00:35:17.800 --> 00:35:18.520
+remember,
+
+00:35:18.520 --> 00:35:20.820
+v is the unknown thing here.
+
+00:35:20.820 --> 00:35:25.780
+If I have to pick v so that the projection error of xi onto v is
+
+00:35:25.780 --> 00:35:27.500
+as small as possible,
+
+00:35:27.500 --> 00:35:30.300
+what should I make v?
+
+00:35:30.300 --> 00:35:33.140
+If there only exists one row in our data set,
+
+00:35:33.140 --> 00:35:34.900
+and v could be anything,
+
+00:35:34.900 --> 00:35:35.860
+what should I make v?
+
+00:35:35.860 --> 00:35:36.860
+xi. Yeah.
+
+00:35:37.280 --> 00:35:40.360
+If I can control where v is,
+
+00:35:40.360 --> 00:35:45.610
+I should just make it live along the same line as xi or x1 here.
+
+00:35:46.000 --> 00:35:47.720
+Then there would be no error.
+
+00:35:47.720 --> 00:35:48.920
+Do we agree?
+
+00:35:48.920 --> 00:35:49.860
+OK. The thing is, there's going to
+
+00:35:49.860 --> 00:35:52.540
+be some error, because not all the data points live on the same
+
+00:35:52.540 --> 00:35:54.120
+line. And so we're going to have to
+
+00:35:54.120 --> 00:35:58.620
+find the vector along which the errors are small on average.
+
+00:35:59.580 --> 00:36:00.580
+OK?
+
+00:36:00.660 --> 00:36:03.760
+So let's consider this situation, where I have some
+
+00:36:03.760 --> 00:36:06.840
+arbitrary vector v that I'm projecting onto,
+
+00:36:06.840 --> 00:36:11.880
+I want to write out a formula for the projection, which I'll
+
+00:36:11.880 --> 00:36:13.660
+call P i.
+
+00:36:13.660 --> 00:36:14.560
+Visually,
+
+00:36:14.560 --> 00:36:19.440
+the projected point will probably live somewhere like
+
+00:36:19.440 --> 00:36:21.040
+there. Does that roughly feel right to
+
+00:36:21.040 --> 00:36:22.040
+us?
+
+00:36:22.240 --> 00:36:26.400
+Again, why did I pick this point?
+
+00:36:26.400 --> 00:36:29.940
+What visual property does this have?
+
+00:36:29.940 --> 00:36:31.940
+You can draw an orthogonal line. OK, once again,
+
+00:36:31.940 --> 00:36:32.940
+yeah. The error,
+
+00:36:33.440 --> 00:36:36.180
+which is this thing, is perpendicular to what we
+
+00:36:36.180 --> 00:36:37.680
+projected onto.
+
+00:36:38.260 --> 00:36:41.800
+And why don't we call this projected vector that started
+
+00:36:41.800 --> 00:36:45.550
+from the origin p i.
+
+00:36:46.000 --> 00:36:50.620
+And what I want to do is I want to write a formula for p i in
+
+00:36:50.620 --> 00:36:52.740
+terms of x i and v.
+
+00:36:52.740 --> 00:36:54.400
+So now this is a problem we've seen.
+
+00:36:54.400 --> 00:36:56.440
+I have one vector that I'm projecting,
+
+00:36:56.440 --> 00:36:58.660
+x i of the vector I'm projecting onto, v.
+
+00:36:58.660 --> 00:37:03.420
+What was the formula for the projection of xi onto v?
+
+00:37:11.300 --> 00:37:16.080
+What was the formula for that from way back at the start of
+
+00:37:16.080 --> 00:37:17.580
+the semester?
+
+00:37:18.760 --> 00:37:22.420
+Yeah? I'm going to be x dot p over p dot p times p.
+
+00:37:22.420 --> 00:37:22.960
+Good,
+
+00:37:22.960 --> 00:37:28.840
+it's xi dot v over v dot v all
+
+00:37:28.840 --> 00:37:30.340
+times v.
+
+00:37:36.520 --> 00:37:39.260
+Now, since we're in the process of setting up the problem
+
+00:37:39.260 --> 00:37:41.380
+ourselves and we realize
+
+00:37:41.380 --> 00:37:44.740
+that what we are really trying to do is find the best line to
+
+00:37:44.740 --> 00:37:50.380
+project onto, it doesn't really matter what the length of v is.
+
+00:37:50.700 --> 00:37:56.660
+Like v's length is irrelevant if v's length is 5, or it's 10,
+
+00:37:56.720 --> 00:37:57.900
+or it's 20.
+
+00:37:57.900 --> 00:38:00.360
+In all cases, I'm going to end up with the same p i's.
+
+00:38:00.360 --> 00:38:04.160
+The thing that's different is the multiplier on v to get p i.
+
+00:38:06.200 --> 00:38:10.940
+Sort of what I'm getting at is the projection, if you call this
+
+00:38:10.940 --> 00:38:11.940
+xi,
+
+00:38:13.180 --> 00:38:17.280
+onto this vector and onto this vector,
+
+00:38:17.280 --> 00:38:21.030
+the projection onto both of these vectors is the same.
+
+00:38:21.160 --> 00:38:22.600
+Do you agree?
+
+00:38:22.600 --> 00:38:25.520
+In both cases, the projection is a scalar multiple of the blue
+
+00:38:25.520 --> 00:38:27.080
+vector or the red vector,
+
+00:38:27.080 --> 00:38:29.220
+and it's going to be this.
+
+00:38:29.220 --> 00:38:32.320
+No matter how long the vector we projected onto was, we get the
+
+00:38:32.320 --> 00:38:33.800
+same projection.
+
+00:38:33.800 --> 00:38:37.300
+All that changes is how much you have to multiply the base I'll
+
+00:38:37.300 --> 00:38:38.760
+have to get the projection,
+
+00:38:38.760 --> 00:38:39.480
+OK?
+
+00:38:39.480 --> 00:38:43.040
+So if we want to make the math as simple as possible,
+
+00:38:43.040 --> 00:38:47.540
+what should we assume about v?
+
+00:38:52.280 --> 00:38:56.020
+What's the easiest assumption if we just want to make these
+
+00:38:56.020 --> 00:38:57.460
+formulas slightly more simple?
+
+00:38:57.460 --> 00:38:58.760
+OK, are we going to say something?
+
+00:38:58.760 --> 00:39:00.280
+AUDIENCE MEMBER 1, Mm, unit vector.
+
+00:39:00.280 --> 00:39:04.300
+Yeah, why don't we just make v a unit vector?
+
+00:39:04.300 --> 00:39:09.400
+Then this becomes just xi dot v
+
+00:39:09.400 --> 00:39:11.640
+times v.
+
+00:39:15.970 --> 00:39:21.970
+So now we have a formula for our projected data point.
+
+00:39:23.040 --> 00:39:28.780
+So pi is equal to the dot product of xi with
+
+00:39:28.780 --> 00:39:31.780
+v all times v.
+
+00:39:33.240 --> 00:39:37.520
+And our goal is to minimize.
+
+00:39:37.520 --> 00:39:41.270
+What exactly are we minimizing? But this is the projection.
+
+00:39:41.380 --> 00:39:46.580
+What do we want to be small about the projections?
+
+00:39:46.580 --> 00:39:51.830
+What would we like to be as small as possible?
+
+00:39:53.320 --> 00:39:53.940
+Yeah?
+
+00:39:53.940 --> 00:39:54.600
+The error.
+
+00:39:54.600 --> 00:39:56.360
+The error. What's the error for this one
+
+00:39:56.360 --> 00:39:57.360
+projection?
+
+00:40:04.680 --> 00:40:07.000
+What's the error for this one projection?
+
+00:40:07.000 --> 00:40:07.600
+Yeah, go.
+
+00:40:07.600 --> 00:40:09.260
+It would be v minus p,
+
+00:40:09.260 --> 00:40:10.760
+I think.
+
+00:40:11.200 --> 00:40:12.200
+Close.
+
+00:40:12.460 --> 00:40:14.560
+It's not v minus p.
+
+00:40:14.560 --> 00:40:15.560
+It would be x minus p.
+
+00:40:15.560 --> 00:40:20.060
+Yeah, it's the xi minus the vector pi.
+
+00:40:20.420 --> 00:40:23.240
+I want the length of that vector to be small.
+
+00:40:23.240 --> 00:40:25.140
+And as we've seen, it's easier to work with the squared length
+
+00:40:25.140 --> 00:40:27.600
+of a vector, so I also want that to be small.
+
+00:40:27.600 --> 00:40:28.940
+The thing is,
+
+00:40:28.940 --> 00:40:34.190
+I have lots of xi's, but just one v.
+
+00:40:35.280 --> 00:40:37.300
+I want this thing to be small.
+
+00:40:37.300 --> 00:40:41.040
+But I want it to be small, in general, across my whole data
+
+00:40:41.040 --> 00:40:42.400
+set. So how do you think I adjust
+
+00:40:42.400 --> 00:40:43.400
+this
+
+00:40:45.320 --> 00:40:49.760
+to represent the fact that I have n data points, not just
+
+00:40:49.760 --> 00:40:50.360
+one?
+
+00:40:50.360 --> 00:40:54.860
+What do I do with this?
+
+00:40:55.240 --> 00:40:55.900
+Yeah,
+
+00:40:55.900 --> 00:40:57.240
+were you raising your hand?
+
+00:40:57.240 --> 00:40:58.080
+OK, OK.
+
+00:40:58.080 --> 00:40:58.900
+Summation?
+
+00:40:58.900 --> 00:41:02.060
+Yeah, exactly. Why don't I just sum this across
+
+00:41:02.060 --> 00:41:05.060
+my whole data set?
+
+00:41:05.340 --> 00:41:08.540
+And not that you really need to, but just so it mimics things
+
+00:41:08.540 --> 00:41:11.470
+we've seen before, we can also multiply by 1 over n.
+
+00:41:11.470 --> 00:41:15.660
+So I want to minimize mean squared
+
+00:41:15.660 --> 00:41:20.740
+orthogonal error.
+
+00:41:23.480 --> 00:41:25.620
+Mean squared orthogonal error.
+
+00:41:25.620 --> 00:41:27.960
+I want that to be as small as possible.
+
+00:41:27.960 --> 00:41:31.320
+And so really, I'm looking for the line that minimizes mean
+
+00:41:31.320 --> 00:41:33.570
+squared orthogonal error.
+
+00:41:34.000 --> 00:41:35.680
+The thing is,
+
+00:41:35.680 --> 00:41:37.680
+this right now isn't a function of v.
+
+00:41:37.680 --> 00:41:38.680
+v.
+
+00:41:38.960 --> 00:41:42.360
+The one thing we get to control, which is the vector v,
+
+00:41:42.360 --> 00:41:44.420
+doesn't appear here.
+
+00:41:44.420 --> 00:41:49.670
+How do I get it to appear?
+
+00:41:50.060 --> 00:41:55.700
+Well, I can substitute in the relationship up here.
+
+00:41:59.080 --> 00:42:03.580
+xi dot v times v squared.
+
+00:42:03.760 --> 00:42:07.080
+And now this is a function of our unknown,
+
+00:42:07.080 --> 00:42:09.360
+which is v. The xi's, remember, those are
+
+00:42:09.360 --> 00:42:10.720
+given to us. They're the data that we've
+
+00:42:10.720 --> 00:42:11.400
+collected.
+
+00:42:11.400 --> 00:42:13.200
+The unknown thing is v.
+
+00:42:13.200 --> 00:42:17.640
+I'm going to call this a new function of v.
+
+00:42:17.640 --> 00:42:21.720
+And the general term for a function you're minimizing is an
+
+00:42:21.720 --> 00:42:23.220
+objective function.
+
+00:42:26.340 --> 00:42:26.940
+Now,
+
+00:42:26.940 --> 00:42:29.400
+you might say, hold up. Why didn't you use r,
+
+00:42:29.400 --> 00:42:32.900
+like for mean squared error?
+
+00:42:32.900 --> 00:42:35.620
+Remember, there's no loss function here, because I'm not
+
+00:42:35.620 --> 00:42:38.660
+predicting anything. This is like a different type of
+
+00:42:38.660 --> 00:42:40.520
+optimization problem.
+
+00:42:41.060 --> 00:42:44.160
+And r and mean squared error and empirical risk,
+
+00:42:44.160 --> 00:42:47.860
+those are all terms we use in the construct
+
+00:42:47.860 --> 00:42:50.680
+of making optimal predictions. But again, we're not predicting
+
+00:42:50.680 --> 00:42:53.100
+anything. We're trying to find a line such
+
+00:42:53.100 --> 00:42:55.760
+that when we project onto it, the orthogonal projection errors
+
+00:42:55.760 --> 00:42:59.280
+are small on average. So that's a different goal, so
+
+00:42:59.280 --> 00:43:01.180
+I'm not going to use the same letter I used before.
+
+00:43:01.180 --> 00:43:03.740
+I'm just going to say that this is some objective function.
+
+00:43:03.740 --> 00:43:05.320
+OK,
+
+00:43:08.100 --> 00:43:14.000
+so which v
+
+00:43:14.000 --> 00:43:19.880
+minimizes the
+
+00:43:19.880 --> 00:43:21.380
+surjective function?
+
+00:43:21.660 --> 00:43:23.500
+That's the question.
+
+00:43:23.500 --> 00:43:27.250
+How do we minimize this?
+
+00:43:31.060 --> 00:43:34.620
+Okay, so because I don't want to spend the last 30 minutes we
+
+00:43:34.620 --> 00:43:36.880
+have together with algebra, I'm just going to tell you what
+
+00:43:36.880 --> 00:43:37.880
+happens.
+
+00:43:38.240 --> 00:43:41.480
+And then we can use the results to look at slightly more
+
+00:43:41.480 --> 00:43:42.620
+interesting things.
+
+00:43:42.620 --> 00:43:44.220
+The details are in the notes.
+
+00:43:44.220 --> 00:43:46.560
+There's two intermediate stages here.
+
+00:43:46.560 --> 00:43:48.060
+The first,
+
+00:43:55.600 --> 00:43:57.820
+and just because I know someone will ask, no, I'm not going to
+
+00:43:57.820 --> 00:44:00.420
+ask the specific steps of this derivation on the exam.
+
+00:44:00.420 --> 00:44:03.200
+But you should still know about it because it's cool.
+
+00:44:03.200 --> 00:44:06.200
+The first intermediate result you end up at
+
+00:44:07.080 --> 00:44:10.260
+is that this function that we're minimizing
+
+00:44:10.260 --> 00:44:14.740
+is equal to a constant minus, s,
+
+00:44:14.740 --> 00:44:17.620
+make sure I get this right here,
+
+00:44:17.620 --> 00:44:18.580
+1 over n,
+
+00:44:18.580 --> 00:44:21.040
+a constant that doesn't involve v, that is,
+
+00:44:21.040 --> 00:44:25.420
+times the sum of
+
+00:44:25.420 --> 00:44:31.080
+xi dot v's
+
+00:44:31.080 --> 00:44:32.080
+squared.
+
+00:44:35.280 --> 00:44:38.280
+What does this mean?
+
+00:44:43.060 --> 00:44:46.060
+What does this mean?
+
+00:44:51.920 --> 00:44:55.340
+Try and think about how this is related to that diagram I showed
+
+00:44:55.340 --> 00:44:58.220
+you earlier, where it would change the angle.
+
+00:44:58.220 --> 00:45:01.180
+And one thing being spread out meant the other thing being
+
+00:45:01.180 --> 00:45:02.180
+small.
+
+00:45:04.020 --> 00:45:06.100
+What was the consequence of that? Yeah.
+
+00:45:06.100 --> 00:45:08.960
+Isn't that right term the formula for variance?
+
+00:45:08.960 --> 00:45:09.960
+Yeah.
+
+00:45:12.080 --> 00:45:16.580
+Let me again want to minimize.
+
+00:45:20.520 --> 00:45:23.520
+And so what I'm saying is if you take the objective function that
+
+00:45:23.520 --> 00:45:25.900
+we wanted to minimize, remember our goal is to find the v that
+
+00:45:25.900 --> 00:45:26.900
+minimizes
+
+00:45:28.460 --> 00:45:31.360
+mean squared orthogonal error.
+
+00:45:31.360 --> 00:45:35.000
+And if you write this term as the dot product of it with
+
+00:45:35.000 --> 00:45:35.700
+itself,
+
+00:45:35.700 --> 00:45:37.260
+and then do some manipulation,
+
+00:45:37.260 --> 00:45:39.460
+you end up seeing that it's a bunch of stuff that only depends
+
+00:45:39.460 --> 00:45:45.460
+on the x's minus 1 over n times the sum of xi dot v's squared.
+
+00:45:46.480 --> 00:45:49.880
+Why is the sum gone from the first line?
+
+00:45:49.880 --> 00:45:52.140
+Because I'm bad at math.
+
+00:45:52.140 --> 00:45:52.940
+It's supposed to be there.
+
+00:45:52.940 --> 00:45:53.940
+Thanks.
+
+00:45:58.000 --> 00:45:59.000
+Good.
+
+00:46:00.780 --> 00:46:02.280
+And now,
+
+00:46:02.300 --> 00:46:06.940
+our claim is that this piece is the variance
+
+00:46:06.940 --> 00:46:10.690
+of the new feature values.
+
+00:46:17.800 --> 00:46:21.360
+Remember, the new feature values are just the dot product of the
+
+00:46:21.360 --> 00:46:22.920
+xi's with the v's.
+
+00:46:22.920 --> 00:46:25.700
+If you go back here,
+
+00:46:25.700 --> 00:46:27.560
+that's what we were saying here.
+
+00:46:27.560 --> 00:46:30.400
+Yeah, I didn't emphasize this interpretation when we were on
+
+00:46:30.400 --> 00:46:31.340
+this slide.
+
+00:46:31.340 --> 00:46:35.100
+But if the whole point, if you go back to this slide,
+
+00:46:35.100 --> 00:46:38.800
+was to take our penguins and the data points we had for them and
+
+00:46:38.800 --> 00:46:41.180
+describe them with one number,
+
+00:46:41.180 --> 00:46:45.840
+that one number is the dot product of the original data
+
+00:46:45.840 --> 00:46:48.420
+vector with this direction vector.
+
+00:46:48.420 --> 00:46:49.780
+These numbers,
+
+00:46:49.780 --> 00:46:52.100
+the 1.11 and the 2.11
+
+00:46:52.100 --> 00:46:57.300
+and the negative 2.62, So those are the dot products of
+
+00:46:57.300 --> 00:46:59.820
+the penguin's centered feature vector,
+
+00:46:59.820 --> 00:47:03.560
+like that penguin's x till the i,
+
+00:47:03.560 --> 00:47:05.660
+with the v we projected onto.
+
+00:47:05.660 --> 00:47:10.240
+So those highlighted numbers are the same as these highlighted
+
+00:47:10.240 --> 00:47:11.240
+numbers.
+
+00:47:12.040 --> 00:47:15.940
+These are the new feature values for our penguin.
+
+00:47:15.940 --> 00:47:20.760
+And so my claim is that this expression tells us the variance
+
+00:47:20.760 --> 00:47:24.300
+of the new feature values?
+
+00:47:24.300 --> 00:47:24.780
+OK,
+
+00:47:24.780 --> 00:47:29.840
+can you remind me what the definition of variance was in
+
+00:47:29.840 --> 00:47:31.380
+general,
+
+00:47:31.860 --> 00:47:34.820
+separate from this question or this inquiry?
+
+00:47:34.820 --> 00:47:37.560
+What is the variance of a data set?
+
+00:47:37.560 --> 00:47:40.100
+Is it like how spread out it is? Good, but like I mean in terms
+
+00:47:40.100 --> 00:47:43.940
+of a formula that you could describe in English.
+
+00:47:43.940 --> 00:47:46.080
+Standard deviation squared.
+
+00:47:46.080 --> 00:47:49.080
+But what's the standard deviation?
+
+00:47:53.400 --> 00:47:58.600
+OK, the variance is the sum of the squared distances from the
+
+00:47:58.600 --> 00:47:59.200
+mean.
+
+00:47:59.200 --> 00:48:01.420
+So how would we find the variance of our height?
+
+00:48:01.420 --> 00:48:03.780
+We'd find our average height, which I said hypothetically was
+
+00:48:03.780 --> 00:48:05.760
+5'6". What we would do is take the
+
+00:48:05.760 --> 00:48:09.020
+difference between everyone's height and 5'6", square those
+
+00:48:09.020 --> 00:48:10.020
+differences,
+
+00:48:10.540 --> 00:48:12.380
+add them up, and divide by n.
+
+00:48:12.380 --> 00:48:15.700
+So this sort of looks like that, right? It looks like the sum of
+
+00:48:15.700 --> 00:48:17.660
+a bunch of things squared divided by n.
+
+00:48:17.660 --> 00:48:22.380
+The only difference is that I have the values, but there's no
+
+00:48:22.380 --> 00:48:25.100
+minus of mean here.
+
+00:48:25.100 --> 00:48:28.540
+It feels like there should also be minus something that is the
+
+00:48:28.540 --> 00:48:30.560
+average of these new feature values.
+
+00:48:30.560 --> 00:48:34.080
+But the average of the new feature values is 0.
+
+00:48:34.080 --> 00:48:37.180
+And that has to do with the fact that we centered the original
+
+00:48:37.180 --> 00:48:38.560
+data set.
+
+00:48:38.560 --> 00:48:41.560
+There's, again, more details about this in the notes.
+
+00:48:42.080 --> 00:48:44.660
+But this is the variance of the new feature values.
+
+00:48:44.660 --> 00:48:48.980
+So because there's a minus sign on here,
+
+00:48:48.980 --> 00:48:51.580
+what this means is that minimizing the mean squared
+
+00:48:51.580 --> 00:48:55.520
+orthogonal projection error is the same as maximizing the
+
+00:48:55.520 --> 00:48:57.780
+variance of the new feature values.
+
+00:48:57.780 --> 00:49:01.530
+If there's a plus here,
+
+00:49:01.600 --> 00:49:04.400
+then that would mean minimizing the mean squared orthogonal
+
+00:49:04.400 --> 00:49:08.740
+projection error is the same as minimizing the variance.
+
+00:49:08.740 --> 00:49:10.860
+But because there's a minus here, if we want this to be
+
+00:49:10.860 --> 00:49:11.860
+small,
+
+00:49:14.100 --> 00:49:18.040
+that's the same as the thing without the minus being big.
+
+00:49:18.040 --> 00:49:19.200
+Do we agree with that?
+
+00:49:19.200 --> 00:49:25.200
+Minimizing f of x is the same as maximizing negative f of x.
+
+00:49:29.420 --> 00:49:33.580
+This function's minimizer and this function's maximizer are at
+
+00:49:33.580 --> 00:49:35.830
+the same place. Yeah.
+
+00:49:36.900 --> 00:49:37.600
+OK,
+
+00:49:37.600 --> 00:49:41.160
+so big idea,
+
+00:49:44.280 --> 00:49:45.520
+minimizing
+
+00:49:45.520 --> 00:49:51.300
+mean squared
+
+00:49:51.300 --> 00:49:53.900
+orthogonal
+
+00:49:54.560 --> 00:50:00.320
+projection error is the same thing as maximizing
+
+00:50:00.320 --> 00:50:06.040
+variance of a new
+
+00:50:06.040 --> 00:50:07.040
+feature.
+
+00:50:11.920 --> 00:50:14.780
+So again, this is just explaining
+
+00:50:14.780 --> 00:50:19.280
+why we saw that relationship in this slide.
+
+00:50:20.600 --> 00:50:23.200
+And to get there, you have to do some algebra that we don't have
+
+00:50:23.200 --> 00:50:25.450
+time for today.
+
+00:50:26.540 --> 00:50:30.290
+When these orange data points are really close together,
+
+00:50:31.220 --> 00:50:32.960
+the orthogonal projection errors are really long.
+
+00:50:32.960 --> 00:50:34.340
+We don't like that. We want the orthogonal
+
+00:50:34.340 --> 00:50:36.040
+projection errors to be short,
+
+00:50:36.040 --> 00:50:38.800
+which means having the orange points being spread out, which I
+
+00:50:38.800 --> 00:50:41.800
+think is really cool.
+
+00:50:44.160 --> 00:50:49.420
+So let's use the letters PV to denote the variance of the
+
+00:50:49.420 --> 00:50:53.820
+new
+
+00:50:53.820 --> 00:50:58.680
+feature.
+
+00:50:59.560 --> 00:51:03.340
+PV equals projected variance.
+
+00:51:04.740 --> 00:51:08.320
+The variance you get after you project all of your xi vectors
+
+00:51:08.320 --> 00:51:10.570
+onto this V.
+
+00:51:11.060 --> 00:51:15.360
+Can't you think of a way? and so like I should say our goal is
+
+00:51:15.360 --> 00:51:17.610
+need to maximize.
+
+00:51:21.100 --> 00:51:24.900
+Can you think of a way to write this expression without a
+
+00:51:24.900 --> 00:51:25.900
+summation?
+
+00:51:26.180 --> 00:51:28.740
+Like I want to write it as 1 over n times something where
+
+00:51:28.740 --> 00:51:31.740
+there's not a summation.
+
+00:51:44.300 --> 00:51:50.300
+So how do I write this without a summation?
+
+00:51:50.400 --> 00:51:51.180
+Yeah?
+
+00:51:51.180 --> 00:51:54.400
+Do you mean like x0 plus dot, dot, dot plus x0? No, I don't
+
+00:51:54.400 --> 00:51:55.960
+mean that. I mean, how about this?
+
+00:52:02.780 --> 00:52:03.460
+Yeah?
+
+00:52:03.460 --> 00:52:07.720
+It would be like the norm of p squared.
+
+00:52:07.720 --> 00:52:12.680
+But remember, p is different for each data point.
+
+00:52:13.860 --> 00:52:16.160
+But here's what I'm getting at. Where did the data points come
+
+00:52:16.160 --> 00:52:20.660
+from? Like x till the i. What is it?
+
+00:52:21.440 --> 00:52:22.300
+Yeah?
+
+00:52:22.300 --> 00:52:22.780
+Like,
+
+00:52:22.780 --> 00:52:24.020
+we had an x matrix.
+
+00:52:24.020 --> 00:52:24.720
+Yeah.
+
+00:52:24.720 --> 00:52:28.460
+So can we just do like x till the transpose and then make a
+
+00:52:28.460 --> 00:52:30.400
+matrix of the v's?
+
+00:52:30.400 --> 00:52:34.140
+Well, the v's are a vector. And it's the same v every time.
+
+00:52:34.140 --> 00:52:37.040
+Is it x tilde v?
+
+00:52:37.040 --> 00:52:38.040
+Exactly.
+
+00:52:38.560 --> 00:52:41.120
+This is all that is.
+
+00:52:41.120 --> 00:52:44.220
+Because these are the dot products of the rows of x tilde
+
+00:52:44.220 --> 00:52:45.720
+with v.
+
+00:52:46.220 --> 00:52:49.680
+But if I just took the matrix x tilde and multiplied it by v,
+
+00:52:49.680 --> 00:52:51.520
+it would give me these same dot products.
+
+00:52:51.520 --> 00:52:53.500
+Now I just need a squared here.
+
+00:52:53.500 --> 00:52:58.660
+The squared length of x tilde v is the sum of x1 dot v squared
+
+00:52:58.660 --> 00:53:02.360
+plus x2 dot v squared and so on. So these are the same thing.
+
+00:53:02.360 --> 00:53:04.380
+And so now,
+
+00:53:04.380 --> 00:53:07.680
+this sort of looks like the kind of thing that we learned how to
+
+00:53:07.680 --> 00:53:09.200
+take the gradient down
+
+00:53:09.200 --> 00:53:11.860
+if our goal is to maximize.
+
+00:53:11.860 --> 00:53:15.160
+Now we have a matrix vector operation.
+
+00:53:15.160 --> 00:53:20.520
+This also looks like 1 over n times v transpose x transpose x
+
+00:53:20.520 --> 00:53:21.520
+v.
+
+00:53:23.740 --> 00:53:28.240
+This is like a thing whose gradient we could take.
+
+00:53:28.500 --> 00:53:32.980
+It's slightly more complicated than that Now, because if our
+
+00:53:32.980 --> 00:53:36.730
+goal is to maximize this function,
+
+00:53:36.880 --> 00:53:38.800
+even if you don't look at the last line, look at the second
+
+00:53:38.800 --> 00:53:39.640
+last line,
+
+00:53:39.640 --> 00:53:42.540
+if our goal is to maximize the function,
+
+00:53:42.540 --> 00:53:45.540
+what v maximizes it?
+
+00:53:54.960 --> 00:53:58.160
+What v maximizes this function? Yeah? Maybe the negative
+
+00:53:58.160 --> 00:53:59.910
+gradient or something?
+
+00:53:59.910 --> 00:54:00.540
+Well,
+
+00:54:00.540 --> 00:54:02.380
+you might be thinking too hard about this.
+
+00:54:02.380 --> 00:54:05.580
+Pretend the matrix x is fixed.
+
+00:54:05.580 --> 00:54:11.580
+And I say, pick a v that makes this output as big as possible.
+
+00:54:11.840 --> 00:54:15.520
+What v would you tell me?
+
+00:54:15.520 --> 00:54:17.840
+Yeah, there's no maximizer to this.
+
+00:54:17.840 --> 00:54:20.240
+It's like saying, maximize a parabola.
+
+00:54:20.240 --> 00:54:23.700
+You can minimize a parabola, sure, but the bigger, you know,
+
+00:54:23.700 --> 00:54:26.120
+if I make v's components arbitrarily large, this output
+
+00:54:26.120 --> 00:54:28.100
+is going to get arbitrarily large too.
+
+00:54:28.100 --> 00:54:31.760
+So it's sort of strange, because we have to maximize a quantity
+
+00:54:31.760 --> 00:54:34.460
+that has no maximum.
+
+00:54:34.460 --> 00:54:35.520
+And that's because,
+
+00:54:35.520 --> 00:54:36.520
+remember,
+
+00:54:37.420 --> 00:54:40.060
+we have to somehow incorporate the fact that we said v would be
+
+00:54:40.060 --> 00:54:41.320
+a unit vector,
+
+00:54:41.320 --> 00:54:45.020
+which just raw maximizing this doesn't incorporate.
+
+00:54:45.020 --> 00:54:47.240
+So we have to include a constraint into the
+
+00:54:47.240 --> 00:54:48.240
+optimization,
+
+00:54:49.360 --> 00:54:50.360
+OK?
+
+00:54:51.200 --> 00:54:52.880
+But remember,
+
+00:54:55.640 --> 00:55:01.000
+we said the norm of v has to be 1, so we want to
+
+00:55:01.000 --> 00:55:06.980
+maximize 1 over n times v transpose x tilde
+
+00:55:06.980 --> 00:55:09.700
+transpose x tilde v,
+
+00:55:09.700 --> 00:55:15.260
+subject to the constraint that v is a unit vector.
+
+00:55:20.240 --> 00:55:23.160
+And because we never talked about constrained optimization,
+
+00:55:23.160 --> 00:55:27.260
+there's a way to think of a solution that doesn't require
+
+00:55:27.260 --> 00:55:30.480
+you to know how you would do constrained optimization in
+
+00:55:30.480 --> 00:55:31.260
+general.
+
+00:55:31.260 --> 00:55:33.180
+But the solution to that is in the notes.
+
+00:55:33.180 --> 00:55:34.760
+And it's something that you can understand, but we don't have
+
+00:55:34.760 --> 00:55:36.580
+time to talk about right now.
+
+00:55:36.580 --> 00:55:39.540
+So I'm just going to tell you the answer,
+
+00:55:39.540 --> 00:55:43.520
+OK? you end up with the condition
+
+00:55:43.520 --> 00:55:49.360
+x t
+
+00:55:49.360 --> 00:55:52.900
+x v
+
+00:55:52.900 --> 00:55:57.920
+is equal to
+
+00:55:57.920 --> 00:56:03.600
+f of v times v
+
+00:56:03.600 --> 00:56:08.800
+function we
+
+00:56:08.800 --> 00:56:09.740
+maximize
+
+00:56:09.740 --> 00:56:17.540
+20
+
+00:56:17.540 --> 00:56:23.360
+to explain the okay
+
+00:56:23.360 --> 00:56:26.420
+ignore the fact that this blows up like pretend I've somehow
+
+00:56:26.420 --> 00:56:31.690
+incorporated the fact that f of v is is the projected variance,
+
+00:56:32.250 --> 00:56:35.630
+but it forces the v's to be a unit vector.
+
+00:56:35.630 --> 00:56:37.350
+Once you take the gradient,
+
+00:56:37.350 --> 00:56:40.010
+set it equal to 0 of this new objective function that
+
+00:56:40.010 --> 00:56:41.710
+incorporates this constraint,
+
+00:56:41.710 --> 00:56:43.830
+we end up with this equation.
+
+00:56:43.830 --> 00:56:47.580
+What does this tell me?
+
+00:56:49.670 --> 00:56:52.950
+What does this look like?
+
+00:56:52.950 --> 00:56:53.750
+Yeah?
+
+00:56:53.750 --> 00:56:57.810
+Is it saying that x transpose of x equals f?
+
+00:56:57.810 --> 00:57:02.310
+No, it's not saying that because f returns a number.
+
+00:57:02.670 --> 00:57:03.510
+Yeah?
+
+00:57:03.510 --> 00:57:05.030
+Can you use an eigenvector?
+
+00:57:05.030 --> 00:57:05.630
+Good.
+
+00:57:05.630 --> 00:57:08.790
+So if we want to maximize this function,
+
+00:57:08.790 --> 00:57:12.540
+which eigenvector of x transpose x do we choose?
+
+00:57:19.250 --> 00:57:22.250
+Remember, the goal was to maximize the function.
+
+00:57:22.250 --> 00:57:23.050
+What we're seeing,
+
+00:57:23.050 --> 00:57:24.250
+what we see
+
+00:57:24.250 --> 00:57:28.810
+is that this function's gradient is 0 So any time v is an
+
+00:57:28.810 --> 00:57:31.050
+eigenvector of x transpose x.
+
+00:57:31.050 --> 00:57:33.910
+So if our goal is to maximize the function,
+
+00:57:33.910 --> 00:57:37.270
+which eigenvector of x transpose x do we pick?
+
+00:57:37.270 --> 00:57:38.890
+The greatest magnitude?
+
+00:57:38.890 --> 00:57:40.730
+Yeah, we pick the eigenvalue,
+
+00:57:40.730 --> 00:57:44.480
+eigenvector of x transpose x, whose eigenvalue is the largest.
+
+00:57:46.670 --> 00:57:49.550
+Is f of v the same as pv of v?
+
+00:57:49.550 --> 00:57:54.010
+It's pv of v with the constraint that it has to be a unit vector,
+
+00:57:54.010 --> 00:57:57.730
+that v has to be.
+
+00:57:57.730 --> 00:57:59.850
+I'll say constrained.
+
+00:57:59.850 --> 00:58:01.870
+It's a little vague because I didn't write down the definition
+
+00:58:01.870 --> 00:58:03.330
+of Fv.
+
+00:58:03.330 --> 00:58:05.530
+I'll just make it vague and just make it more complicated.
+
+00:58:05.530 --> 00:58:07.150
+I'll tell you what it is.
+
+00:58:07.150 --> 00:58:12.950
+It's this divided by the length of v squared,
+
+00:58:13.870 --> 00:58:16.890
+which means if you multiply the length of v by something,
+
+00:58:16.890 --> 00:58:19.190
+it also gets divided by that same length.
+
+00:58:19.190 --> 00:58:22.610
+And so this, in effect, forces it to be a unit vector.
+
+00:58:22.610 --> 00:58:23.610
+Anyways,
+
+00:58:25.010 --> 00:58:28.110
+so notice z is an eigenvector
+
+00:58:28.110 --> 00:58:33.490
+of x transpose x.
+
+00:58:34.730 --> 00:58:37.930
+But the eigenvectors of x transpose x,
+
+00:58:37.930 --> 00:58:42.430
+where have we seen those before?
+
+00:58:43.390 --> 00:58:45.530
+The eigenvectors of x transpose x,
+
+00:58:45.530 --> 00:58:48.530
+how are they relevant?
+
+00:58:51.990 --> 00:58:56.490
+How are the eigenvectors of x transpose x related to it?
+
+00:59:00.590 --> 00:59:02.840
+I don't know.
+
+00:59:03.350 --> 00:59:07.090
+What would be in the singular value of x?
+
+00:59:07.090 --> 00:59:08.650
+Exactly. In the singular value
+
+00:59:08.650 --> 00:59:12.150
+decomposition of x into u sigma v transpose,
+
+00:59:12.150 --> 00:59:15.450
+the columns of v are the eigenvectors of x transpose x.
+
+00:59:15.450 --> 00:59:19.790
+So that's why the singular value decomposition helps us with
+
+00:59:19.790 --> 00:59:22.790
+finding the best direction.
+
+00:59:23.840 --> 00:59:26.510
+So let me recap here.
+
+00:59:26.510 --> 00:59:28.010
+In short,
+
+00:59:29.330 --> 00:59:34.630
+to maximize projected variance,
+
+00:59:34.630 --> 00:59:40.470
+i.e.,
+
+00:59:40.470 --> 00:59:45.350
+to minimize mean
+
+00:59:45.350 --> 00:59:51.270
+squared orthogonal error,
+
+00:59:51.270 --> 00:59:57.210
+Choose v to
+
+00:59:57.210 --> 01:00:02.630
+be eigenvector of xtx
+
+01:00:02.630 --> 01:00:07.890
+with largest
+
+01:00:07.890 --> 01:00:10.270
+eigenvalue.
+
+01:00:16.110 --> 01:00:21.470
+If I took the SVD of x tilde equals u sigma v transpose,
+
+01:00:21.470 --> 01:00:26.610
+that means I take first row
+
+01:00:27.350 --> 01:00:32.410
+of v transpose slash the first column
+
+01:00:32.410 --> 01:00:33.930
+of v.
+
+01:00:36.710 --> 01:00:37.710
+OK,
+
+01:00:37.730 --> 01:00:38.930
+so in short,
+
+01:00:38.930 --> 01:00:40.890
+this is why the SVD is relevant.
+
+01:00:40.890 --> 01:00:45.390
+It tells us the directions along which the data is most varied,
+
+01:00:45.750 --> 01:00:48.090
+or at least the first v,
+
+01:00:48.090 --> 01:00:50.830
+that is, the first column of the matrix v,
+
+01:00:50.830 --> 01:00:55.050
+tells us the one direction along which the data is most varied.
+
+01:00:55.050 --> 01:00:58.130
+So if I go back to a scatter plot of the data,
+
+01:00:58.130 --> 01:01:02.710
+what this is saying is if I take an arbitrary data set,
+
+01:01:02.710 --> 01:01:04.810
+A random scatter plot.
+
+01:01:04.810 --> 01:01:07.090
+This fact would be true of any scatter plot you ever see for
+
+01:01:07.090 --> 01:01:08.270
+the rest of your life.
+
+01:01:08.270 --> 01:01:10.990
+And you mean center it.
+
+01:01:10.990 --> 01:01:12.070
+And try and guesstimate,
+
+01:01:12.070 --> 01:01:14.230
+OK, what direction along which,
+
+01:01:14.230 --> 01:01:16.030
+I don't know why you'd be thinking this, but you might
+
+01:01:16.030 --> 01:01:16.710
+say, hey,
+
+01:01:16.710 --> 01:01:19.010
+what direction is the data most varied along?
+
+01:01:19.010 --> 01:01:23.150
+The answer is that it's an eigenvector of x transpose x,
+
+01:01:23.150 --> 01:01:25.270
+where x is your data matrix.
+
+01:01:25.270 --> 01:01:27.590
+And it's the eigenvector with the biggest eigenvalue.
+
+01:01:27.590 --> 01:01:29.870
+That is always true.
+
+01:01:29.870 --> 01:01:32.110
+So any time you look at a scatter plot and you say, OK, it
+
+01:01:32.110 --> 01:01:35.370
+seems like it goes down into the left or down into the right or
+
+01:01:35.370 --> 01:01:37.050
+something at this angle,
+
+01:01:37.050 --> 01:01:39.950
+that angle is described by the eigenvector of X transpose X
+
+01:01:39.950 --> 01:01:41.310
+with the biggest eigenvalue.
+
+01:01:41.310 --> 01:01:45.060
+So that's what we're seeing here.
+
+01:01:45.530 --> 01:01:48.350
+So that's the long story short. The best direction comes from
+
+01:01:48.350 --> 01:01:53.330
+the eigenvector of X T X with the biggest eigenvalue.
+
+01:01:53.330 --> 01:01:56.390
+You mentioned eigenvalue with the biggest magnitude,
+
+01:01:56.770 --> 01:01:59.290
+which seemed to imply that maybe what if there's a really big
+
+01:01:59.290 --> 01:02:00.430
+negative eigenvalue?
+
+01:02:00.430 --> 01:02:02.530
+What do we do there?
+
+01:02:02.530 --> 01:02:03.490
+But actually,
+
+01:02:03.490 --> 01:02:07.610
+x transpose x's eigenvalues are all guaranteed to be
+
+01:02:07.610 --> 01:02:08.910
+non-negative.
+
+01:02:10.050 --> 01:02:12.210
+There was something in homework 10 about this.
+
+01:02:12.210 --> 01:02:13.470
+What was the term,
+
+01:02:13.470 --> 01:02:16.430
+what was the name of the property of x transpose x that
+
+01:02:16.430 --> 01:02:19.430
+guaranteed its eigenvalues were all 0 or greater?
+
+01:02:19.830 --> 01:02:24.330
+It had three words in it.
+
+01:02:26.350 --> 01:02:27.350
+Yeah.
+
+01:02:28.470 --> 01:02:30.810
+Positive semidefinite? Yes, positive semidefinite.
+
+01:02:31.270 --> 01:02:35.290
+A positive semidefinite matrix is a square matrix.
+
+01:02:37.510 --> 01:02:39.760
+Square symmetric matrix, actually.
+
+01:02:39.990 --> 01:02:43.690
+Symmetric is a prerequisite to being positive semidefinite.
+
+01:02:43.690 --> 01:02:46.530
+But it's a symmetric matrix whose i's are all 0 over
+
+01:02:46.530 --> 01:02:47.530
+greater.
+
+01:02:47.630 --> 01:02:50.890
+And you reason about in homework 10 why x transpose x is a matrix
+
+01:02:50.890 --> 01:02:52.250
+like that.
+
+01:02:52.250 --> 01:02:53.950
+If you didn't think of it that way, there's another way you
+
+01:02:53.950 --> 01:02:57.650
+could have looked at this, which is that the singular values of x
+
+01:02:57.650 --> 01:02:59.050
+in the SVD,
+
+01:02:59.050 --> 01:03:03.430
+you had to take the square roots of the eigenvalues of xtx.
+
+01:03:03.430 --> 01:03:06.810
+And if xtx had a negative eigenvalue, then we'd be taking
+
+01:03:06.810 --> 01:03:09.070
+the square root of a negative number.
+
+01:03:09.070 --> 01:03:11.130
+It seems like I would have told you about the possibility of a
+
+01:03:11.130 --> 01:03:12.710
+negative singular value,
+
+01:03:12.710 --> 01:03:15.730
+an imaginary singular value at some point.
+
+01:03:15.730 --> 01:03:18.730
+But there aren't imaginary singular values.
+
+01:03:20.970 --> 01:03:22.470
+OK, good. OK?
+
+01:03:22.750 --> 01:03:26.550
+So now we've found the single best direction along which to
+
+01:03:26.550 --> 01:03:29.050
+project our data onto.
+
+01:03:29.050 --> 01:03:32.410
+Now here's a question for you.
+
+01:03:32.410 --> 01:03:35.370
+If my, you know, all we've done so far is we've learned how to
+
+01:03:35.370 --> 01:03:37.410
+take a high dimensional data set
+
+01:03:37.410 --> 01:03:40.970
+and produce one new feature.
+
+01:03:40.970 --> 01:03:44.030
+Because v1, which is the eigenvector of xtx with the
+
+01:03:44.030 --> 01:03:45.510
+biggest eigenvalue,
+
+01:03:45.510 --> 01:03:50.010
+tells you the best one direction
+
+01:03:50.490 --> 01:03:55.550
+or the best one vector to dot product with every row of your
+
+01:03:55.550 --> 01:03:58.530
+data matrix so that those new features are as spread out as
+
+01:03:58.530 --> 01:03:59.530
+possible.
+
+01:03:59.970 --> 01:04:03.230
+What if I need to say okay well I had a 50-dimensional data set
+
+01:04:03.230 --> 01:04:06.090
+just one feature is not good enough.
+
+01:04:06.090 --> 01:04:09.430
+What if I need another vector to project onto so I produce a
+
+01:04:09.430 --> 01:04:10.930
+second feature?
+
+01:04:11.910 --> 01:04:15.660
+What's the second best direction vector?
+
+01:04:17.810 --> 01:04:18.810
+Yeah.
+
+01:04:19.770 --> 01:04:22.670
+Yeah, it feels like the answer is going to be this vector,
+
+01:04:22.670 --> 01:04:23.430
+right?
+
+01:04:23.430 --> 01:04:23.990
+Now,
+
+01:04:23.990 --> 01:04:27.090
+implicitly here we're adding in a constraint, which is that the
+
+01:04:27.090 --> 01:04:30.770
+next best direction vector we want to project onto should give
+
+01:04:30.770 --> 01:04:33.610
+us different information than the first direction vector
+
+01:04:33.610 --> 01:04:35.860
+already gave us. Because if I say,
+
+01:04:35.910 --> 01:04:39.250
+give me the second best direction to project onto
+
+01:04:39.250 --> 01:04:40.870
+with no constraints,
+
+01:04:40.870 --> 01:04:42.050
+the answer is not going to be this.
+
+01:04:42.050 --> 01:04:45.610
+It's going to be something that's like 99.9%
+
+01:04:45.610 --> 01:04:47.350
+the same as the first thing.
+
+01:04:47.350 --> 01:04:51.550
+This is also very good if this was the best direction.
+
+01:04:51.550 --> 01:04:53.890
+The orthogonal projection errors onto here
+
+01:04:53.890 --> 01:04:55.670
+are also going to be pretty small.
+
+01:04:55.670 --> 01:05:00.110
+But if I already have the first direction vectors projections,
+
+01:05:00.110 --> 01:05:02.070
+well, the second one is not really going to tell me anything
+
+01:05:02.070 --> 01:05:03.070
+new.
+
+01:05:03.540 --> 01:05:06.210
+So intuitively, it seems like the next direction vector we
+
+01:05:06.210 --> 01:05:08.880
+project onto should be perpendicular
+
+01:05:08.880 --> 01:05:12.130
+to the ones we've already seen.
+
+01:05:12.130 --> 01:05:13.630
+And conveniently,
+
+01:05:14.470 --> 01:05:16.920
+the eigenvectors of X, T, X
+
+01:05:16.920 --> 01:05:20.050
+are all perpendicular to each other as the SVD tells us.
+
+01:05:20.050 --> 01:05:23.110
+So the next best direction vector and the one after that
+
+01:05:23.110 --> 01:05:24.540
+and the one after that
+
+01:05:24.540 --> 01:05:27.330
+are all already perpendicular,
+
+01:05:27.330 --> 01:05:28.330
+okay?
+
+01:05:29.170 --> 01:05:33.530
+Now, this feels a little weird in R2,
+
+01:05:33.530 --> 01:05:37.070
+because once you've picked one direction vector,
+
+01:05:37.070 --> 01:05:38.810
+the other one is already decided.
+
+01:05:38.810 --> 01:05:41.290
+There's only one direction that's perpendicular to this.
+
+01:05:41.290 --> 01:05:45.550
+But in R3, imagine we have a cloud of points,
+
+01:05:45.550 --> 01:05:48.710
+imagine like a football-looking thing in 3D.
+
+01:05:50.090 --> 01:05:53.170
+Once you pick one direction vector to project onto, that is
+
+01:05:53.170 --> 01:05:55.570
+one line to project onto,
+
+01:05:55.570 --> 01:05:59.320
+There are still infinitely many other second-best directions.
+
+01:05:59.650 --> 01:06:02.110
+If you say, okay, I'm on a line and I need to pick a vector
+
+01:06:02.110 --> 01:06:04.870
+that's perpendicular to a line, right? Imagine, I don't know, my
+
+01:06:04.870 --> 01:06:06.330
+arm is a line.
+
+01:06:06.330 --> 01:06:09.030
+There's lots of different vectors that point in different
+
+01:06:09.030 --> 01:06:11.150
+directions that are perpendicular to my arm here,
+
+01:06:11.150 --> 01:06:11.750
+right?
+
+01:06:11.750 --> 01:06:14.590
+Like, okay, this is perpendicular to my arm, but so
+
+01:06:14.590 --> 01:06:16.690
+is this, and so is this, and so is this.
+
+01:06:16.690 --> 01:06:17.710
+And these are all different,
+
+01:06:17.710 --> 01:06:18.790
+pointing in different directions.
+
+01:06:18.790 --> 01:06:21.550
+If I've decided this is the best one direction.
+
+01:06:21.550 --> 01:06:24.270
+The second direction just needs to be perpendicular to this, but
+
+01:06:24.270 --> 01:06:26.390
+there's lots of things it could be.
+
+01:06:26.390 --> 01:06:28.630
+And then once the first two are decided, then the third is
+
+01:06:28.630 --> 01:06:30.130
+automatically determined
+
+01:06:30.230 --> 01:06:34.730
+by, say, the direction of the cross-product of the first two.
+
+01:06:48.690 --> 01:06:54.450
+So the general idea here is
+
+01:06:54.450 --> 01:06:57.590
+that new feature
+
+01:06:57.590 --> 01:07:02.450
+j comes comes from
+
+01:07:02.450 --> 01:07:07.910
+taking my center data matrix
+
+01:07:08.330 --> 01:07:13.030
+and multiplying it by vj,
+
+01:07:13.630 --> 01:07:19.530
+where this is column j of the matrix v in
+
+01:07:19.530 --> 01:07:24.270
+the singular value decomposition of x.
+
+01:07:27.190 --> 01:07:31.670
+And this new feature, I really should say, is principal
+
+01:07:31.670 --> 01:07:36.370
+component j.
+
+01:07:40.550 --> 01:07:46.170
+So if I can think of x times vj as being my
+
+01:07:46.170 --> 01:07:47.750
+new feature,
+
+01:07:48.070 --> 01:07:51.390
+this is a column with the numbers in it.
+
+01:07:51.390 --> 01:07:53.650
+That's a vector with numbers in it, and those numbers are my new
+
+01:07:53.650 --> 01:07:54.650
+feature.
+
+01:07:54.830 --> 01:07:58.580
+There's an equivalent way of thinking about this.
+
+01:08:00.990 --> 01:08:03.110
+So x times vj,
+
+01:08:03.110 --> 01:08:06.590
+in the context of the SVD, is also equal to something else.
+
+01:08:06.590 --> 01:08:11.840
+What else is it also equal to?
+
+01:08:15.750 --> 01:08:19.470
+Think in terms of the SVD. What else is this also equal to?
+
+01:08:19.470 --> 01:08:21.830
+Remember, we talked about there being groups of friends in the
+
+01:08:21.830 --> 01:08:22.710
+SVD?
+
+01:08:22.710 --> 01:08:25.750
+Sigma j uj. Sigma j uj.
+
+01:08:25.870 --> 01:08:26.870
+Good.
+
+01:08:28.050 --> 01:08:30.790
+So you could imagine a PCA question where you don't know
+
+01:08:30.790 --> 01:08:32.030
+the x or the v,
+
+01:08:32.030 --> 01:08:33.770
+but you know the sigmas
+
+01:08:33.770 --> 01:08:37.090
+and you know the v's.
+
+01:08:37.090 --> 01:08:38.870
+Sorry, the sigmas and you know the u's.
+
+01:08:38.870 --> 01:08:44.120
+And that also tells you how to make the new features.
+
+01:08:44.290 --> 01:08:46.750
+So an important picture, and this picture was in lab
+
+01:08:46.750 --> 01:08:47.750
+yesterday,
+
+01:08:48.690 --> 01:08:54.650
+is that if we start off with our original data set and
+
+01:08:54.650 --> 01:08:57.070
+center it, It may look something like this,
+
+01:08:57.070 --> 01:08:57.730
+centered,
+
+01:08:57.730 --> 01:09:01.830
+meaning that the mean in both original axes is zero.
+
+01:09:01.830 --> 01:09:04.530
+What we're doing is we're picking vectors to project that
+
+01:09:04.530 --> 01:09:05.730
+data onto.
+
+01:09:05.730 --> 01:09:07.230
+Here, v1,
+
+01:09:07.230 --> 01:09:09.430
+note that they're both drawn as unit vectors because, in
+
+01:09:09.430 --> 01:09:10.430
+general,
+
+01:09:10.650 --> 01:09:12.430
+these v's are unit vectors.
+
+01:09:12.430 --> 01:09:16.350
+v1 points in the direction that the data is most spread out on.
+
+01:09:16.350 --> 01:09:19.570
+v2 points in the direction that the data is most spread out on,
+
+01:09:19.570 --> 01:09:22.130
+subject to being perpendicular to v1.
+
+01:09:22.130 --> 01:09:25.030
+Given that we subjected you to that, There's nothing else v2
+
+01:09:25.030 --> 01:09:26.670
+could have had to be this.
+
+01:09:26.670 --> 01:09:29.890
+How we're taking our old data and turning it into these new
+
+01:09:29.890 --> 01:09:34.250
+features is we're dot producting the old feature vectors
+
+01:09:34.910 --> 01:09:37.190
+with the corresponding directions.
+
+01:09:37.730 --> 01:09:41.790
+So to go from the red data point, which says x5,
+
+01:09:41.790 --> 01:09:44.870
+in the old data set to the new data set,
+
+01:09:44.870 --> 01:09:47.430
+I'm going to take its dot product with v1,
+
+01:09:47.430 --> 01:09:50.070
+comma its dot product with v2.
+
+01:09:50.070 --> 01:09:52.290
+Same thing for x12.
+
+01:09:52.290 --> 01:09:56.050
+It's new horizontal component is its dot product with v1.
+
+01:09:56.450 --> 01:09:59.210
+And its new vertical component is its dot product with v2.
+
+01:09:59.210 --> 01:10:01.170
+Now the thing is,
+
+01:10:01.170 --> 01:10:03.630
+I started off with a data set that already only had two
+
+01:10:03.630 --> 01:10:05.710
+features in it because that's the easiest thing to visualize.
+
+01:10:05.710 --> 01:10:07.770
+But I could have done this process for a data set that
+
+01:10:07.770 --> 01:10:09.850
+started off with a million features.
+
+01:10:09.850 --> 01:10:12.750
+If I find two v vectors, v1 and v2,
+
+01:10:12.750 --> 01:10:15.390
+again taken from the eigenvectors of xtx,
+
+01:10:15.390 --> 01:10:16.090
+I could have,
+
+01:10:16.090 --> 01:10:20.070
+you know, these v vectors would then just be in R a million.
+
+01:10:20.070 --> 01:10:21.930
+If I started off with a million features,
+
+01:10:21.930 --> 01:10:25.790
+then I can still dot product every row of my data set with v1
+
+01:10:25.790 --> 01:10:29.230
+and v2 and take a million dimensional data set and bring
+
+01:10:29.230 --> 01:10:31.190
+it to R2.
+
+01:10:31.190 --> 01:10:34.830
+And that's how PCAs often use in practice.
+
+01:10:34.830 --> 01:10:38.210
+But because I started off with a data set that was originally in
+
+01:10:38.210 --> 01:10:41.070
+R2 to begin with,
+
+01:10:41.070 --> 01:10:45.850
+all PCA really did to the data set,
+
+01:10:45.850 --> 01:10:49.190
+it didn't really reduce its dimension.
+
+01:10:49.190 --> 01:10:53.150
+It went from R2 to R2, because I chose to make two features.
+
+01:10:53.150 --> 01:10:54.890
+But there is a visual effect here.
+
+01:10:54.890 --> 01:10:56.770
+The plot isn't the same on the left and right.
+
+01:10:56.770 --> 01:10:59.020
+What is different?
+
+01:11:07.310 --> 01:11:08.490
+Got rotated.
+
+01:11:08.490 --> 01:11:09.990
+Got rotated.
+
+01:11:11.370 --> 01:11:12.370
+Why?
+
+01:11:12.410 --> 01:11:15.770
+Like, make this make sense to me in the context of linear
+
+01:11:15.770 --> 01:11:18.790
+transformations and stuff like that, that we've seen so far.
+
+01:11:24.150 --> 01:11:24.770
+Yeah?
+
+01:11:24.770 --> 01:11:27.110
+Is it an orthogonal basis?
+
+01:11:27.110 --> 01:11:28.890
+Yeah, exactly. One way we can think about this
+
+01:11:28.890 --> 01:11:32.210
+is we took our original data set and multiplied it
+
+01:11:32.210 --> 01:11:35.390
+by an orthogonal matrix, V.
+
+01:11:35.390 --> 01:11:39.140
+And what does an orthogonal matrix do? It rotates.
+
+01:11:53.450 --> 01:11:54.670
+Now crucially,
+
+01:11:54.670 --> 01:11:56.630
+notice that on the right,
+
+01:11:56.630 --> 01:12:01.230
+the x-axis and y-axis are not centered body mass and centered
+
+01:12:01.230 --> 01:12:02.730
+flipper length.
+
+01:12:03.270 --> 01:12:06.050
+They're principal component one and principal component two.
+
+01:12:06.050 --> 01:12:09.450
+The numbers themselves aren't directly interpretable.
+
+01:12:09.450 --> 01:12:15.250
+Like for example, the fact that this x12's x-axis value is at
+
+01:12:15.250 --> 01:12:17.370
+like negative 1.25,
+
+01:12:17.370 --> 01:12:19.710
+that doesn't tell you anything about its body mass or its foot
+
+01:12:19.710 --> 01:12:20.950
+per length. It's like some linear
+
+01:12:20.950 --> 01:12:23.890
+combination of those things.
+
+01:12:23.890 --> 01:12:26.650
+But what we've done is we've produced these new features in a
+
+01:12:26.650 --> 01:12:30.750
+way that maximizes the variance of the original data.
+
+01:12:31.450 --> 01:12:32.430
+Now you might say, OK,
+
+01:12:32.430 --> 01:12:34.370
+let's think about this in the context of yesterday's lab.
+
+01:12:34.370 --> 01:12:34.770
+Now,
+
+01:12:34.770 --> 01:12:37.970
+we told you about the variance
+
+01:12:37.970 --> 01:12:40.490
+of principal component j.
+
+01:12:40.490 --> 01:12:42.810
+We just gave you a formula for it.
+
+01:12:42.810 --> 01:12:48.810
+And we said that it was equal to the sigma j squared over m.
+
+01:12:49.710 --> 01:12:52.070
+Does this seem familiar for yesterday's lab?
+
+01:12:52.070 --> 01:12:54.250
+If you want.
+
+01:12:54.250 --> 01:12:56.090
+Let's pretend we didn't already know that.
+
+01:12:56.090 --> 01:13:01.710
+So the variance of principal component
+
+01:13:01.710 --> 01:13:02.710
+J,
+
+01:13:05.650 --> 01:13:07.810
+we already have a formula for that.
+
+01:13:07.810 --> 01:13:12.830
+It's the projected variance PV of VJ,
+
+01:13:13.330 --> 01:13:16.670
+which I wrote down a formula for somewhere back here.
+
+01:13:16.670 --> 01:13:19.770
+It's this if I plug in VJ.
+
+01:13:19.770 --> 01:13:22.870
+This was already telling me earlier today the variance of
+
+01:13:22.870 --> 01:13:26.330
+the new feature values when I project on to the vector v.
+
+01:13:26.330 --> 01:13:28.810
+So why don't I bring that back over here
+
+01:13:28.810 --> 01:13:34.790
+and write 1 over n times the squared length of x times
+
+01:13:34.790 --> 01:13:35.790
+vj.
+
+01:13:36.590 --> 01:13:42.590
+But the SVD tells me x times vj is also what?
+
+01:13:46.150 --> 01:13:49.150
+What is this also?
+
+01:13:52.610 --> 01:13:54.670
+Yeah. Sigma j uj? Good.
+
+01:13:54.910 --> 01:13:57.160
+Sigma j uj.
+
+01:14:00.670 --> 01:14:04.970
+But sigma j is just a scalar.
+
+01:14:04.970 --> 01:14:05.910
+Get that out of there.
+
+01:14:05.910 --> 01:14:09.610
+But when you take the scalar out of a squared norm,
+
+01:14:09.610 --> 01:14:12.530
+you got a square.
+
+01:14:12.530 --> 01:14:16.570
+Now we're left with sigma j squared over n times the squared
+
+01:14:16.570 --> 01:14:17.910
+length of uj.
+
+01:14:17.910 --> 01:14:22.410
+What is the squared length of uj?
+
+01:14:24.630 --> 01:14:25.630
+Yeah,
+
+01:14:25.810 --> 01:14:29.050
+1, because this is a unit vector.
+
+01:14:29.050 --> 01:14:32.590
+So that tells you the variance of principal component j indeed
+
+01:14:32.590 --> 01:14:34.890
+is sigma j squared over n.
+
+01:14:34.890 --> 01:14:38.750
+So this is another reason why it made sense for us to choose the
+
+01:14:38.750 --> 01:14:41.790
+convention that in the singular value decomposition,
+
+01:14:41.790 --> 01:14:45.430
+we sort in decreasing order of the singular values.
+
+01:14:45.430 --> 01:14:50.070
+Because the first singular value and the corresponding u u vector
+
+01:14:50.070 --> 01:14:53.300
+u1 and the corresponding v vector v1,
+
+01:14:53.300 --> 01:14:56.630
+they tell you the most important directions along which the data
+
+01:14:56.630 --> 01:14:58.130
+is there.
+
+01:14:58.230 --> 01:15:02.810
+Then the v corresponding to the second biggest singular value
+
+01:15:02.810 --> 01:15:05.810
+tells you the second direction along which the data is most
+
+01:15:05.810 --> 01:15:06.810
+varied.
+
+01:15:08.250 --> 01:15:12.000
+So keeping the SVD sorted,
+
+01:15:12.250 --> 01:15:14.870
+as we've already done,
+
+01:15:14.870 --> 01:15:16.630
+And there's another,
+
+01:15:16.630 --> 01:15:21.130
+you know, there's an example of this yesterday.
+
+01:15:29.470 --> 01:15:33.810
+Make sure the sigmas
+
+01:15:33.810 --> 01:15:39.050
+are sorted in descending order.
+
+01:15:44.530 --> 01:15:45.470
+OK?
+
+01:15:45.470 --> 01:15:49.970
+So this tells you the variance of each new feature you produce.
+
+01:15:50.410 --> 01:15:52.790
+Now, here's a thought experiment.
+
+01:15:52.790 --> 01:15:53.790
+Here,
+
+01:15:54.450 --> 01:15:57.550
+if I produce one new feature,
+
+01:15:57.550 --> 01:16:00.610
+it'll tell me how spread out these horizontal values are.
+
+01:16:00.610 --> 01:16:03.170
+If I produce a second new feature,
+
+01:16:03.170 --> 01:16:06.230
+it'll tell me how spread out these vertical values are.
+
+01:16:06.230 --> 01:16:09.190
+If I added those two numbers up, that is the variance of
+
+01:16:09.190 --> 01:16:10.750
+principal component one
+
+01:16:10.750 --> 01:16:13.370
+and the variance of principal component two, two,
+
+01:16:13.370 --> 01:16:17.120
+what should that also equal?
+
+01:16:19.590 --> 01:16:21.770
+The variance of principal component one
+
+01:16:21.770 --> 01:16:24.950
+plus the variance of principal component two
+
+01:16:24.950 --> 01:16:27.950
+should also equal what?
+
+01:16:34.930 --> 01:16:38.070
+I'm not looking for a specific number here.
+
+01:16:38.070 --> 01:16:42.270
+I'm more looking for an English explanation of something else
+
+01:16:42.270 --> 01:16:46.430
+that should also be equal to sigma 1 squared over n plus
+
+01:16:46.430 --> 01:16:48.680
+sigma 2 squared.
+
+01:16:52.130 --> 01:16:54.150
+What else should be equal to that?
+
+01:16:54.150 --> 01:16:55.370
+Yeah? The total variance?
+
+01:16:55.370 --> 01:16:55.790
+Yeah,
+
+01:16:55.790 --> 01:16:58.030
+of the original data set.
+
+01:16:58.030 --> 01:17:00.470
+Notice these two shapes are exactly the same.
+
+01:17:00.470 --> 01:17:01.910
+They're just rotates.
+
+01:17:01.910 --> 01:17:05.390
+So intuitively, it feels like if I took the variance of the body
+
+01:17:05.390 --> 01:17:08.610
+masses plus the variance of the flipper lengths, I should also
+
+01:17:08.610 --> 01:17:11.110
+get the variance of the principal component ones plus
+
+01:17:11.110 --> 01:17:13.630
+the variance of the principal component twos.
+
+01:17:13.630 --> 01:17:17.210
+If you make the same number of principal components as you had
+
+01:17:17.210 --> 01:17:18.710
+original features,
+
+01:17:18.850 --> 01:17:21.110
+the total variance of all the principal components should be
+
+01:17:21.110 --> 01:17:23.850
+the same as the total variance of the whole data set.
+
+01:17:23.850 --> 01:17:25.010
+The question is,
+
+01:17:25.010 --> 01:17:28.010
+well, how many principal components should you make?
+
+01:17:30.070 --> 01:17:32.250
+And that's where,
+
+01:17:32.250 --> 01:17:33.030
+again,
+
+01:17:33.030 --> 01:17:34.790
+it's hard to see what I mean by this.
+
+01:17:34.790 --> 01:17:37.350
+Because here I started with a data set that only had two
+
+01:17:37.350 --> 01:17:39.630
+features to begin with. So the number of principal
+
+01:17:39.630 --> 01:17:42.150
+components to make was either one or two.
+
+01:17:42.150 --> 01:17:46.630
+But if you're looking at the last question in homework 11,
+
+01:17:46.630 --> 01:17:49.690
+there we give you a data set with hundreds of features.
+
+01:17:49.690 --> 01:17:52.890
+And we ask, how many principal components should you make?
+
+01:17:52.890 --> 01:17:54.370
+And it's hard to answer that because you can't look at the
+
+01:17:54.370 --> 01:17:57.430
+data set. Because the original rows of the
+
+01:17:57.430 --> 01:17:59.730
+data set are in R500.
+
+01:17:59.730 --> 01:18:03.610
+So the kind of calculation you do is you say, well, what is the
+
+01:18:03.610 --> 01:18:07.290
+proportion of total variance
+
+01:18:09.070 --> 01:18:14.950
+captured by the first k principal
+
+01:18:14.950 --> 01:18:16.910
+components?
+
+01:18:20.690 --> 01:18:24.620
+And what that proportion is that it's sum
+
+01:18:24.620 --> 01:18:30.560
+from i goes from 1 to k of sigma i
+
+01:18:30.560 --> 01:18:35.620
+squared over m,
+
+01:18:36.200 --> 01:18:41.450
+all over the sum where i goes from 1 to d of sigma d squared.
+
+01:18:42.960 --> 01:18:45.300
+iPad died, so we got to stop there.
+
+01:18:45.300 --> 01:18:49.500
+Anyways, that formula was in the lab yesterday.
+
+01:18:49.500 --> 01:18:51.380
+And I mean, it's also in the course notes.
+
+01:18:51.380 --> 01:18:52.940
+And you're practicing with that in homework 11.
+
+01:18:52.940 --> 01:18:55.220
+And the whole point of that really
+
+01:18:55.220 --> 01:18:58.580
+is to just decide how many principal components you should
+
+01:18:58.580 --> 01:19:01.160
+make when you can't visualize the original data set.
+
+01:19:01.160 --> 01:19:05.480
+And the idea is to pick a number of principal components so that
+
+01:19:05.480 --> 01:19:07.860
+the total variance of the principal components you've
+
+01:19:07.860 --> 01:19:11.660
+chosen is like a high enough fraction of the data set's
+
+01:19:11.660 --> 01:19:13.020
+overall variance.
+
+01:19:13.020 --> 01:19:17.440
+So if you maybe have a data set that has 500 features,
+
+01:19:17.440 --> 01:19:21.440
+but picking 10 features captures 95% of the total variation,
+
+01:19:21.920 --> 01:19:25.820
+well, So then keeping just 10 features instead of 500 still
+
+01:19:25.820 --> 01:19:29.570
+retains 95% of the information in the data set.
+
+01:19:29.860 --> 01:19:32.640
+The last thing I wanted to show you, but it's good that my iPad
+
+01:19:32.640 --> 01:19:34.320
+died so I can't keep you here that long,
+
+01:19:34.320 --> 01:19:37.600
+is if you go to chapter 10.5, there's a really cool demo of
+
+01:19:37.600 --> 01:19:39.210
+applying all of this
+
+01:19:39.210 --> 01:19:42.060
+to the data set of handwritten digits, which we looked at on
+
+01:19:42.060 --> 01:19:43.920
+the very first day of the class.
+
+01:19:43.920 --> 01:19:48.120
+There, remember, we looked at handwritten digits that were
+
+01:19:48.120 --> 01:19:51.200
+each 28 pixels by 28 pixels,
+
+01:19:51.200 --> 01:19:54.780
+which you can think of each one as being a vector with 784
+
+01:19:54.780 --> 01:19:56.640
+things in it.
+
+01:19:56.640 --> 01:20:00.600
+Of course, you can't visualize a vector in R784.
+
+01:20:00.600 --> 01:20:02.600
+We can only visualize in R2 and R3.
+
+01:20:02.600 --> 01:20:07.480
+But what we do in that chapter is we apply PCA to the data set
+
+01:20:07.480 --> 01:20:09.100
+of handwritten digits.
+
+01:20:09.100 --> 01:20:12.800
+And what you see is that if you just are able to write down two
+
+01:20:12.800 --> 01:20:16.720
+numbers per image instead of 784, you just write down two
+
+01:20:16.720 --> 01:20:21.660
+numbers per image and draw a graph of those two numbers,
+
+01:20:23.320 --> 01:20:26.280
+the ones and twos and threes and fours and fives, they all still
+
+01:20:26.280 --> 01:20:27.780
+cluster together.
+
+01:20:27.900 --> 01:20:30.320
+Which is interesting, what that shows you
+
+01:20:30.320 --> 01:20:34.480
+is that PCA, depending on the dataset, it can still retain a
+
+01:20:34.480 --> 01:20:37.760
+lot of the information about a high dimensional dataset, which
+
+01:20:37.760 --> 01:20:41.580
+must be true if we're taking images with hundreds of pixels
+
+01:20:41.580 --> 01:20:44.440
+and just using two numbers to represent each image,
+
+01:20:44.440 --> 01:20:46.680
+and the ones still look different than the twos and
+
+01:20:46.680 --> 01:20:49.000
+still look different than the threes, fours, and fives,
+
+01:20:49.000 --> 01:20:50.820
+OK? So when you have a chance, take a look at that, because I
+
+01:20:50.820 --> 01:20:53.120
+think it's a nice way to wrap up the semester.
+
+01:20:53.120 --> 01:20:54.900
+Otherwise, that's it. Thank you all for a great
+
+01:20:54.900 --> 01:20:55.900
+semester.
+
+01:20:56.400 --> 01:20:58.300
+And like I said, I don't have office hours after this, but I
+
+01:20:58.300 --> 01:21:00.080
+have plenty of office hours next week.
+
+01:21:00.080 --> 01:21:01.200
+And I hope to see you guys there.
+
+01:21:01.200 --> 01:21:03.520
+If not, I'll see you at the final exam.
+
+01:21:03.520 --> 01:21:04.400
+Thanks for your day.
+
+01:21:04.400 --> 01:21:05.860
+I'll give everyone free attendance.
+
+01:21:05.860 --> 01:21:08.110
+OK, that's it.
+
+01:21:08.740 --> 01:21:10.240
+Thank you.

@@ -1,0 +1,4468 @@
+WEBVTT
+
+00:00:14.620 --> 00:00:16.520
+All right, 10-30. So we'll get started.
+
+00:00:16.520 --> 00:00:17.740
+Good to see everyone again.
+
+00:00:17.740 --> 00:00:20.700
+Final week of the semester already.
+
+00:00:20.700 --> 00:00:21.560
+Announcements,
+
+00:00:21.560 --> 00:00:24.640
+homework 11 is due on Sunday. We released that since we last
+
+00:00:24.640 --> 00:00:25.160
+met.
+
+00:00:25.160 --> 00:00:27.680
+You cannot use slip days on homework 11 just because I want
+
+00:00:27.680 --> 00:00:30.520
+to release solutions on Monday morning,
+
+00:00:30.520 --> 00:00:33.140
+and the final exam is on Wednesday afternoon, so I want
+
+00:00:33.140 --> 00:00:36.100
+to make sure people spend enough time studying for the final and
+
+00:00:36.100 --> 00:00:38.020
+not just submitting homework 11,
+
+00:00:38.020 --> 00:00:39.200
+so no slip days.
+
+00:00:39.200 --> 00:00:43.240
+And then also something I released over the weekend is the
+
+00:00:43.240 --> 00:00:47.000
+incentive structure we have for filling out the evaluations at
+
+00:00:47.000 --> 00:00:48.800
+the end of the semester. So there's two things to fill
+
+00:00:48.800 --> 00:00:50.160
+out. There's the official course
+
+00:00:50.160 --> 00:00:52.340
+evaluations, which you should fill out for all of your
+
+00:00:52.340 --> 00:00:56.560
+classes, and then also a Google form specific to this class that
+
+00:00:56.560 --> 00:00:58.880
+asks very, you know,
+
+00:00:58.880 --> 00:01:00.900
+course specific questions like what was your favorite homework,
+
+00:01:00.900 --> 00:01:01.900
+least favorite homework,
+
+00:01:01.900 --> 00:01:05.040
+comment on, you know, various aspects of the course website.
+
+00:01:05.040 --> 00:01:07.300
+That's the one I really care more about because it gives me
+
+00:01:07.300 --> 00:01:10.280
+very specific feedback. They're both anonymous and if at
+
+00:01:10.280 --> 00:01:13.940
+least 80% of the class fills out both then we will give everyone
+
+00:01:13.940 --> 00:01:17.560
+an additional 1% of extra credit to their overall grade and we'll
+
+00:01:17.560 --> 00:01:20.260
+add that extra credit after grade bins are decided so it can
+
+00:01:20.260 --> 00:01:24.360
+actually boost people's grades. So make sure to do this and tell
+
+00:01:24.360 --> 00:01:28.940
+your friends to do this as well and then also
+
+00:01:28.940 --> 00:01:31.200
+We talked about this on Thursday, but there's an updated
+
+00:01:31.200 --> 00:01:35.700
+grade report that you can look at on pensive now that has
+
+00:01:36.560 --> 00:01:39.000
+Sort of like your current percentage grade in the course
+
+00:01:39.000 --> 00:01:42.100
+out of the things that we've already graded which is not
+
+00:01:42.100 --> 00:01:44.500
+everything So the highest score I think you could have right now
+
+00:01:44.500 --> 00:01:47.800
+is a 65 or something like that But at least you can see
+
+00:01:47.800 --> 00:01:50.960
+relatively where you stand in terms of the things we've graded
+
+00:01:50.960 --> 00:01:54.780
+And then also I'll make a post on Ed about the final exam later
+
+00:01:54.780 --> 00:01:57.680
+this week but generally, you know what to expect, you know
+
+00:01:57.680 --> 00:02:00.700
+where all of the past exams are and
+
+00:02:00.700 --> 00:02:03.320
+One thing that has come up a few times is how many note sheets
+
+00:02:03.320 --> 00:02:05.440
+can you bring you can bring three note sheets to the Final
+
+00:02:05.440 --> 00:02:08.740
+exam same restrictions though Must be handwritten
+
+00:02:09.300 --> 00:02:11.400
+Must be like a regular size
+
+00:02:11.400 --> 00:02:12.400
+paper
+
+00:02:12.560 --> 00:02:15.560
+Okay, any logistical questions for now?
+
+00:02:17.080 --> 00:02:18.360
+OK, good.
+
+00:02:18.360 --> 00:02:22.900
+So the plan for today is to recap and more deeply understand
+
+00:02:22.900 --> 00:02:24.740
+the singular value decomposition,
+
+00:02:24.740 --> 00:02:26.800
+which we introduced on Thursday,
+
+00:02:26.800 --> 00:02:30.860
+but sort of didn't really fully understand or look at an example
+
+00:02:30.860 --> 00:02:33.660
+of it. So we will fully understand how
+
+00:02:33.660 --> 00:02:34.880
+that works today.
+
+00:02:34.880 --> 00:02:38.120
+And then we will look at some applications of it.
+
+00:02:38.120 --> 00:02:40.660
+One application just involves the singular value
+
+00:02:40.660 --> 00:02:43.060
+decomposition. And another application will
+
+00:02:43.060 --> 00:02:47.480
+require us to introduce a sort of seemingly unrelated task,
+
+00:02:47.480 --> 00:02:52.340
+which is that of taking a high dimensional data set, that is a
+
+00:02:52.340 --> 00:02:56.380
+data set with lots and lots and lots of columns or features, and
+
+00:02:56.380 --> 00:03:00.020
+trying to condense it into a lower dimensional data set.
+
+00:03:00.020 --> 00:03:03.680
+And that problem is one called dimensionality reduction.
+
+00:03:03.680 --> 00:03:05.820
+We introduced it on the very first day of the semester.
+
+00:03:05.820 --> 00:03:08.540
+And it turns out the singular value decomposition helps us
+
+00:03:08.540 --> 00:03:11.140
+address that in general. Okay, so that's our roadmap for
+
+00:03:11.140 --> 00:03:13.580
+today and then Thursday will be
+
+00:03:13.580 --> 00:03:16.920
+Finishing up the principal components analysis idea
+
+00:03:17.540 --> 00:03:18.320
+Okay.
+
+00:03:18.320 --> 00:03:22.820
+So first, can you remind me?
+
+00:03:22.900 --> 00:03:25.420
+If X is an n by d matrix
+
+00:03:25.420 --> 00:03:29.360
+Its singular value decomposition we said on Thursday was a
+
+00:03:29.360 --> 00:03:33.180
+factorization of it into as a product of three other matrices
+
+00:03:33.180 --> 00:03:36.340
+What were those matrices and what were their shapes? Can
+
+00:03:36.340 --> 00:03:38.020
+someone remind me?
+
+00:03:38.020 --> 00:03:41.260
+What were the three individual factors in the singular value
+
+00:03:41.260 --> 00:03:42.260
+decomposition?
+
+00:03:50.340 --> 00:03:51.500
+U, sigma,
+
+00:03:51.500 --> 00:03:53.860
+and v transpose, and what were the shapes of these things?
+
+00:03:53.860 --> 00:03:54.720
+N by n,
+
+00:03:54.720 --> 00:03:56.620
+n by d, and d by d.
+
+00:03:56.620 --> 00:03:56.920
+Good.
+
+00:03:56.920 --> 00:03:58.560
+N by n, n by d,
+
+00:03:58.560 --> 00:04:00.560
+and d by d,
+
+00:04:00.560 --> 00:04:02.060
+all right?
+
+00:04:03.860 --> 00:04:06.740
+Now what were some of the properties of these matrices?
+
+00:04:06.740 --> 00:04:09.740
+Let's start with U.
+
+00:04:11.960 --> 00:04:14.240
+It's an n by n matrix.
+
+00:04:14.240 --> 00:04:18.260
+What do you know about U here?
+
+00:04:18.260 --> 00:04:21.160
+And by the way, to emphasize, I should have started with this.
+
+00:04:21.160 --> 00:04:23.780
+The whole point of the singular value decomposition is that it
+
+00:04:23.780 --> 00:04:27.740
+applies to every matrix. Every matrix has a singular
+
+00:04:27.740 --> 00:04:29.240
+value decomposition,
+
+00:04:29.300 --> 00:04:31.620
+which was not true of, say,
+
+00:04:31.620 --> 00:04:34.720
+the regular eigenvalue decomposition or the spectral
+
+00:04:34.720 --> 00:04:37.100
+theorem. Those apply to square matrices
+
+00:04:37.100 --> 00:04:40.540
+that were diagonalizable and then symmetric matrices.
+
+00:04:40.540 --> 00:04:42.880
+That's what the spectral theorem was for
+
+00:04:42.880 --> 00:04:44.980
+Those were very special types of matrices.
+
+00:04:44.980 --> 00:04:47.880
+The singular value decomposition exists for every matrix.
+
+00:04:47.880 --> 00:04:50.360
+Okay So what do we know about the U here?
+
+00:04:50.360 --> 00:04:51.500
+What are some properties of it?
+
+00:04:51.500 --> 00:04:55.250
+Yeah It's an orthogonal matrix
+
+00:04:58.040 --> 00:05:01.790
+Which means it's columns and rows are what?
+
+00:05:02.520 --> 00:05:07.020
+What's the word for that starts with ortho
+
+00:05:07.220 --> 00:05:09.660
+Yeah, orthonormal, yeah, it's columns are unit vectors, it's
+
+00:05:09.660 --> 00:05:10.980
+rows are unit vectors,
+
+00:05:10.980 --> 00:05:13.160
+it's columns are pairwise orthogonal, it's rows are
+
+00:05:13.160 --> 00:05:14.300
+pairwise orthogonal.
+
+00:05:14.300 --> 00:05:15.600
+OK, good.
+
+00:05:15.600 --> 00:05:17.850
+What about v?
+
+00:05:23.660 --> 00:05:24.680
+What do we know about v? So
+
+00:05:24.680 --> 00:05:34.780
+u
+
+00:05:34.780 --> 00:05:37.140
+is orthogonal, what about v?
+
+00:05:37.140 --> 00:05:38.140
+Yeah.
+
+00:05:38.420 --> 00:05:39.220
+Good.
+
+00:05:39.220 --> 00:05:43.720
+It's also orthogonal, but it has a different shape.
+
+00:05:49.300 --> 00:05:52.960
+The identity that vv transpose and v transpose v is equal to is
+
+00:05:52.960 --> 00:05:55.140
+the d by d identity. OK.
+
+00:05:55.140 --> 00:05:56.140
+Now,
+
+00:05:56.160 --> 00:06:00.020
+one of the final results we gave on Thursday was where the
+
+00:06:00.020 --> 00:06:03.040
+columns of U and V come from.
+
+00:06:03.040 --> 00:06:06.420
+How did we find the columns of U and V?
+
+00:06:06.420 --> 00:06:10.170
+What was the main connection?
+
+00:06:13.300 --> 00:06:18.260
+The columns of U are blank
+
+00:06:18.260 --> 00:06:24.200
+of another matrix. and the columns of
+
+00:06:24.200 --> 00:06:30.180
+V are the blanks of
+
+00:06:30.180 --> 00:06:31.080
+some other matrix.
+
+00:06:31.080 --> 00:06:32.700
+How do we fill in the blanks?
+
+00:06:32.700 --> 00:06:36.450
+He's the eigenvectors of X transpose.
+
+00:06:36.560 --> 00:06:36.940
+Good.
+
+00:06:36.940 --> 00:06:41.440
+The columns of U are the eigenvectors of XX transpose,
+
+00:06:41.860 --> 00:06:47.110
+while the columns of V are what?
+
+00:06:47.920 --> 00:06:50.660
+Eigenvectors of X transpose X.
+
+00:06:50.660 --> 00:06:53.180
+Good. OK, and so the detailed logic of
+
+00:06:53.180 --> 00:06:56.320
+where this came from, I'll have you review chapter 10.1
+
+00:06:56.320 --> 00:06:57.860
+and Thursday's lecture for.
+
+00:06:57.860 --> 00:06:59.860
+But the high level idea is, well,
+
+00:06:59.860 --> 00:07:02.020
+x is a rectangular matrix in general.
+
+00:07:02.020 --> 00:07:03.360
+It's not necessarily square,
+
+00:07:03.360 --> 00:07:05.700
+so it doesn't have eigen anything.
+
+00:07:05.700 --> 00:07:10.480
+But its friends x transpose x and x x transpose are both
+
+00:07:10.480 --> 00:07:13.900
+square, and they're also both symmetric, which means we can
+
+00:07:13.900 --> 00:07:15.980
+apply this spectral theorem to them,
+
+00:07:15.980 --> 00:07:21.660
+which says that both x transpose x and XX transpose have
+
+00:07:21.660 --> 00:07:23.840
+orthonormal eigenvectors.
+
+00:07:25.260 --> 00:07:28.680
+And those orthonormal eigenvectors belong in the
+
+00:07:28.680 --> 00:07:32.400
+matrices U, which corresponds to XXT's eigenvectors,
+
+00:07:32.400 --> 00:07:36.150
+and V, which corresponds to XTX's eigenvectors.
+
+00:07:37.100 --> 00:07:39.920
+So we're using the fact that even if X isn't square,
+
+00:07:39.920 --> 00:07:43.580
+X transpose X and XX transpose R squared.
+
+00:07:43.580 --> 00:07:48.080
+And finally, tell me about the matrix sigma.
+
+00:07:49.840 --> 00:07:52.090
+What's in it?
+
+00:07:53.420 --> 00:07:54.180
+Yeah?
+
+00:07:54.180 --> 00:07:57.140
+It's a diagonal matrix containing all of the singular
+
+00:07:57.140 --> 00:08:00.320
+values and the number of non-zeros in each of the range
+
+00:08:00.320 --> 00:08:01.080
+of x. Good.
+
+00:08:01.080 --> 00:08:05.520
+It's a diagonal matrix along which
+
+00:08:05.520 --> 00:08:10.860
+the first r diagonal entries
+
+00:08:10.860 --> 00:08:12.420
+are non-zero.
+
+00:08:13.120 --> 00:08:15.340
+And then above it,
+
+00:08:15.340 --> 00:08:19.060
+below it, and maybe to the right of it are a bunch of zeros,
+
+00:08:19.060 --> 00:08:22.680
+because the sigma matrix is not necessarily square.
+
+00:08:22.680 --> 00:08:25.300
+In general, it's the same as the shape of x,
+
+00:08:25.300 --> 00:08:26.860
+and x isn't square.
+
+00:08:26.860 --> 00:08:29.780
+So there's the diagonal you can think of as being made up of the
+
+00:08:29.780 --> 00:08:33.820
+entries of row one, column one, row two, column two, row three,
+
+00:08:33.820 --> 00:08:35.320
+column three.
+
+00:08:36.700 --> 00:08:38.180
+And beside,
+
+00:08:38.180 --> 00:08:42.680
+above, and below it, you may have some zeros.
+
+00:08:45.560 --> 00:08:50.060
+And these sigmas are called the singular values.
+
+00:08:54.660 --> 00:08:56.640
+And one thing I didn't mention,
+
+00:08:56.640 --> 00:08:58.940
+I think, on Thursday, but is important to mention here for
+
+00:08:58.940 --> 00:09:03.740
+reasons we're about to see, is that our convention is that we
+
+00:09:03.740 --> 00:09:09.180
+sort the singular values in descending
+
+00:09:09.180 --> 00:09:10.180
+order.
+
+00:09:14.100 --> 00:09:18.160
+OK, so the singular value comes first, and the corresponding
+
+00:09:18.160 --> 00:09:21.760
+vectors in u and v also come first.
+
+00:09:21.760 --> 00:09:22.740
+So remember,
+
+00:09:22.740 --> 00:09:24.840
+and I'll emphasize this again,
+
+00:09:24.840 --> 00:09:27.460
+the columns of u, the columns of v,
+
+00:09:27.460 --> 00:09:29.280
+and the singular values
+
+00:09:29.280 --> 00:09:31.800
+all come in as triplets of friends.
+
+00:09:31.800 --> 00:09:36.020
+The first column of u is linked to the first column of v.
+
+00:09:36.020 --> 00:09:38.880
+You can't just change the order of v or change the order of u.
+
+00:09:38.880 --> 00:09:42.630
+OK, there's a very specific structure to all of this.
+
+00:09:45.160 --> 00:09:45.940
+Now,
+
+00:09:45.940 --> 00:09:48.780
+can you remind me, how do I find a singular value? And we'll do
+
+00:09:48.780 --> 00:09:51.180
+an example that walks us through all of this, but how do I find a
+
+00:09:51.180 --> 00:09:52.680
+singular value?
+
+00:09:52.900 --> 00:09:56.650
+Where do they come from?
+
+00:09:57.720 --> 00:09:58.720
+Yeah?
+
+00:09:59.040 --> 00:10:04.500
+It's like the square root of the eigenvalues.
+
+00:10:05.240 --> 00:10:06.740
+Of what?
+
+00:10:10.500 --> 00:10:13.120
+Well, remember, x doesn't have eigenvalues, because it's not
+
+00:10:13.120 --> 00:10:14.120
+square.
+
+00:10:15.300 --> 00:10:16.300
+Good.
+
+00:10:20.260 --> 00:10:24.760
+The singular values of x are the square roots of the eigenvalues
+
+00:10:24.760 --> 00:10:29.260
+of x's square friends, which are xtx or xxt.
+
+00:10:29.680 --> 00:10:32.020
+Remember, the whole idea here is that x doesn't have
+
+00:10:32.020 --> 00:10:33.020
+eigenanything,
+
+00:10:33.500 --> 00:10:37.580
+but xtx and xxt are symmetric square matrices.
+
+00:10:37.580 --> 00:10:40.340
+So they have eigenvalues and eigenvectors and we're like
+
+00:10:40.340 --> 00:10:43.860
+stitching together a way to make X using the eigenvalues and
+
+00:10:43.860 --> 00:10:45.360
+eigenvectors of
+
+00:10:45.800 --> 00:10:48.050
+xtx and xxt
+
+00:10:48.120 --> 00:10:51.500
+Okay, one more thing the columns of you.
+
+00:10:51.500 --> 00:10:54.860
+What did we also call them?
+
+00:10:54.860 --> 00:10:58.610
+There are the blank singular vectors
+
+00:11:01.320 --> 00:11:06.560
+The columns of you or the what yeah left singular vectors
+
+00:11:06.560 --> 00:11:11.740
+And these the columns of V were then as you might guess the
+
+00:11:11.740 --> 00:11:12.740
+right
+
+00:11:23.920 --> 00:11:24.920
+Okay,
+
+00:11:25.280 --> 00:11:27.740
+so remember I mentioned
+
+00:11:27.740 --> 00:11:31.280
+the triplet u i
+
+00:11:31.860 --> 00:11:35.540
+v i and sigma i
+
+00:11:35.540 --> 00:11:37.790
+are all related.
+
+00:11:38.900 --> 00:11:42.160
+What was the relationship between this triplet of friends?
+
+00:11:42.260 --> 00:11:44.780
+What was linking them together?
+
+00:11:44.780 --> 00:11:49.980
+There was an equation that involved the vector ui, let's
+
+00:11:49.980 --> 00:11:50.420
+say,
+
+00:11:50.420 --> 00:11:51.620
+the vector vi,
+
+00:11:51.620 --> 00:11:54.040
+and the singular value sigma i.
+
+00:11:54.040 --> 00:11:56.980
+And when we discovered the singular value decomposition, I
+
+00:11:56.980 --> 00:11:59.300
+wrote this relationship first, and then we looked at it in
+
+00:11:59.300 --> 00:12:00.360
+matrix form.
+
+00:12:00.360 --> 00:12:04.110
+But what was this linking equation?
+
+00:12:04.640 --> 00:12:07.160
+Like, I'm thinking of a single equation.
+
+00:12:07.160 --> 00:12:08.900
+I'll give you a hint.
+
+00:12:08.900 --> 00:12:09.800
+ui,
+
+00:12:09.800 --> 00:12:10.980
+I'll write it there.
+
+00:12:10.980 --> 00:12:13.180
+But there's something that goes here, something that goes here,
+
+00:12:13.180 --> 00:12:14.140
+something that goes here.
+
+00:12:14.140 --> 00:12:17.040
+What was that equation?
+
+00:12:17.040 --> 00:12:17.620
+Yeah?
+
+00:12:17.620 --> 00:12:21.680
+There's like xvi is equal to sigma i ui.
+
+00:12:21.680 --> 00:12:22.180
+Good.
+
+00:12:22.180 --> 00:12:28.180
+x times vi is equal to sigma i ui,
+
+00:12:29.140 --> 00:12:30.660
+OK? OK?
+
+00:12:31.260 --> 00:12:33.000
+This is the relationship that,
+
+00:12:33.000 --> 00:12:33.480
+say,
+
+00:12:33.480 --> 00:12:35.500
+the first column of U,
+
+00:12:35.500 --> 00:12:39.580
+the first row of V transpose, and the first diagonal entry in
+
+00:12:39.580 --> 00:12:40.680
+the sigma matrix,
+
+00:12:40.680 --> 00:12:42.120
+they all satisfy that.
+
+00:12:42.120 --> 00:12:44.900
+OK, same with the second column of U,
+
+00:12:44.900 --> 00:12:48.620
+second row of V transpose. Because remember,
+
+00:12:48.620 --> 00:12:51.540
+the Vs are the columns of V, which are the rows of V
+
+00:12:51.540 --> 00:12:52.540
+transpose,
+
+00:12:53.020 --> 00:12:55.300
+and the second singular value.
+
+00:12:55.300 --> 00:12:57.400
+That is the link.
+
+00:12:57.400 --> 00:12:58.900
+OK? OK?
+
+00:12:59.060 --> 00:13:02.740
+And another way to see how this is the same as the matrix form
+
+00:13:02.740 --> 00:13:08.200
+is if you take the matrix form x equals u sigma v transpose,
+
+00:13:08.200 --> 00:13:12.700
+I could multiply both sides of this equation by what?
+
+00:13:14.860 --> 00:13:17.200
+What's an easy thing I can multiply both sides of this
+
+00:13:17.200 --> 00:13:22.200
+equation by to make it look more like the highlighted equation?
+
+00:13:22.200 --> 00:13:22.640
+Yeah?
+
+00:13:22.640 --> 00:13:23.640
+VI.
+
+00:13:25.120 --> 00:13:28.360
+What I was getting at was multiplying both sides by v.
+
+00:13:28.360 --> 00:13:32.110
+Well, let's check out what happens if you do that.
+
+00:13:32.800 --> 00:13:33.580
+Though,
+
+00:13:33.580 --> 00:13:36.900
+I guess an interesting experiment is what happens if
+
+00:13:36.900 --> 00:13:39.040
+you multiply both sides by v. You know what? Let's do that
+
+00:13:39.040 --> 00:13:39.980
+also.
+
+00:13:39.980 --> 00:13:45.620
+OK, this is what I intended to say xv is equal to u
+
+00:13:46.000 --> 00:13:46.860
+sigma.
+
+00:13:46.860 --> 00:13:50.610
+What is v transpose v?
+
+00:13:51.320 --> 00:13:53.040
+The identity matrix. OK, so we're left with this.
+
+00:13:53.040 --> 00:13:54.760
+So this is another way of thinking about the singular
+
+00:13:54.760 --> 00:13:56.260
+value decomposition. OK.
+
+00:13:56.280 --> 00:13:58.260
+Let's do what you proposed,
+
+00:13:58.260 --> 00:14:01.900
+which is start with x equals u sigma v transpose, and now
+
+00:14:01.900 --> 00:14:05.650
+multiply both sides by Vi.
+
+00:14:09.860 --> 00:14:10.860
+OK.
+
+00:14:13.080 --> 00:14:16.660
+Because working with an i here is a little strange, let's just
+
+00:14:16.660 --> 00:14:18.180
+pick a particular i.
+
+00:14:18.180 --> 00:14:19.900
+Doesn't really matter which one it is.
+
+00:14:19.900 --> 00:14:22.300
+Let's just pick i equals 2.
+
+00:14:22.300 --> 00:14:25.340
+All right, so let's see what happens is if we multiply both
+
+00:14:25.340 --> 00:14:27.590
+sides by v2.
+
+00:14:32.720 --> 00:14:33.720
+OK.
+
+00:14:34.220 --> 00:14:35.720
+u sigma.
+
+00:14:36.000 --> 00:14:37.540
+Here's a good question.
+
+00:14:37.540 --> 00:14:40.540
+v transpose times v2.
+
+00:14:41.000 --> 00:14:43.120
+That's a matrix times a vector,
+
+00:14:43.120 --> 00:14:45.200
+so it should be a vector.
+
+00:14:45.200 --> 00:14:48.200
+What vector is it?
+
+00:14:52.610 --> 00:14:57.110
+What is the vector v transpose v2?
+
+00:14:59.230 --> 00:15:02.370
+What operation is v transpose v2 performing,
+
+00:15:02.370 --> 00:15:03.470
+and what should result?
+
+00:15:03.470 --> 00:15:05.720
+v2 dot itself.
+
+00:15:06.130 --> 00:15:06.550
+Which is,
+
+00:15:06.550 --> 00:15:07.250
+well,
+
+00:15:07.250 --> 00:15:10.170
+it needs to be a vector. So it can't just be a single
+
+00:15:10.170 --> 00:15:11.170
+number.
+
+00:15:11.810 --> 00:15:13.670
+So it's a vector. Let's think of it that way.
+
+00:15:13.670 --> 00:15:15.470
+Yeah. Like, it's V2 dotted with all
+
+00:15:15.470 --> 00:15:16.990
+the other columns. Right.
+
+00:15:16.990 --> 00:15:19.990
+And what is that?
+
+00:15:22.770 --> 00:15:24.610
+Right. So I think you have the right
+
+00:15:24.610 --> 00:15:27.930
+idea, which is that V transpose times V2 is going to have the
+
+00:15:27.930 --> 00:15:31.770
+dot products of V2 with every other VI.
+
+00:15:31.770 --> 00:15:35.970
+Do you agree with that? Because the VIs are the columns of V.
+
+00:15:35.970 --> 00:15:39.250
+We've transposed V, so now they're the rows of V transpose.
+
+00:15:39.250 --> 00:15:43.650
+And this product is going to dot V2 with every row of v
+
+00:15:43.650 --> 00:15:47.050
+transpose, which are the right singular vectors, the v i's.
+
+00:15:47.050 --> 00:15:47.510
+Yeah?
+
+00:15:47.510 --> 00:15:50.170
+But if it's like orthogonal, wouldn't it be a bunch of zeros
+
+00:15:50.170 --> 00:15:53.130
+besides the, like, p? Yes, it's going to have a bunch of zeros,
+
+00:15:53.130 --> 00:15:55.210
+except in position 2.
+
+00:15:55.210 --> 00:16:00.460
+What number is going to be in position 2?
+
+00:16:02.610 --> 00:16:03.310
+Yeah.
+
+00:16:03.310 --> 00:16:04.070
+1.
+
+00:16:04.070 --> 00:16:05.090
+It's going to look like this,
+
+00:16:05.090 --> 00:16:06.090
+0,
+
+00:16:06.230 --> 00:16:07.230
+1,
+
+00:16:07.970 --> 00:16:11.350
+0's. This is why I said it's a little
+
+00:16:11.350 --> 00:16:13.930
+weird to do this equation in terms of i, because you have to
+
+00:16:13.930 --> 00:16:16.190
+make up a place to write this one.
+
+00:16:16.190 --> 00:16:19.310
+But do we see why v transpose v2 is this?
+
+00:16:19.310 --> 00:16:20.730
+OK, awesome.
+
+00:16:20.730 --> 00:16:21.730
+Now,
+
+00:16:21.870 --> 00:16:22.890
+what happens?
+
+00:16:22.890 --> 00:16:25.750
+I'm really glad you said this, because this is enlightening
+
+00:16:25.750 --> 00:16:26.750
+here.
+
+00:16:27.370 --> 00:16:30.530
+What happens if you multiply sigma by this 0,
+
+00:16:30.530 --> 00:16:32.290
+1, 0, 0, 0, 0,
+
+00:16:32.290 --> 00:16:33.290
+thing?
+
+00:16:39.150 --> 00:16:40.610
+What do you think we get?
+
+00:16:40.610 --> 00:16:41.470
+Yeah?
+
+00:16:41.470 --> 00:16:45.790
+Is it going to scale it by its singular value?
+
+00:16:45.790 --> 00:16:46.370
+Good.
+
+00:16:46.370 --> 00:16:46.750
+Remember,
+
+00:16:46.750 --> 00:16:49.490
+sigma is a matrix itself,
+
+00:16:49.490 --> 00:16:50.690
+which is m by d.
+
+00:16:50.690 --> 00:16:55.940
+And what is the shape of this vector?
+
+00:16:56.110 --> 00:16:58.710
+There's only one thing it could be in order for it to be able to
+
+00:16:58.710 --> 00:17:00.210
+be multiplied by sigma.
+
+00:17:00.210 --> 00:17:02.950
+What is the shape of this vector? And we just found,
+
+00:17:02.950 --> 00:17:03.830
+yeah,
+
+00:17:03.830 --> 00:17:05.550
+d by 1. OK, good.
+
+00:17:05.550 --> 00:17:08.990
+What that means is the entries in this vector each correspond
+
+00:17:08.990 --> 00:17:11.550
+to a column of the sigma matrix.
+
+00:17:11.550 --> 00:17:14.770
+And what this is saying is take 0 of the first column,
+
+00:17:14.770 --> 00:17:16.290
+1 of the second column,
+
+00:17:16.290 --> 00:17:20.050
+and 0 of all the other ones and make that linear combination.
+
+00:17:20.050 --> 00:17:23.710
+So what is this going to end up equaling?
+
+00:17:23.710 --> 00:17:26.870
+I'm taking a linear combination of the columns of this matrix,
+
+00:17:26.870 --> 00:17:29.530
+where all I'm doing is taking 1 of the second column and none of
+
+00:17:29.530 --> 00:17:31.330
+anything else. What is that going to evaluate
+
+00:17:31.330 --> 00:17:32.150
+to here?
+
+00:17:32.150 --> 00:17:34.430
+Yeah. I'm learning to take sigma 2.
+
+00:17:34.890 --> 00:17:36.290
+Well, remember, it's matrix vector.
+
+00:17:36.290 --> 00:17:37.770
+So it needs to be a vector.
+
+00:17:37.770 --> 00:17:43.020
+So it would be 0, sigma 2. Good, exactly.
+
+00:17:43.830 --> 00:17:45.330
+0, 0,
+
+00:17:45.890 --> 00:17:47.630
+sigma 2,
+
+00:17:48.910 --> 00:17:49.610
+0,
+
+00:17:49.610 --> 00:17:51.010
+all the way through 0.
+
+00:17:51.010 --> 00:17:52.210
+Now, what does this say?
+
+00:17:52.210 --> 00:17:53.630
+Well, this is saying,
+
+00:17:53.630 --> 00:17:56.230
+take a linear combination of the columns of u, where all you do
+
+00:17:56.230 --> 00:17:57.970
+is you take none of any other column.
+
+00:17:57.970 --> 00:18:02.170
+And you take sigma 2 of the second column.
+
+00:18:02.170 --> 00:18:05.010
+So what does that equal to?
+
+00:18:05.010 --> 00:18:06.770
+Yeah, this is matrix times vector, so we should get a
+
+00:18:06.770 --> 00:18:07.770
+vector.
+
+00:18:08.830 --> 00:18:10.790
+If I write out u,
+
+00:18:10.790 --> 00:18:13.790
+just to illustrate here,
+
+00:18:16.430 --> 00:18:21.710
+as being u1 all the way through,
+
+00:18:21.930 --> 00:18:26.190
+well, let's draw the one that's relevant here, u2 all the way
+
+00:18:26.190 --> 00:18:27.690
+through un.
+
+00:18:28.590 --> 00:18:30.970
+What am I left with?
+
+00:18:30.970 --> 00:18:34.910
+Sigma 2 times u2.
+
+00:18:36.430 --> 00:18:37.050
+OK,
+
+00:18:37.050 --> 00:18:41.550
+so that shows us the individual equation for it.
+
+00:18:44.230 --> 00:18:48.350
+So are we convinced that the matrix form of the singular
+
+00:18:48.350 --> 00:18:51.630
+value decomposition means the same thing as this single vector
+
+00:18:51.630 --> 00:18:52.630
+form?
+
+00:18:53.550 --> 00:18:58.590
+I'm going to add this to the course notes.
+
+00:18:58.590 --> 00:19:00.090
+OK, good.
+
+00:19:01.490 --> 00:19:05.890
+There's a new diagram I worked on yesterday that I added to the
+
+00:19:05.890 --> 00:19:08.470
+course notes that summarizes a lot of this.
+
+00:19:08.470 --> 00:19:11.610
+I mean, it's exactly what we just discussed, but perhaps in a
+
+00:19:11.610 --> 00:19:13.210
+little bit of a cleaner form,
+
+00:19:13.210 --> 00:19:17.510
+you can use this to model what you put in your exam note sheet
+
+00:19:17.510 --> 00:19:18.730
+if you want.
+
+00:19:18.730 --> 00:19:19.550
+OK,
+
+00:19:19.550 --> 00:19:20.830
+what I want to do,
+
+00:19:20.830 --> 00:19:23.570
+let's look at one more example here actually before we work on
+
+00:19:23.570 --> 00:19:26.330
+an example of our own.
+
+00:19:26.330 --> 00:19:30.830
+Let's bring in the right sticker here.
+
+00:19:36.530 --> 00:19:41.650
+Just so we can see how the information here is linked.
+
+00:19:41.650 --> 00:19:47.070
+Can you tell me how to fill in the blanks in this equation?
+
+00:19:47.070 --> 00:19:51.050
+X x times something
+
+00:19:51.050 --> 00:19:54.250
+equals
+
+00:19:54.250 --> 00:20:00.210
+15
+
+00:20:00.210 --> 00:20:02.390
+over root 6,
+
+00:20:02.390 --> 00:20:05.210
+15 over root 6,
+
+00:20:05.210 --> 00:20:06.070
+0,
+
+00:20:06.070 --> 00:20:09.070
+30 over root 6.
+
+00:20:13.710 --> 00:20:18.960
+What do I put next to x?
+
+00:20:32.690 --> 00:20:35.350
+1 over square root of 6, 1 over square root of 6, 2 over square
+
+00:20:35.350 --> 00:20:36.910
+root of 6.
+
+00:20:36.910 --> 00:20:40.210
+What I'm getting at here is how you,
+
+00:20:40.210 --> 00:20:42.470
+I mean, it's exactly what we just discussed, but it's maybe a
+
+00:20:42.470 --> 00:20:44.750
+little more confusing when there are a lot of numbers here.
+
+00:20:44.750 --> 00:20:48.470
+All I'm getting at is assessing that we know that x times v1 is
+
+00:20:48.470 --> 00:20:53.250
+sigma 1 times u1, and x times v2 is sigma 2 times u2, okay?
+
+00:20:53.250 --> 00:20:55.970
+So let me highlight the first group of friends.
+
+00:20:55.970 --> 00:20:56.510
+Remember,
+
+00:20:56.510 --> 00:20:59.810
+the matrix we have at the end is v transpose, not v, so the rows
+
+00:20:59.810 --> 00:21:03.770
+of v transpose contain the right singular vectors,
+
+00:21:03.770 --> 00:21:04.130
+okay?
+
+00:21:04.130 --> 00:21:06.030
+So this is the first friend group,
+
+00:21:06.030 --> 00:21:09.030
+okay? This is u1,
+
+00:21:09.070 --> 00:21:13.570
+v1 being transpose, and sigma 1,
+
+00:21:13.890 --> 00:21:17.790
+okay? And the The second friend group is here,
+
+00:21:17.790 --> 00:21:18.690
+here,
+
+00:21:18.690 --> 00:21:20.190
+and here.
+
+00:21:20.410 --> 00:21:20.930
+All right.
+
+00:21:20.930 --> 00:21:23.550
+So the fact that I had a bunch of 15,
+
+00:21:23.550 --> 00:21:26.270
+factors of 15 here, it was maybe a giveaway.
+
+00:21:26.270 --> 00:21:28.230
+What I was getting at is if I remove those,
+
+00:21:28.230 --> 00:21:32.430
+then change these to 1, 1, 2,
+
+00:21:32.430 --> 00:21:37.650
+and I put a 15 up front,
+
+00:21:37.650 --> 00:21:38.150
+well,
+
+00:21:38.150 --> 00:21:41.190
+this is just saying if I take x and multiply it by the first row
+
+00:21:41.190 --> 00:21:44.940
+of v transpose, that is.
+
+00:21:49.730 --> 00:21:50.510
+Well,
+
+00:21:50.510 --> 00:21:52.010
+that came from there, there,
+
+00:21:52.010 --> 00:21:53.450
+and there.
+
+00:21:53.450 --> 00:21:57.050
+So this is really just saying x times v1
+
+00:21:57.050 --> 00:22:02.300
+is equal to sigma 1 times u.
+
+00:22:03.630 --> 00:22:06.890
+And so momentarily, we're going to use this information to do
+
+00:22:06.890 --> 00:22:09.140
+something very interesting.
+
+00:22:10.410 --> 00:22:15.930
+But for one, I want us to have a little bit of practice
+
+00:22:15.930 --> 00:22:19.650
+briefly with computing part of a singular value decomposition by
+
+00:22:19.650 --> 00:22:20.650
+hand.
+
+00:22:26.310 --> 00:22:28.050
+Actually, let's do a little bit of this.
+
+00:22:28.050 --> 00:22:30.030
+I don't want to get into the weeds of the entire calculation,
+
+00:22:30.030 --> 00:22:34.530
+but let's do a little bit.
+
+00:22:43.390 --> 00:22:46.430
+Let's consider the 2 by 3 matrix,
+
+00:22:46.430 --> 00:22:48.230
+3, 1, 0,
+
+00:22:48.230 --> 00:22:50.480
+4, 0, 1.
+
+00:22:51.730 --> 00:22:53.170
+Let's find,
+
+00:22:53.170 --> 00:22:55.990
+what can we do simply?
+
+00:22:55.990 --> 00:22:57.530
+Well, let's just try and find the singular value
+
+00:22:57.530 --> 00:22:58.530
+decomposition.
+
+00:22:58.930 --> 00:23:00.790
+We'll do it together just because I don't want to spend
+
+00:23:00.790 --> 00:23:02.210
+too much time on this.
+
+00:23:02.210 --> 00:23:05.210
+What's the first step?
+
+00:23:07.630 --> 00:23:10.730
+Yeah. What do you find in vectors of x
+
+00:23:10.730 --> 00:23:12.910
+transpose and x transpose x? Yeah,
+
+00:23:12.910 --> 00:23:14.830
+it seems like all of the information in the singular
+
+00:23:14.830 --> 00:23:18.580
+value decomposition comes from x transpose x and x x transpose.
+
+00:23:18.810 --> 00:23:23.550
+So it'd be helpful to have those matrices on the page.
+
+00:23:23.550 --> 00:23:25.800
+x is friends.
+
+00:23:26.990 --> 00:23:29.030
+x transpose x, what is that?
+
+00:23:29.030 --> 00:23:30.050
+Well, remember,
+
+00:23:30.050 --> 00:23:34.550
+it contains the dot products of all pairs of what?
+
+00:23:39.950 --> 00:23:44.450
+x transpose x has the dot products of all pairs of what?
+
+00:23:45.770 --> 00:23:46.630
+Yeah.
+
+00:23:46.630 --> 00:23:47.770
+x columns.
+
+00:23:47.770 --> 00:23:48.450
+Columns, good.
+
+00:23:48.450 --> 00:23:50.970
+x transpose x has the pairs of columns.
+
+00:23:50.970 --> 00:23:53.430
+x x transpose has the pairs of rows.
+
+00:23:53.430 --> 00:23:55.570
+Normally, we have tall matrices,
+
+00:23:55.570 --> 00:23:58.950
+meaning x transpose x is usually smaller than x x transpose.
+
+00:23:58.950 --> 00:24:02.150
+Here we have a wide matrix, so it's sort of the opposite.
+
+00:24:02.150 --> 00:24:04.070
+So what is x transpose x here?
+
+00:24:04.070 --> 00:24:05.710
+Dot products of all pairs of columns.
+
+00:24:05.710 --> 00:24:09.010
+Column one with column one looks like 25,
+
+00:24:09.010 --> 00:24:12.760
+one with two is three,
+
+00:24:13.130 --> 00:24:16.530
+one with three is four,
+
+00:24:16.530 --> 00:24:19.290
+two with two is one, three with three is one,
+
+00:24:19.290 --> 00:24:22.290
+and these two are orthogonal.
+
+00:24:22.290 --> 00:24:23.210
+Okay.
+
+00:24:23.210 --> 00:24:26.810
+What about XXT? This is going to be a two by two matrix
+
+00:24:26.810 --> 00:24:29.110
+with dot products of rows with rows.
+
+00:24:29.110 --> 00:24:33.610
+What's row one with row one looks like 10?
+
+00:24:34.570 --> 00:24:37.190
+What's Rho 1 with Rho 2?
+
+00:24:37.190 --> 00:24:38.190
+12.
+
+00:24:39.670 --> 00:24:45.170
+And what's Rho 2 with Rho 2? 17.
+
+00:24:45.170 --> 00:24:46.670
+All right.
+
+00:24:47.810 --> 00:24:48.710
+OK.
+
+00:24:48.710 --> 00:24:50.890
+So we have x's friends.
+
+00:24:50.890 --> 00:24:53.630
+We can find its friends, eigenvalues, and eigenvectors,
+
+00:24:53.630 --> 00:24:55.410
+and we can stitch that information together.
+
+00:24:55.410 --> 00:24:56.730
+But remember,
+
+00:24:56.730 --> 00:24:58.830
+an important aspect of this,
+
+00:24:58.830 --> 00:25:01.670
+and really the nuance I'm trying to convey here,
+
+00:25:01.670 --> 00:25:06.970
+is that these friends need to always satisfy the relationship
+
+00:25:06.970 --> 00:25:10.090
+x times vi equals sigma i ui.
+
+00:25:10.090 --> 00:25:13.910
+And there's an accidental way you might not satisfy that
+
+00:25:13.910 --> 00:25:14.930
+relationship. And here's what I mean.
+
+00:25:17.850 --> 00:25:18.850
+OK,
+
+00:25:18.970 --> 00:25:22.870
+let's consider the eigenvalue of xx transpose,
+
+00:25:23.410 --> 00:25:25.170
+which is equal to,
+
+00:25:25.170 --> 00:25:26.510
+actually, tell me.
+
+00:25:26.510 --> 00:25:28.570
+For this matrix, which is not the one we're working on, So
+
+00:25:28.570 --> 00:25:32.270
+this vector,
+
+00:25:32.530 --> 00:25:35.570
+1 over square root of 6, 1 over square root of 6,
+
+00:25:35.570 --> 00:25:37.490
+0, and 2 over square root of 6,
+
+00:25:37.490 --> 00:25:40.330
+it is an eigenvector of xx transpose.
+
+00:25:40.330 --> 00:25:43.330
+What is the corresponding eigenvalue?
+
+00:25:44.410 --> 00:25:48.750
+What is the eigenvalue for this eigenvector of xx transpose?
+
+00:25:48.750 --> 00:25:49.590
+Yeah?
+
+00:25:49.590 --> 00:25:51.170
+Yeah, it's 225.
+
+00:25:51.170 --> 00:25:52.090
+Because remember,
+
+00:25:52.090 --> 00:25:55.230
+the square roots of the eigenvalues of xxt become the
+
+00:25:55.230 --> 00:25:58.730
+singular values. So this had an eigenvalue of
+
+00:25:58.730 --> 00:25:59.730
+225.
+
+00:26:00.270 --> 00:26:03.330
+Now, the fact that U is an orthogonal matrix means its
+
+00:26:03.330 --> 00:26:05.450
+columns need to be unit vectors.
+
+00:26:05.450 --> 00:26:07.530
+But once I pick a vector,
+
+00:26:07.530 --> 00:26:12.030
+there are two unit vectors that live in its direction.
+
+00:26:12.270 --> 00:26:16.770
+What other unit vector could I have put here?
+
+00:26:20.990 --> 00:26:25.490
+Another unit vector I could have put here.
+
+00:26:28.870 --> 00:26:29.870
+Yeah,
+
+00:26:30.550 --> 00:26:33.710
+what if all of these components were negative,
+
+00:26:33.710 --> 00:26:34.710
+right?
+
+00:26:35.190 --> 00:26:37.310
+What I'm more broadly getting at is,
+
+00:26:37.310 --> 00:26:38.290
+as an aside,
+
+00:26:38.290 --> 00:26:41.210
+pretend I tell you v is equal to 3,
+
+00:26:41.210 --> 00:26:44.250
+negative 4 is an eigenvector,
+
+00:26:44.250 --> 00:26:46.290
+and I want you to turn it into a unit vector.
+
+00:26:46.290 --> 00:26:49.130
+Both of these are equally valid answers.
+
+00:26:49.130 --> 00:26:54.990
+3 fifths and negative 4 fifths and negative 3 fifths and 4
+
+00:26:54.990 --> 00:26:57.350
+fifths. Both of those are equally valid
+
+00:26:57.350 --> 00:26:58.350
+eigenvectors.
+
+00:26:58.350 --> 00:26:59.270
+Because remember,
+
+00:26:59.270 --> 00:27:02.110
+if v is an eigenvector for an eigenvalue, then so is any
+
+00:27:02.110 --> 00:27:04.130
+scalar multiple of it.
+
+00:27:04.130 --> 00:27:08.490
+So what that means is while both of those are equally valid, if I
+
+00:27:08.490 --> 00:27:10.750
+multiply this thing by negative 1,
+
+00:27:10.750 --> 00:27:13.650
+then I'd have to also multiply its friend by negative 1 in
+
+00:27:13.650 --> 00:27:16.330
+order for the friend relationship to still be true.
+
+00:27:16.330 --> 00:27:20.110
+You see what I mean by that? So that's why you shouldn't just
+
+00:27:20.110 --> 00:27:23.290
+independently find the eigenvectors of XXT and XTX.
+
+00:27:23.670 --> 00:27:26.790
+You should find the eigenvectors of one of them and then make the
+
+00:27:26.790 --> 00:27:28.930
+friend relationship come true.
+
+00:27:28.930 --> 00:27:31.070
+So the sign is automatically picked for you.
+
+00:27:31.070 --> 00:27:34.490
+And that's what I wanted to illustrate here.
+
+00:27:34.490 --> 00:27:36.530
+So because I'm lazy,
+
+00:27:36.530 --> 00:27:38.930
+I'd rather start with a smaller matrix,
+
+00:27:38.930 --> 00:27:41.930
+easier to work with.
+
+00:27:50.850 --> 00:27:53.050
+What are its eigenvalues and eigenvectors?
+
+00:27:53.050 --> 00:27:54.050
+Well,
+
+00:27:54.710 --> 00:27:56.290
+let's find the eigenvalues first.
+
+00:27:56.290 --> 00:28:01.070
+They have to multiply to 170 minus 144, which is 26.
+
+00:28:01.550 --> 00:28:06.670
+And they've got to add to 27.
+
+00:28:06.670 --> 00:28:07.670
+OK,
+
+00:28:08.130 --> 00:28:10.050
+that works out not so bad.
+
+00:28:10.050 --> 00:28:12.070
+What are the eigenvalues and eigenvectors?
+
+00:28:12.070 --> 00:28:15.820
+Or sorry, what are the eigenvalues?
+
+00:28:17.050 --> 00:28:18.530
+It's 1 in 26.
+
+00:28:18.530 --> 00:28:20.550
+1 in 26. OK, good.
+
+00:28:20.550 --> 00:28:22.970
+And because I told you that we're going to sort the singular
+
+00:28:22.970 --> 00:28:26.050
+values in decreasing order, I'm going to pick lambda 1 to be the
+
+00:28:26.050 --> 00:28:27.550
+bigger eigenvalue.
+
+00:28:28.350 --> 00:28:30.750
+And lambda 2 is the smaller one.
+
+00:28:30.750 --> 00:28:31.690
+All right.
+
+00:28:31.690 --> 00:28:33.950
+We already have enough information
+
+00:28:33.950 --> 00:28:36.670
+to fill out the sigma matrix of the singular value
+
+00:28:36.670 --> 00:28:37.670
+decomposition.
+
+00:28:43.410 --> 00:28:46.450
+Maybe I'll skip two slides ahead because we're going to take up
+
+00:28:46.450 --> 00:28:47.630
+some space here.
+
+00:28:47.630 --> 00:28:50.830
+U is going to be 2 by 2.
+
+00:28:50.830 --> 00:28:54.430
+Sigma is going to be 2 by 3.
+
+00:28:54.430 --> 00:28:57.890
+And v transpose is going to be 3 by 3.
+
+00:28:57.890 --> 00:29:00.690
+Tell me the sigma matrix.
+
+00:29:00.690 --> 00:29:03.290
+I just found the eigenvalues of x,
+
+00:29:03.290 --> 00:29:05.570
+x, t are 26 and 1.
+
+00:29:05.570 --> 00:29:11.570
+So how do I fill out the sigma matrix?
+
+00:29:11.970 --> 00:29:14.010
+The eigenvalues are 26 and 1. Yeah?
+
+00:29:14.010 --> 00:29:16.090
+Start like in the top left and do 26,
+
+00:29:16.090 --> 00:29:18.010
+and then go down one, right one.
+
+00:29:18.010 --> 00:29:18.750
+Close.
+
+00:29:18.750 --> 00:29:19.690
+It's not 26.
+
+00:29:19.690 --> 00:29:20.750
+Oh, wait.
+
+00:29:20.750 --> 00:29:21.430
+The square root.
+
+00:29:21.430 --> 00:29:24.350
+The square root of 26.
+
+00:29:24.350 --> 00:29:26.430
+And then 1.
+
+00:29:26.430 --> 00:29:30.910
+And everything else is a 0.
+
+00:29:30.910 --> 00:29:31.630
+OK.
+
+00:29:31.630 --> 00:29:34.210
+And once again, you're seeing the fact that I mentioned,
+
+00:29:34.210 --> 00:29:38.590
+which is that the number of non-zero singular values is
+
+00:29:38.590 --> 00:29:40.890
+equal to the rank of the matrix.
+
+00:29:40.890 --> 00:29:43.290
+OK, there's a rank nullity theorem way to interpret this,
+
+00:29:43.290 --> 00:29:48.230
+but I don't want to spend too much time on that right now.
+
+00:29:48.230 --> 00:29:51.270
+Now we've got to find the eigenvectors for each eigenvalue
+
+00:29:51.270 --> 00:29:55.020
+here of x, x, t. Let's try and be quick here.
+
+00:29:55.130 --> 00:29:59.010
+So x, x, t is 10,
+
+00:29:59.010 --> 00:30:00.010
+12,
+
+00:30:00.270 --> 00:30:00.930
+12,
+
+00:30:00.930 --> 00:30:03.890
+and what was the last thing? 17.
+
+00:30:03.890 --> 00:30:08.250
+Let's find an eigenvector for lambda equals 1,
+
+00:30:09.210 --> 00:30:12.210
+just because it's smaller,
+
+00:30:15.450 --> 00:30:18.450
+times AB equals AB,
+
+00:30:19.370 --> 00:30:23.610
+10A plus 12B is equal to A,
+
+00:30:23.610 --> 00:30:26.950
+so 12B is equal to negative 9A,
+
+00:30:26.950 --> 00:30:30.700
+B is equal to negative three-quarters A.
+
+00:30:30.730 --> 00:30:35.850
+That look right? I think
+
+00:30:35.850 --> 00:30:36.850
+so.
+
+00:30:37.330 --> 00:30:39.290
+So what's the easy solution? Well, I need to do a is equal to
+
+00:30:39.290 --> 00:30:39.990
+4,
+
+00:30:39.990 --> 00:30:41.790
+b is equal to negative 3.
+
+00:30:41.790 --> 00:30:42.810
+But remember,
+
+00:30:42.810 --> 00:30:45.930
+we need this as a unit vector,
+
+00:30:45.930 --> 00:30:51.390
+if we're going to go store it in the u.
+
+00:30:51.390 --> 00:30:55.140
+So what should this be?
+
+00:30:55.610 --> 00:30:57.070
+What's the corresponding unit vector?
+
+00:30:57.070 --> 00:31:00.820
+4 fifths, negative 3 fifths. Yes.
+
+00:31:04.890 --> 00:31:08.170
+Or it could be the negative of that, but again that's where
+
+00:31:08.170 --> 00:31:11.770
+that friend relationship needing to be linked comes from.
+
+00:31:12.030 --> 00:31:14.150
+Okay, so where am I going to store this vector?
+
+00:31:14.150 --> 00:31:17.650
+4 fifths and negative 3 fifths.
+
+00:31:17.650 --> 00:31:22.900
+Where am I going to store that?
+
+00:31:26.390 --> 00:31:29.330
+In this decomposition, where does 4 fifths and negative 3
+
+00:31:29.330 --> 00:31:32.670
+fifths go? From the left, singular value from the left.
+
+00:31:32.670 --> 00:31:37.170
+It's the second column of U here.
+
+00:31:44.570 --> 00:31:47.030
+This, I trust you can find on your own.
+
+00:31:47.030 --> 00:31:51.190
+All you have to do is find an eigenvector of XXT with lambda
+
+00:31:51.190 --> 00:31:54.710
+equals 26 and turn it into a unit vector.
+
+00:31:54.710 --> 00:31:57.550
+That part's not super interesting.
+
+00:31:57.550 --> 00:32:00.110
+Now what I want to do is show how we would use the friend
+
+00:32:00.110 --> 00:32:01.110
+relationship.
+
+00:32:01.230 --> 00:32:04.490
+Let me just write that here.
+
+00:32:04.490 --> 00:32:10.190
+Unit IGVEC of XXT for lambda equals 26.
+
+00:32:11.370 --> 00:32:14.250
+Now let's use the friend relationship,
+
+00:32:14.250 --> 00:32:16.570
+xvi equals sigma iui,
+
+00:32:16.570 --> 00:32:20.320
+to figure out the v's.
+
+00:32:24.330 --> 00:32:26.490
+So we've only found
+
+00:32:26.490 --> 00:32:33.510
+u2,
+
+00:32:35.530 --> 00:32:41.530
+so the v that we can target with this is v2.
+
+00:32:42.930 --> 00:32:47.710
+Our goal is going to be to fill this in.
+
+00:32:47.710 --> 00:32:49.650
+What was the Freund relationship?
+
+00:32:49.650 --> 00:32:55.650
+It's that x times v2 is equal to sigma 2 u2.
+
+00:33:00.110 --> 00:33:01.610
+Let's see.
+
+00:33:02.410 --> 00:33:07.610
+I think I actually did this in the more complicated way than
+
+00:33:07.610 --> 00:33:08.610
+necessary.
+
+00:33:18.350 --> 00:33:21.050
+Still doable, but slightly annoying.
+
+00:33:21.050 --> 00:33:21.550
+OK,
+
+00:33:21.550 --> 00:33:24.350
+so what we'd have to do here
+
+00:33:24.350 --> 00:33:28.850
+is say x times how many components would be in v2.
+
+00:33:30.250 --> 00:33:34.750
+The vector v2, how many things are going to be in it?
+
+00:33:37.250 --> 00:33:38.750
+Yeah, 3.
+
+00:33:39.730 --> 00:33:45.730
+So x times abc just needs to be equal to 1 times
+
+00:33:45.910 --> 00:33:49.350
+4 fifths, and negative 3 fifths.
+
+00:33:49.350 --> 00:33:51.750
+And then this is a system you can solve for A, B, and C.
+
+00:33:51.750 --> 00:33:53.390
+There will be infinitely many answers.
+
+00:33:53.390 --> 00:33:55.730
+You pick a unit eigenvector,
+
+00:33:55.730 --> 00:33:59.190
+and you're good to go.
+
+00:33:59.190 --> 00:34:02.790
+Why did I say that I did this in the slightly more annoying way?
+
+00:34:02.790 --> 00:34:06.410
+Well, the easier thing to do would have been what?
+
+00:34:06.410 --> 00:34:10.170
+Initially, I was averse to working with xtx,
+
+00:34:10.390 --> 00:34:12.170
+because it's a bigger matrix.
+
+00:34:12.170 --> 00:34:15.210
+But if I did work with xtx, what would have been easier at this
+
+00:34:15.210 --> 00:34:16.210
+stage?
+
+00:34:16.290 --> 00:34:19.090
+If I already had this vector but didn't have this one,
+
+00:34:19.090 --> 00:34:21.990
+why would that have been easier?
+
+00:34:21.990 --> 00:34:22.570
+Yeah?
+
+00:34:22.570 --> 00:34:25.410
+Oh, because you'd have to find the vector with only two
+
+00:34:25.410 --> 00:34:26.670
+components instead of one.
+
+00:34:26.670 --> 00:34:28.350
+Well, I'd have to find a vector with two components, but I
+
+00:34:28.350 --> 00:34:30.530
+actually wouldn't have to solve a system of equations to do
+
+00:34:30.530 --> 00:34:32.570
+that. Because if I already had v2,
+
+00:34:33.210 --> 00:34:35.310
+I could multiply x by that
+
+00:34:35.310 --> 00:34:39.970
+and then just divide by sigma 2. And that would tell me u2.
+
+00:34:39.970 --> 00:34:44.090
+And so there are several ways you can go about doing this.
+
+00:34:44.090 --> 00:34:46.870
+As long as you find a u, v, and sigma where this relationship is
+
+00:34:46.870 --> 00:34:47.710
+true,
+
+00:34:47.710 --> 00:34:52.490
+starting by either finding v and sigma or u and sigma,
+
+00:34:52.730 --> 00:34:57.230
+we have enough information to do so.
+
+00:34:59.070 --> 00:35:03.990
+And so I'll note that down. easier to start
+
+00:35:03.990 --> 00:35:06.690
+with v i,
+
+00:35:08.370 --> 00:35:14.310
+then solve u i is equal to 1 over
+
+00:35:14.310 --> 00:35:18.060
+sigma i x v i.
+
+00:35:18.750 --> 00:35:19.750
+Now,
+
+00:35:20.610 --> 00:35:22.150
+that was one thing I wanted to mention.
+
+00:35:22.150 --> 00:35:26.870
+But there's this linking of columns of u to rows of v
+
+00:35:26.870 --> 00:35:28.590
+transpose. It falls apart.
+
+00:35:28.590 --> 00:35:30.390
+There's like one,
+
+00:35:30.390 --> 00:35:33.850
+you know, like this thing's friend is here and this thing's
+
+00:35:33.850 --> 00:35:37.050
+friend is here, but there's like something That's not exactly a
+
+00:35:37.050 --> 00:35:38.050
+match
+
+00:35:38.350 --> 00:35:41.270
+What am I getting at?
+
+00:35:41.270 --> 00:35:42.270
+Yeah
+
+00:35:43.490 --> 00:35:46.470
+Yeah, the third row of V transpose doesn't have a
+
+00:35:46.470 --> 00:35:47.970
+corresponding friend
+
+00:35:48.750 --> 00:35:49.750
+Okay
+
+00:35:50.150 --> 00:35:52.130
+Why is that?
+
+00:35:52.130 --> 00:35:55.630
+the third row of V transpose here
+
+00:35:55.630 --> 00:35:59.380
+Like tell me about it. Yeah
+
+00:35:59.610 --> 00:36:02.610
+The middle one has 0, 0 on the third row, so it doesn't matter
+
+00:36:02.610 --> 00:36:03.850
+what it is. Correct.
+
+00:36:03.850 --> 00:36:08.350
+When we end up doing the calculation of producing x,
+
+00:36:09.550 --> 00:36:13.610
+whatever we put here isn't actually going to contribute to
+
+00:36:13.610 --> 00:36:16.150
+our calculation of x,
+
+00:36:16.150 --> 00:36:20.650
+because this row will always be multiplied by 0, 0.
+
+00:36:21.510 --> 00:36:23.250
+So it doesn't actually matter.
+
+00:36:23.250 --> 00:36:28.500
+But it does matter for the sake of v being an orthogonal matrix.
+
+00:36:29.710 --> 00:36:32.010
+For the sake of v being an orthogonal matrix,
+
+00:36:32.010 --> 00:36:35.090
+this just needs to be a vector that's orthogonal to both of
+
+00:36:35.090 --> 00:36:36.090
+these.
+
+00:36:38.870 --> 00:36:41.070
+So it turns out this vector,
+
+00:36:41.070 --> 00:36:42.070
+v,
+
+00:36:43.950 --> 00:36:48.450
+is in the something of the matrix.
+
+00:36:53.790 --> 00:36:56.790
+This third vector, v3,
+
+00:36:56.990 --> 00:36:57.810
+is something,
+
+00:36:57.810 --> 00:37:00.810
+is in the something.
+
+00:37:01.350 --> 00:37:02.350
+Yeah?
+
+00:37:05.030 --> 00:37:06.030
+Related,
+
+00:37:06.330 --> 00:37:09.070
+but this is not quite what I'm getting at, but I think you're
+
+00:37:09.070 --> 00:37:10.070
+close. Yeah?
+
+00:37:10.130 --> 00:37:14.050
+Yeah, it's in the null space of x.
+
+00:37:14.050 --> 00:37:17.310
+And this is related to a fact that we mentioned way earlier
+
+00:37:17.310 --> 00:37:23.230
+that the row space and null space
+
+00:37:23.230 --> 00:37:25.030
+were orthogonal complements,
+
+00:37:25.030 --> 00:37:28.270
+and the column space and left null space were orthogonal
+
+00:37:28.270 --> 00:37:29.270
+complements.
+
+00:37:29.410 --> 00:37:31.810
+What was an orthogonal complement?
+
+00:37:31.810 --> 00:37:37.430
+What's the orthogonal complement of a plane in R3?
+
+00:37:38.110 --> 00:37:42.610
+A plane spanned by two vectors, so it's a subspace.
+
+00:37:44.350 --> 00:37:47.950
+its orthogonal complement is this line perpendicular to it.
+
+00:37:48.670 --> 00:37:51.630
+And if you have the plane plus the line,
+
+00:37:51.630 --> 00:37:53.850
+well then you could reach any vector in R3,
+
+00:37:53.850 --> 00:37:54.670
+right?
+
+00:37:54.670 --> 00:37:57.610
+The whole idea here is that the columns of V,
+
+00:37:57.610 --> 00:38:00.270
+or the rows of V transpose,
+
+00:38:00.270 --> 00:38:02.010
+span all of RD,
+
+00:38:02.010 --> 00:38:05.190
+which means the things that we didn't already include
+
+00:38:05.190 --> 00:38:10.410
+must fill up the rest of RD,
+
+00:38:10.410 --> 00:38:13.370
+because this is a d by d matrix.
+
+00:38:13.370 --> 00:38:17.070
+Another way to look at this is that we've seen throughout the
+
+00:38:17.070 --> 00:38:20.430
+semester that all of these matrices have the same rank,
+
+00:38:20.430 --> 00:38:23.470
+x, x transpose, x, x, x transpose.
+
+00:38:23.470 --> 00:38:25.750
+They all have the same rank. And in this case, their rank is
+
+00:38:25.750 --> 00:38:27.110
+all 2.
+
+00:38:27.110 --> 00:38:32.710
+But this is a 3 by 3 matrix, which means the dimension of its
+
+00:38:32.710 --> 00:38:34.650
+null space should be 1.
+
+00:38:34.650 --> 00:38:37.610
+And if the dimension of its null space is 1, let me write this
+
+00:38:37.610 --> 00:38:38.610
+out,
+
+00:38:40.210 --> 00:38:42.470
+in previous example,
+
+00:38:46.190 --> 00:38:49.470
+x is 2 by 3,
+
+00:38:49.470 --> 00:38:52.470
+rank x is 2,
+
+00:38:53.010 --> 00:38:59.410
+x t x is 3 by 3, rank 2.
+
+00:38:59.410 --> 00:39:05.250
+So the dimension of the null space of x transpose
+
+00:39:05.250 --> 00:39:06.130
+x
+
+00:39:06.130 --> 00:39:09.790
+is equal to 3 minus 2, which is 1,
+
+00:39:09.790 --> 00:39:14.130
+which means this matrix has a null space
+
+00:39:14.130 --> 00:39:17.810
+of dimension 1.
+
+00:39:19.490 --> 00:39:23.990
+What that tells you is the multiplicity
+
+00:39:24.210 --> 00:39:27.750
+of the eigenvalue 0 is also 1.
+
+00:39:27.750 --> 00:39:31.250
+And because x transpose x is a diagonalizable matrix,
+
+00:39:31.250 --> 00:39:37.250
+Why do I know x transpose x is diagonalizable?
+
+00:39:44.370 --> 00:39:46.970
+Because what's the easy way I know this is a diagonalizable
+
+00:39:46.970 --> 00:39:47.970
+matrix?
+
+00:39:48.390 --> 00:39:50.640
+Because it's orthogonal.
+
+00:39:52.170 --> 00:39:53.990
+I see what you're getting at. But this is not an orthogonal
+
+00:39:53.990 --> 00:39:54.990
+matrix.
+
+00:39:55.430 --> 00:39:56.730
+It's a metric.
+
+00:39:56.730 --> 00:39:57.730
+Yeah.
+
+00:39:58.370 --> 00:40:00.290
+This is just a fact. You should just know who you're
+
+00:40:00.290 --> 00:40:01.570
+for. If the matrix is symmetric,
+
+00:40:02.590 --> 00:40:04.090
+it's diagonalizable,
+
+00:40:04.300 --> 00:40:08.390
+which means every eigenvalue has equal algebraic and geometric
+
+00:40:08.390 --> 00:40:09.390
+multiplicities.
+
+00:40:16.930 --> 00:40:22.370
+What that means is the eigenvalue of 0
+
+00:40:22.370 --> 00:40:26.120
+has both an algebraic and geometric multiplicity of 1.
+
+00:40:26.650 --> 00:40:29.170
+The null space has dimension 1.
+
+00:40:29.170 --> 00:40:30.170
+Yeah.
+
+00:40:30.210 --> 00:40:31.270
+Just to confirm,
+
+00:40:31.270 --> 00:40:32.950
+it doesn't go the other way.
+
+00:40:32.950 --> 00:40:36.330
+So just because a matrix is diagonalizable,
+
+00:40:36.330 --> 00:40:38.290
+it doesn't necessarily mean it's symmetric.
+
+00:40:38.290 --> 00:40:39.490
+Correct, correct, correct.
+
+00:40:39.490 --> 00:40:42.750
+You can have diagonalizable non-symmetric matrices.
+
+00:40:43.390 --> 00:40:47.130
+If a matrix is diagonalizable but not symmetric,
+
+00:40:47.130 --> 00:40:50.880
+what was the decomposition we would give it?
+
+00:40:57.090 --> 00:40:58.610
+or not necessarily
+
+00:40:58.610 --> 00:41:04.610
+symmetric. How would we decompose
+
+00:41:04.610 --> 00:41:07.810
+it? We said A equals something.
+
+00:41:07.810 --> 00:41:08.810
+Yeah?
+
+00:41:09.030 --> 00:41:11.190
+v lambda v inverse.
+
+00:41:11.190 --> 00:41:12.650
+v lambda v inverse.
+
+00:41:12.650 --> 00:41:15.270
+That's for just a general diagonalizable matrix.
+
+00:41:15.270 --> 00:41:20.530
+Symmetric is always
+
+00:41:20.530 --> 00:41:21.530
+diagonalizable.
+
+00:41:28.920 --> 00:41:34.130
+And there we say a is equal to q lambda
+
+00:41:34.130 --> 00:41:35.990
+q transpose.
+
+00:41:36.450 --> 00:41:37.250
+Good.
+
+00:41:37.250 --> 00:41:38.710
+It's an important clarification.
+
+00:41:38.710 --> 00:41:42.390
+And the fact that x transpose x and x x transpose are both
+
+00:41:42.390 --> 00:41:47.830
+symmetric allowed us to just use this for both XX transpose and X
+
+00:41:47.830 --> 00:41:50.370
+transpose X and that's how we invented the singular value
+
+00:41:50.370 --> 00:41:51.370
+decomposition.
+
+00:41:52.610 --> 00:41:55.590
+Okay all I was getting at over here is that because of the
+
+00:41:55.590 --> 00:41:56.870
+shapes of these matrices,
+
+00:41:56.870 --> 00:42:01.570
+maybe it's better to go back to the more general picture we
+
+00:42:01.570 --> 00:42:02.470
+looked at here,
+
+00:42:02.470 --> 00:42:08.010
+because this is N by N and this is D by D, if X is not square,
+
+00:42:08.010 --> 00:42:11.410
+one of these matrices will be bigger than the other.
+
+00:42:11.410 --> 00:42:14.230
+One will be 5 by 5. One will be 3 by 3.
+
+00:42:14.230 --> 00:42:19.110
+But the max rank of x is the min of n and d.
+
+00:42:19.110 --> 00:42:23.810
+So if we have a 5 by 3 matrix x or a 3 by 12 matrix x,
+
+00:42:23.810 --> 00:42:26.450
+in both of those cases, the max rank is 3.
+
+00:42:26.450 --> 00:42:29.830
+But I still have a 12 by 12 matrix here if I had a 3 by 12
+
+00:42:29.830 --> 00:42:30.830
+x.
+
+00:42:30.970 --> 00:42:33.990
+And I'd still have a 3 by 12 sigma here.
+
+00:42:33.990 --> 00:42:39.150
+OK? So even if the rank was maxed out and I had a 3 by 12
+
+00:42:39.150 --> 00:42:42.150
+matrix with rank 3,
+
+00:42:42.630 --> 00:42:46.970
+I'd have a lot of zeros in here, and only the first three rows
+
+00:42:46.970 --> 00:42:49.790
+here would have friends in u.
+
+00:42:49.790 --> 00:42:54.070
+The rest would have to come from the null space of x.
+
+00:42:54.070 --> 00:42:55.070
+OK?
+
+00:42:55.310 --> 00:42:57.030
+Or the null space of x transpose x.
+
+00:42:57.030 --> 00:42:59.450
+Now, this is a deeper fact.
+
+00:42:59.450 --> 00:43:01.390
+If you look back at this slide, we were talking about the
+
+00:43:01.390 --> 00:43:04.010
+dimension of the null space of x transpose x,
+
+00:43:04.010 --> 00:43:07.210
+but what do we know about the null space of x transpose x and
+
+00:43:07.210 --> 00:43:10.960
+the null space of x?
+
+00:43:25.410 --> 00:43:31.030
+The dimension of the null space of x transpose
+
+00:43:31.030 --> 00:43:32.030
+x.
+
+00:43:32.510 --> 00:43:37.010
+is also equal to the dimension of the null space of x,
+
+00:43:41.450 --> 00:43:44.450
+because the null spaces themselves are equal.
+
+00:43:46.030 --> 00:43:48.670
+This is not an obvious fact. There was a video about this way
+
+00:43:48.670 --> 00:43:51.010
+earlier in the semester between midterm 1 and midterm 2, which
+
+00:43:51.010 --> 00:43:56.750
+you can review the notes for
+
+00:43:56.750 --> 00:43:57.750
+proof.
+
+00:43:58.070 --> 00:44:00.930
+That video is how we proved x and x transpose x have the same
+
+00:44:00.930 --> 00:44:04.530
+rank to begin with, Because they have the same number of columns.
+
+00:44:04.530 --> 00:44:06.270
+And we showed that, well,
+
+00:44:06.270 --> 00:44:09.650
+if they have the same number of columns and the same null space,
+
+00:44:09.650 --> 00:44:13.110
+then their ranks must both be D minus the dimension of the null
+
+00:44:13.110 --> 00:44:13.870
+space.
+
+00:44:13.870 --> 00:44:16.450
+And if they have the same null space, we're good.
+
+00:44:16.450 --> 00:44:22.270
+So all I'm getting at is if the matrix is wide
+
+00:44:22.270 --> 00:44:25.630
+and there are extra rows at the bottom of V that don't have
+
+00:44:25.630 --> 00:44:26.890
+friends in U,
+
+00:44:26.890 --> 00:44:28.390
+those rows
+
+00:44:28.390 --> 00:44:31.450
+are a basis for the null space of X.
+
+00:44:31.450 --> 00:44:32.290
+Similarly,
+
+00:44:32.290 --> 00:44:33.790
+in the other case,
+
+00:44:33.790 --> 00:44:38.290
+where if the matrix is tall,
+
+00:44:39.130 --> 00:44:42.290
+then there will be a bunch of columns in U that don't have
+
+00:44:42.290 --> 00:44:43.510
+friends in V.
+
+00:44:43.510 --> 00:44:45.530
+And those columns in U
+
+00:44:45.530 --> 00:44:49.470
+will live in the null space of x transpose,
+
+00:44:49.470 --> 00:44:52.070
+if you flip the reasoning.
+
+00:44:52.070 --> 00:44:56.050
+Now, if the matrix isn't of full rank, like if you have a 3 by 12
+
+00:44:56.050 --> 00:45:00.190
+matrix of rank 1, well, then both x and x transpose will have
+
+00:45:00.190 --> 00:45:03.940
+null space vectors, and those will be in both u and v.
+
+00:45:04.510 --> 00:45:07.330
+The easy way to think about when
+
+00:45:07.330 --> 00:45:11.550
+you have a u that doesn't have a friend in v is by looking at
+
+00:45:11.550 --> 00:45:12.930
+this relationship.
+
+00:45:12.930 --> 00:45:18.180
+xv equals sigma u, or maybe look at this relationship.
+
+00:45:18.290 --> 00:45:21.370
+When can you not find a friend relationship? Well, it's any
+
+00:45:21.370 --> 00:45:23.830
+time you'd have to divide by 0.
+
+00:45:23.830 --> 00:45:26.190
+So if you're not dividing by 0,
+
+00:45:26.190 --> 00:45:27.450
+well, then x, v,
+
+00:45:27.450 --> 00:45:29.890
+and sigma can all be linked together.
+
+00:45:29.890 --> 00:45:32.290
+If you're forced to divide by 0,
+
+00:45:32.290 --> 00:45:35.090
+well, then it either means this is in the null space of x
+
+00:45:35.090 --> 00:45:39.590
+transpose, or this is in the null space of x.
+
+00:45:41.430 --> 00:45:43.370
+OK, so there's a lot there.
+
+00:45:43.370 --> 00:45:43.890
+And again,
+
+00:45:43.890 --> 00:45:48.230
+I'm not really going to ask an exam question that's like,
+
+00:45:48.230 --> 00:45:51.890
+here, start from scratch and find the x, v, d of a matrix.
+
+00:45:51.890 --> 00:45:56.290
+There are basic questions like that in homework
+
+00:45:56.290 --> 00:45:57.970
+11,
+
+00:45:58.230 --> 00:46:00.450
+but for very small examples, like the ones that we just did
+
+00:46:00.450 --> 00:46:01.130
+here.
+
+00:46:01.130 --> 00:46:03.470
+For the most part, what I really care about is that you
+
+00:46:03.470 --> 00:46:07.070
+understand what information is stored in the singular value
+
+00:46:07.070 --> 00:46:10.970
+decomposition and how the various columns of U are related
+
+00:46:10.970 --> 00:46:12.790
+to the rows of V transpose.
+
+00:46:12.790 --> 00:46:14.090
+Using it is more important.
+
+00:46:14.090 --> 00:46:15.450
+The computation of it,
+
+00:46:15.450 --> 00:46:18.810
+in practice, we'll just use the computer to do it.
+
+00:46:18.810 --> 00:46:21.670
+Sound okay? All right, and I've included a summary from the
+
+00:46:21.670 --> 00:46:25.420
+course notes that repeats some of the logic we just discussed.
+
+00:46:25.450 --> 00:46:26.110
+OK,
+
+00:46:26.110 --> 00:46:28.930
+what can we do with the singular value decomposition?
+
+00:46:28.930 --> 00:46:29.930
+Well,
+
+00:46:29.970 --> 00:46:34.470
+let's go back to this example,
+
+00:46:35.770 --> 00:46:39.520
+which actually, let me duplicate this.
+
+00:46:43.570 --> 00:46:45.070
+Crop it.
+
+00:46:48.730 --> 00:46:51.730
+Let's start with this.
+
+00:46:51.750 --> 00:46:52.750
+OK.
+
+00:46:52.850 --> 00:46:55.570
+Notice this is the same singular value decomposition I showed
+
+00:46:55.570 --> 00:46:57.770
+maybe 20 minutes ago, I don't know how many minutes ago it
+
+00:46:57.770 --> 00:47:00.190
+was, but at some point earlier in the lecture,
+
+00:47:00.190 --> 00:47:02.430
+where I said the first column of u,
+
+00:47:02.430 --> 00:47:05.030
+that number 15, and the first row of v transpose, they're all
+
+00:47:05.030 --> 00:47:05.730
+friends.
+
+00:47:05.730 --> 00:47:06.950
+They're colored in blue here.
+
+00:47:06.950 --> 00:47:09.030
+And then the second column of u,
+
+00:47:09.030 --> 00:47:10.910
+second singular value, which is 3 here,
+
+00:47:10.910 --> 00:47:13.890
+and second row of v transpose, they're also all friends.
+
+00:47:13.890 --> 00:47:17.870
+What I didn't show you is the matrix whose singular value
+
+00:47:17.870 --> 00:47:19.890
+decomposition this is.
+
+00:47:19.890 --> 00:47:23.030
+And that was a matrix whose components were all integers.
+
+00:47:23.030 --> 00:47:25.110
+Just because I have square roots here doesn't mean the actual
+
+00:47:25.110 --> 00:47:26.770
+matrix is made up of square roots.
+
+00:47:26.770 --> 00:47:28.350
+Remember, you're going to see a lot of square roots here because
+
+00:47:28.350 --> 00:47:30.370
+these have to be unit vectors.
+
+00:47:30.370 --> 00:47:34.170
+But the square roots here and square roots here will all
+
+00:47:34.170 --> 00:47:38.670
+cancel out when you do the multiplication.
+
+00:47:40.690 --> 00:47:42.670
+Now, here's a big leap. You're probably not going to
+
+00:47:42.670 --> 00:47:44.970
+believe me when I say what I'm about to say, but it'll take
+
+00:47:44.970 --> 00:47:46.250
+some time to marinate.
+
+00:47:46.250 --> 00:47:49.490
+We've spent a lot of time discussing the various ways you
+
+00:47:49.490 --> 00:47:53.370
+can interpret multiplying matrices together.
+
+00:47:54.770 --> 00:47:58.270
+And the default interpretation, based on the way that I
+
+00:47:58.270 --> 00:47:59.770
+presented things,
+
+00:48:00.350 --> 00:48:03.010
+I think is when you multiply A by B,
+
+00:48:03.010 --> 00:48:08.250
+what you're likely thinking of is multiplying
+
+00:48:08.250 --> 00:48:09.490
+A.
+
+00:48:15.590 --> 00:48:21.070
+This is N by D, and this is D by P.
+
+00:48:21.070 --> 00:48:23.950
+You're likely thinking of multiplying A
+
+00:48:23.950 --> 00:48:26.350
+by the columns of B,
+
+00:48:26.350 --> 00:48:29.770
+because this is the way we presented it.
+
+00:48:29.770 --> 00:48:33.230
+This is not the only interpretation that exists of
+
+00:48:33.230 --> 00:48:34.730
+matrix multiplication.
+
+00:48:35.830 --> 00:48:38.830
+Another interpretation is you can actually think of this,
+
+00:48:39.010 --> 00:48:44.260
+you can think of it in this summation view.
+
+00:48:44.950 --> 00:48:48.630
+This is going to take a leap of faith, but trust me here and
+
+00:48:48.630 --> 00:48:51.030
+then work out the calculation afterwards so that you see that
+
+00:48:51.030 --> 00:48:55.010
+it ends up being the same thing as what I'm about to propose.
+
+00:48:55.010 --> 00:48:59.110
+It turns out when you multiply u,
+
+00:48:59.110 --> 00:49:00.990
+sigma, and v transpose,
+
+00:49:00.990 --> 00:49:06.950
+what we're doing is we're writing x here as a sum of two
+
+00:49:06.950 --> 00:49:08.450
+separate matrices.
+
+00:49:11.010 --> 00:49:13.750
+Notice this first matrix,
+
+00:49:13.750 --> 00:49:16.170
+but what was the name of this type of product?
+
+00:49:16.170 --> 00:49:18.750
+We saw this in lab a few weeks ago, and there's a reason I put
+
+00:49:18.750 --> 00:49:19.850
+that in lab.
+
+00:49:19.850 --> 00:49:21.770
+What was the name of this kind of product,
+
+00:49:21.770 --> 00:49:25.850
+where you have a column vector times a row?
+
+00:49:25.850 --> 00:49:27.990
+It's not a dot product. This is going to end up being a
+
+00:49:27.990 --> 00:49:29.870
+matrix, not a number.
+
+00:49:29.870 --> 00:49:34.370
+What was the name of this operation? It started with an O.
+
+00:49:34.710 --> 00:49:35.270
+Yeah,
+
+00:49:35.270 --> 00:49:36.550
+outer product.
+
+00:49:36.550 --> 00:49:38.550
+Remember, there's a lab question about this,
+
+00:49:38.550 --> 00:49:42.670
+where if you take something like 1,
+
+00:49:42.670 --> 00:49:46.270
+2 times 3, 4, 5,
+
+00:49:46.270 --> 00:49:49.790
+this gives you the matrix 3, 4, 5,
+
+00:49:49.790 --> 00:49:52.040
+6, 8, 10.
+
+00:49:53.070 --> 00:49:57.330
+And notice every row is a scalar multiple of 3, 4, 5, and every
+
+00:49:57.330 --> 00:49:59.210
+column is a scalar multiple of 1, 2.
+
+00:49:59.210 --> 00:50:04.460
+So what is the rank of this matrix?
+
+00:50:04.610 --> 00:50:05.610
+Yeah,
+
+00:50:05.790 --> 00:50:06.790
+1.
+
+00:50:07.130 --> 00:50:10.450
+The only possible rank of an outer product is 0 or 1.
+
+00:50:10.450 --> 00:50:13.870
+It's 0 if this were the 0 vector or this were the 0 vector,
+
+00:50:13.870 --> 00:50:16.120
+otherwise it's 1.
+
+00:50:16.750 --> 00:50:20.690
+Because every column is a scale of multiples of each other.
+
+00:50:20.690 --> 00:50:24.710
+Anyways, the big picture idea here is that the SVD
+
+00:50:24.710 --> 00:50:27.330
+says, or,
+
+00:50:27.550 --> 00:50:28.310
+you know,
+
+00:50:28.310 --> 00:50:30.750
+we acquired this using the SVD,
+
+00:50:30.750 --> 00:50:34.530
+but you can interpret matrix multiplication as saying X here
+
+00:50:34.530 --> 00:50:38.990
+is produced at the sum of three separate matrices,
+
+00:50:38.990 --> 00:50:40.690
+or sorry, two separate matrices.
+
+00:50:40.690 --> 00:50:46.090
+The first one comes by taking the outer product of the first
+
+00:50:46.090 --> 00:50:47.130
+row of U,
+
+00:50:47.130 --> 00:50:51.110
+sorry, first column of U and first row of V transpose and
+
+00:50:51.110 --> 00:50:53.310
+scaling that by 15,
+
+00:50:53.310 --> 00:50:54.630
+plus,
+
+00:50:54.950 --> 00:50:58.830
+now that second matrix comes from taking the second column of
+
+00:50:58.830 --> 00:50:59.830
+u,
+
+00:51:00.370 --> 00:51:04.120
+outer producting it with the second row of v transpose,
+
+00:51:04.170 --> 00:51:07.920
+and scaling that by 3.
+
+00:51:07.950 --> 00:51:11.690
+Let's just take that at face value for now.
+
+00:51:11.690 --> 00:51:15.410
+Check out what happens when you multiply out these two outer
+
+00:51:15.410 --> 00:51:16.410
+products.
+
+00:51:16.850 --> 00:51:20.430
+15 times something plus 3 times something else.
+
+00:51:20.430 --> 00:51:22.790
+And remember, the original matrix x, let me just write this
+
+00:51:22.790 --> 00:51:26.670
+down here just so it's easier to compare,
+
+00:51:26.670 --> 00:51:29.670
+was 3, 2, 5,
+
+00:51:29.910 --> 00:51:32.710
+2, 3, 5,
+
+00:51:33.390 --> 00:51:35.390
+2, negative 2, 10,
+
+00:51:35.390 --> 00:51:37.640
+5, 5, 10.
+
+00:51:45.510 --> 00:51:51.450
+What do you notice about these two
+
+00:51:51.450 --> 00:51:52.450
+matrices?
+
+00:51:53.350 --> 00:51:56.750
+It's true that if you add them up, you get back to x,
+
+00:51:56.750 --> 00:51:57.130
+right?
+
+00:51:57.130 --> 00:52:02.510
+Five halves plus a half is six halves, which is three.
+
+00:52:03.090 --> 00:52:04.250
+Or you know,
+
+00:52:04.250 --> 00:52:07.230
+five plus zero is five. So, if you add them up, you do
+
+00:52:07.230 --> 00:52:08.730
+get X.
+
+00:52:09.110 --> 00:52:14.360
+And maybe I can just say this.
+
+00:52:16.770 --> 00:52:20.130
+But they don't both equally contribute to this, like,
+
+00:52:20.130 --> 00:52:22.380
+reconstruction of X.
+
+00:52:22.610 --> 00:52:26.370
+Which one, if I just had to look at it in isolation,
+
+00:52:26.370 --> 00:52:29.370
+is closer to X?
+
+00:52:31.910 --> 00:52:36.410
+So which of these two matrices is closer to x?
+
+00:52:38.130 --> 00:52:38.890
+Yeah.
+
+00:52:38.890 --> 00:52:40.750
+The first one was a lot closer.
+
+00:52:40.750 --> 00:52:44.810
+Yeah, the first one itself is already pretty close to x.
+
+00:52:44.810 --> 00:52:48.190
+Though, I mean, it can't be exactly equal to x because the
+
+00:52:48.190 --> 00:52:52.410
+rank of x is 2, and the rank of this thing is what?
+
+00:52:52.410 --> 00:52:54.730
+What's the rank of this thing?
+
+00:52:54.730 --> 00:52:55.350
+1.
+
+00:52:55.350 --> 00:52:56.890
+It had to be 1 because it's an outer product.
+
+00:52:56.890 --> 00:53:01.390
+It's an outer product times 15, so it's still an outer product.
+
+00:53:01.870 --> 00:53:03.730
+It's pretty close to x, though.
+
+00:53:03.730 --> 00:53:06.350
+I have 2.5, 2.5,
+
+00:53:06.390 --> 00:53:09.270
+and 5, but x has 3, 2, and 5.
+
+00:53:09.270 --> 00:53:10.890
+I have 2.5, 2.5,
+
+00:53:10.890 --> 00:53:11.930
+and 5,
+
+00:53:11.930 --> 00:53:14.470
+x has 2, 3, and 5.
+
+00:53:14.470 --> 00:53:16.670
+It's not x, but it's close.
+
+00:53:16.670 --> 00:53:21.330
+In fact, it's the closest possible rank 1 matrix to x.
+
+00:53:39.690 --> 00:53:41.210
+And this is,
+
+00:53:41.210 --> 00:53:43.710
+you know, you're going to explore more of this idea of low
+
+00:53:43.710 --> 00:53:47.510
+rank approximations to matrices in a question that's in homework
+
+00:53:47.510 --> 00:53:48.510
+11.
+
+00:53:50.050 --> 00:53:53.930
+But what we've produced, if we just look at that first matrix,
+
+00:53:53.930 --> 00:53:59.350
+which is an outer product of u1 times v1 transpose scaled by
+
+00:53:59.350 --> 00:54:00.810
+sigma 1,
+
+00:54:00.810 --> 00:54:04.070
+that is a rank one approximation of x.
+
+00:54:04.070 --> 00:54:08.270
+And among all rank one matrices you could write that are of
+
+00:54:08.270 --> 00:54:10.210
+shape four rows and three columns,
+
+00:54:10.210 --> 00:54:12.670
+none of them are closer to x.
+
+00:54:12.670 --> 00:54:13.830
+Now you might wonder,
+
+00:54:13.830 --> 00:54:17.250
+how do you measure how close one matrix is to another matrix?
+
+00:54:17.250 --> 00:54:19.090
+It's not something we've done before.
+
+00:54:19.090 --> 00:54:21.830
+We've, of course, described how far one vector is to another
+
+00:54:21.830 --> 00:54:22.830
+vector.
+
+00:54:22.990 --> 00:54:25.550
+You can take the, you know,
+
+00:54:25.550 --> 00:54:27.750
+the length of the error vector between them,
+
+00:54:27.750 --> 00:54:33.000
+but how do you measure how close one matrix is to another matrix?
+
+00:54:37.070 --> 00:54:41.530
+If I wanted to try and quantify this fact that this is the
+
+00:54:41.530 --> 00:54:43.810
+closest possible rank one matrix,
+
+00:54:43.810 --> 00:54:48.310
+like What thing is this rank-1 matrix minimizing?
+
+00:55:03.670 --> 00:55:05.290
+Think that's out of the box here.
+
+00:55:05.290 --> 00:55:07.130
+Again, this is not something we've done before.
+
+00:55:07.130 --> 00:55:12.380
+But how would I measure how far apart two matrices are?
+
+00:55:13.290 --> 00:55:15.510
+Just using the things you've already learned.
+
+00:55:15.510 --> 00:55:17.570
+Again, we haven't done this exact thing.
+
+00:55:17.570 --> 00:55:20.210
+If you had to think of a way to do it, how would you do it?
+
+00:55:20.210 --> 00:55:24.790
+I guess inside the sum of the difference between each element,
+
+00:55:24.790 --> 00:55:27.040
+that's pretty primitive.
+
+00:55:27.310 --> 00:55:28.770
+That's largely what we're going to do.
+
+00:55:28.770 --> 00:55:31.210
+What we're going to do is just pretend the matrices are just
+
+00:55:31.210 --> 00:55:34.590
+vectors that were stacked into matrices.
+
+00:55:34.590 --> 00:55:35.950
+You can just pull it apart,
+
+00:55:35.950 --> 00:55:38.950
+make it one long vector, and then just find the length of the
+
+00:55:38.950 --> 00:55:40.850
+difference, okay?
+
+00:55:42.410 --> 00:55:44.570
+So as an aside,
+
+00:55:44.570 --> 00:55:48.730
+there's an idea called the Frobenius norm.
+
+00:55:49.170 --> 00:55:53.830
+It's a strangely complicated name, but all it is is a way of
+
+00:55:53.830 --> 00:55:57.650
+measuring the size of a matrix,
+
+00:55:57.650 --> 00:55:58.650
+okay?
+
+00:55:58.870 --> 00:56:01.410
+And let's suppose I have the matrix, I don't know,
+
+00:56:01.410 --> 00:56:05.110
+1, 2, 3, 4, 5, 6,
+
+00:56:05.110 --> 00:56:07.390
+the Frobenius norm of A
+
+00:56:07.390 --> 00:56:14.050
+is
+
+00:56:14.050 --> 00:56:18.130
+the regular squared L2 norm of A if you thought of it as a
+
+00:56:18.130 --> 00:56:19.130
+vector.
+
+00:56:19.130 --> 00:56:22.870
+So it's the square root of 1 squared plus 2 squared plus 3
+
+00:56:22.870 --> 00:56:27.370
+squared plus all the way through 6 squared.
+
+00:56:27.830 --> 00:56:33.630
+And the kind of thing you're going to explore in homework 11
+
+00:56:33.630 --> 00:56:36.950
+is how this Frobenius norm is actually related to the
+
+00:56:36.950 --> 00:56:39.830
+eigenvalues of x transpose x or A transpose A here.
+
+00:56:39.830 --> 00:56:42.830
+There are some non-obvious connections that you'll see.
+
+00:56:43.790 --> 00:56:49.040
+So how do I measure how far apart two matrices are?
+
+00:56:58.930 --> 00:57:03.790
+I can just take their difference and compute the Frobenius norm.
+
+00:57:05.050 --> 00:57:10.530
+So what this is saying here is if I considered all four by
+
+00:57:10.530 --> 00:57:14.280
+three matrices of rank one,
+
+00:57:14.510 --> 00:57:16.690
+of which there are infinitely many,
+
+00:57:16.690 --> 00:57:21.190
+the rank one matrix that is closest to x is this one.
+
+00:57:21.310 --> 00:57:25.690
+And the rank 2 matrix that's closest to x is the sum of these
+
+00:57:25.690 --> 00:57:26.690
+two.
+
+00:57:27.090 --> 00:57:30.010
+Because x is a rank 2 matrix, you can make it exactly using
+
+00:57:30.010 --> 00:57:31.270
+those two.
+
+00:57:31.270 --> 00:57:35.110
+But if x's rank were 3, for example,
+
+00:57:35.110 --> 00:57:38.330
+then the sum of these two wouldn't be x.
+
+00:57:38.330 --> 00:57:39.330
+Instead,
+
+00:57:39.690 --> 00:57:44.130
+the sum of these two would be the best rank 2 approximation of
+
+00:57:44.130 --> 00:57:47.430
+x. Do we see how adding two rank
+
+00:57:47.430 --> 00:57:51.330
+one pieces gives us a rank at most two matrix?
+
+00:57:51.330 --> 00:57:53.210
+Okay, again, this is something you explored in lab.
+
+00:57:53.210 --> 00:57:57.430
+The only way the sum of these two would be rank one is if
+
+00:57:57.430 --> 00:58:02.910
+these vectors were scalar multiples of each other or these
+
+00:58:02.910 --> 00:58:05.010
+vectors were scalar multiples of each other.
+
+00:58:05.010 --> 00:58:07.210
+But as long as neither of those things are true,
+
+00:58:07.210 --> 00:58:10.130
+adding these two rank one pieces gives you a rank two piece.
+
+00:58:10.130 --> 00:58:11.790
+And we know,
+
+00:58:11.790 --> 00:58:15.530
+how do I know this first column vector is not a scalar multiple
+
+00:58:15.530 --> 00:58:18.530
+of the second one?
+
+00:58:18.750 --> 00:58:19.210
+Yeah.
+
+00:58:19.210 --> 00:58:21.570
+Do they have zeros in different places?
+
+00:58:21.570 --> 00:58:22.990
+Well they have zeros in different places, but they're
+
+00:58:22.990 --> 00:58:23.990
+like,
+
+00:58:24.530 --> 00:58:25.890
+in terms of the SVD,
+
+00:58:25.890 --> 00:58:28.630
+because these came from the columns of the U in the SVD, how
+
+00:58:28.630 --> 00:58:30.710
+do I also know that that wouldn't happen?
+
+00:58:30.710 --> 00:58:33.550
+U is an orthogonal matrix,
+
+00:58:33.550 --> 00:58:35.710
+so the fact that they have zeros in different places here
+
+00:58:35.710 --> 00:58:38.030
+actually tells us that these are orthogonal,
+
+00:58:38.030 --> 00:58:41.570
+so they couldn't be scalar multiples of each other, okay?
+
+00:58:41.570 --> 00:58:47.250
+So the bigger idea I was getting at here is that of the SVD as
+
+00:58:47.250 --> 00:58:48.750
+a sum.
+
+00:58:51.750 --> 00:58:56.890
+The sum interpretation of the SVD is that it says a rank R
+
+00:58:56.890 --> 00:59:01.890
+matrix can be written as sigma 1 u1
+
+00:59:01.890 --> 00:59:07.850
+v1 transpose plus sigma 2 u2 v2
+
+00:59:07.850 --> 00:59:13.710
+transpose all the way through sigma r u r v
+
+00:59:13.710 --> 00:59:15.210
+r transpose.
+
+00:59:16.330 --> 00:59:20.590
+And everything after the first r friends doesn't contribute to
+
+00:59:20.590 --> 00:59:22.410
+the reconstruction of x,
+
+00:59:22.410 --> 00:59:26.190
+because x only has rank r.
+
+00:59:26.190 --> 00:59:31.440
+So I can write this as a summation.
+
+00:59:36.590 --> 00:59:41.090
+Then what is a low rank approximation of x?
+
+00:59:46.330 --> 00:59:51.230
+A rank k approximation also looks like a sum.
+
+00:59:52.310 --> 00:59:55.310
+What is the difference?
+
+00:59:58.110 --> 01:00:02.030
+It also looks like a sum of sigma i, ui,
+
+01:00:02.030 --> 01:00:07.270
+vi transpose in each
+
+01:00:07.270 --> 01:00:09.230
+piece,
+
+01:00:14.750 --> 01:00:17.000
+rank one matrix.
+
+01:00:19.950 --> 01:00:24.510
+but what do I change about the summation down here?
+
+01:00:24.510 --> 01:00:24.870
+Yeah.
+
+01:00:24.870 --> 01:00:25.650
+End at K.
+
+01:00:25.650 --> 01:00:28.650
+End at K, good.
+
+01:00:30.570 --> 01:00:34.320
+Maybe I'll emphasize the color. OK.
+
+01:00:35.790 --> 01:00:41.370
+This is the best rank k
+
+01:00:41.370 --> 01:00:46.390
+approximation of x.
+
+01:00:47.150 --> 01:00:52.150
+So the SVD tells you how to make a rank 7 matrix
+
+01:00:52.150 --> 01:00:55.170
+as a sum of 7 rank 1 matrices.
+
+01:00:55.170 --> 01:01:00.030
+If for some reason you need a rank 6 or 5 or 4 or 3 or 2 or 1
+
+01:01:00.030 --> 01:01:01.410
+approximation of x,
+
+01:01:01.410 --> 01:01:07.170
+you find its SVD and add the first 1, 2, 3, 4, 5, or
+
+01:01:07.170 --> 01:01:09.250
+6 outer products. And that gives you the best
+
+01:01:09.250 --> 01:01:12.250
+possible low rank approximation of x.
+
+01:01:13.470 --> 01:01:14.470
+OK.
+
+01:01:14.610 --> 01:01:15.610
+Now,
+
+01:01:16.350 --> 01:01:19.030
+how might we actually apply this?
+
+01:01:19.030 --> 01:01:24.280
+And I should say k should be less than or equal to r here.
+
+01:01:26.030 --> 01:01:27.630
+How might we apply this?
+
+01:01:27.630 --> 01:01:29.970
+There is an example I mentioned, I think at the very start of the
+
+01:01:29.970 --> 01:01:30.970
+semester,
+
+01:01:31.670 --> 01:01:36.410
+which is one of image compression.
+
+01:01:37.230 --> 01:01:38.490
+Do we remember this?
+
+01:01:38.490 --> 01:01:39.490
+OK.
+
+01:01:40.230 --> 01:01:45.480
+So what I've done is I've taken a 400 by 300 image.
+
+01:01:47.010 --> 01:01:49.870
+I've made a grayscale so I can just think of one number per
+
+01:01:49.870 --> 01:01:51.530
+pixel. If you wanted to use colors,
+
+01:01:51.530 --> 01:01:53.470
+you'd have to have three separate versions of this, which
+
+01:01:53.470 --> 01:01:55.230
+is fine. But let's just keep it simple
+
+01:01:55.230 --> 01:01:56.070
+for now.
+
+01:01:56.070 --> 01:01:59.350
+And what I've done is I've taken that 400 by 300 image, in which
+
+01:01:59.350 --> 01:02:03.470
+each number tells me the brightness of a pixel.
+
+01:02:03.570 --> 01:02:05.870
+Let's just say it ranges from 0 to 255,
+
+01:02:05.870 --> 01:02:07.410
+0 is the pixel is dark,
+
+01:02:07.410 --> 01:02:09.450
+255 is the pixel is white.
+
+01:02:09.450 --> 01:02:12.550
+And what I've done is I've computed its SVD and this slider
+
+01:02:12.550 --> 01:02:17.050
+tells me how many rank one pieces to add up.
+
+01:02:17.510 --> 01:02:20.370
+So if I leave the slider at k is equal to one,
+
+01:02:20.370 --> 01:02:23.970
+then that summation we just wrote Only has one term in it.
+
+01:02:23.970 --> 01:02:26.090
+It produces one rank one matrix.
+
+01:02:26.090 --> 01:02:29.810
+And what do you notice about this a proc like this?
+
+01:02:29.810 --> 01:02:33.330
+Low rank matrix and this the matrix you're seeing has a rank
+
+01:02:33.330 --> 01:02:36.330
+one and like visually. What do you notice?
+
+01:02:46.070 --> 01:02:46.970
+Yeah,
+
+01:02:46.970 --> 01:02:49.990
+like all the all the lines are not just like one pixel wide
+
+01:02:49.990 --> 01:02:52.790
+they're like several pixels wide
+
+01:02:52.790 --> 01:02:55.630
+Yeah, it seems like,
+
+01:02:55.630 --> 01:02:56.590
+okay,
+
+01:02:56.590 --> 01:02:57.830
+you're right,
+
+01:02:57.830 --> 01:03:02.330
+but I'm looking for an even simpler observation.
+
+01:03:04.770 --> 01:03:08.810
+What I was getting at here is that every column looks like the
+
+01:03:08.810 --> 01:03:11.370
+same pattern, just some are brighter than others, and every
+
+01:03:11.370 --> 01:03:13.710
+row looks like the same pattern, just some are brighter than
+
+01:03:13.710 --> 01:03:14.330
+others.
+
+01:03:14.330 --> 01:03:18.410
+It kind of has this like plaid looking structure,
+
+01:03:18.410 --> 01:03:20.810
+right? Every column is a scalar multiple.
+
+01:03:20.810 --> 01:03:22.590
+Every row is a scalar multiple.
+
+01:03:22.590 --> 01:03:25.010
+And that checks out based on what we know about rank one
+
+01:03:25.010 --> 01:03:26.010
+matrices.
+
+01:03:26.690 --> 01:03:27.110
+All right,
+
+01:03:27.110 --> 01:03:32.360
+what if we drag the slider to two?
+
+01:03:32.930 --> 01:03:36.510
+Now, we have slightly different patterns in the columns, but
+
+01:03:36.510 --> 01:03:39.190
+they're still not particularly varied.
+
+01:03:39.190 --> 01:03:43.290
+What if we drag it to three, or four, or five?
+
+01:03:43.290 --> 01:03:48.230
+What this has done is it took the SVD of the original matrix,
+
+01:03:48.230 --> 01:03:51.910
+and it added five rank one pieces
+
+01:03:51.910 --> 01:03:55.150
+to give us a rank five approximation
+
+01:03:55.150 --> 01:03:57.410
+of the original image.
+
+01:03:57.410 --> 01:03:59.590
+Does it look like the original image? No, but if you squint,
+
+01:03:59.590 --> 01:04:03.550
+you can kind of start to see what's going to appear.
+
+01:04:03.550 --> 01:04:06.430
+But you have to think creatively.
+
+01:04:06.430 --> 01:04:08.680
+Let's keep going.
+
+01:04:09.890 --> 01:04:10.830
+OK,
+
+01:04:10.830 --> 01:04:12.490
+starting to emerge.
+
+01:04:12.490 --> 01:04:15.330
+OK, and remember, this matrix is 400 by 300,
+
+01:04:15.330 --> 01:04:18.090
+And it's rank is probably 300,
+
+01:04:18.090 --> 01:04:21.830
+like it's unlikely that they're in the original matrix There was
+
+01:04:21.830 --> 01:04:24.410
+a column that was a scalar multiple or a linear combination
+
+01:04:24.410 --> 01:04:27.770
+of other columns But even if the rank is not 300, it's likely
+
+01:04:27.770 --> 01:04:29.270
+something high
+
+01:04:29.910 --> 01:04:30.910
+Okay
+
+01:04:31.290 --> 01:04:34.070
+What does this look like a picture of you squint you can
+
+01:04:34.070 --> 01:04:37.650
+kind of already see it and we're only using ranking
+
+01:04:37.650 --> 01:04:39.850
+Yeah, it's a dog. This is my dog.
+
+01:04:39.850 --> 01:04:40.850
+Yeah
+
+01:04:41.190 --> 01:04:43.170
+Okay, and you can see
+
+01:04:43.170 --> 01:04:44.450
+rank 30,
+
+01:04:44.450 --> 01:04:47.450
+you can get a pretty good approximation of the image,
+
+01:04:47.450 --> 01:04:51.210
+which originally had a very high rank,
+
+01:04:51.210 --> 01:04:54.950
+just by adding up these rank one pieces using the singular value
+
+01:04:54.950 --> 01:04:55.950
+decomposition.
+
+01:04:56.970 --> 01:05:00.710
+So this is one cool, I think, application of the SVD.
+
+01:05:00.710 --> 01:05:01.450
+All right, yeah.
+
+01:05:01.450 --> 01:05:03.330
+I want to save storage space,
+
+01:05:03.330 --> 01:05:06.830
+because why does a rank matter in storage space?
+
+01:05:06.830 --> 01:05:10.470
+So I like using this as an example of how you may use this
+
+01:05:10.470 --> 01:05:13.010
+as storage space. But in practice, this is not how
+
+01:05:13.010 --> 01:05:15.890
+image compression works, because finding the SVD in the first
+
+01:05:15.890 --> 01:05:17.310
+place takes a long time.
+
+01:05:17.310 --> 01:05:19.730
+If you already had it, then it may save space.
+
+01:05:19.730 --> 01:05:24.750
+Because one way to think about it is pretend we use a low,
+
+01:05:26.210 --> 01:05:28.590
+let's just fix a lower number of k, like 20.
+
+01:05:28.590 --> 01:05:31.210
+What information would you have to store to make this?
+
+01:05:31.210 --> 01:05:34.090
+You'd need to store 20 u vectors,
+
+01:05:34.090 --> 01:05:36.010
+20 v vectors,
+
+01:05:36.010 --> 01:05:39.010
+and 20 singular values.
+
+01:05:39.850 --> 01:05:44.190
+Okay, so how many things are in each U vector?
+
+01:05:44.190 --> 01:05:44.630
+Well,
+
+01:05:44.630 --> 01:05:48.590
+the U vectors are in Rn, so if this is 400 by 300,
+
+01:05:48.590 --> 01:05:53.410
+you'd have to store 20 times 400, plus 20 times 300,
+
+01:05:53.870 --> 01:05:55.370
+plus 20,
+
+01:05:55.410 --> 01:05:58.450
+which is 20 times 701,
+
+01:05:58.450 --> 01:05:59.450
+right?
+
+01:05:59.730 --> 01:06:02.050
+That's way lower than 400 times 300.
+
+01:06:02.050 --> 01:06:03.350
+Yeah, that makes sense.
+
+01:06:03.350 --> 01:06:05.890
+OK. The issue is getting the u and v
+
+01:06:05.890 --> 01:06:09.410
+vectors in the first place takes a long time,
+
+01:06:09.410 --> 01:06:10.110
+which is why,
+
+01:06:10.110 --> 01:06:12.390
+if you look at how the JPEG compression works, for example,
+
+01:06:12.390 --> 01:06:14.830
+it doesn't do this. But if you already have the SVD
+
+01:06:14.830 --> 01:06:17.570
+and want to see how it could be applied to something,
+
+01:06:17.570 --> 01:06:20.110
+this is one way to do it.
+
+01:06:20.110 --> 01:06:22.810
+Questions with how we've used the SVD to produce a lower-rank
+
+01:06:22.810 --> 01:06:23.810
+approximation?
+
+01:06:26.630 --> 01:06:28.130
+You OK?
+
+01:06:28.530 --> 01:06:29.630
+All right.
+
+01:06:29.630 --> 01:06:32.590
+What I'm going to do now, since I didn't stop, is I'll just stop
+
+01:06:32.590 --> 01:06:34.350
+a little early, maybe at like 11.48
+
+01:06:34.350 --> 01:06:35.850
+and just open the attendance form at the end.
+
+01:06:35.850 --> 01:06:40.430
+I just want to give us a preview of the last big idea here,
+
+01:06:40.430 --> 01:06:44.930
+which is an application of the SVD,
+
+01:06:45.670 --> 01:06:47.310
+another application I should say,
+
+01:06:47.310 --> 01:06:49.430
+though it doesn't initially seem like it is an application of the
+
+01:06:49.430 --> 01:06:50.430
+SVD.
+
+01:06:50.830 --> 01:06:56.080
+So this is the final big idea.
+
+01:07:02.510 --> 01:07:04.010
+Principle, components,
+
+01:07:04.370 --> 01:07:05.370
+analysis.
+
+01:07:07.050 --> 01:07:09.310
+And so what I usually do when introducing this,
+
+01:07:09.310 --> 01:07:11.170
+when I have a little more time, is I'll,
+
+01:07:11.170 --> 01:07:12.110
+from scratch,
+
+01:07:12.110 --> 01:07:15.510
+will discover how the SVD is related to this.
+
+01:07:15.510 --> 01:07:17.610
+Because we only have one more lecture, what I'm going to do is
+
+01:07:17.610 --> 01:07:19.630
+I'll give you the brief overview and then just tell you the
+
+01:07:19.630 --> 01:07:21.150
+answer of how you do the calculation.
+
+01:07:21.150 --> 01:07:24.450
+And then we will make a little more sense of it together on
+
+01:07:24.450 --> 01:07:26.530
+Thursday And there's a little bit of recap built into
+
+01:07:26.530 --> 01:07:30.210
+tomorrow's lab about this The lab has a whole page of the
+
+01:07:30.210 --> 01:07:34.090
+worksheet that like explains how to do what's going on here Let
+
+01:07:34.090 --> 01:07:37.490
+me motivate the problem at least
+
+01:07:37.490 --> 01:07:39.690
+Let's consider Here's the example.
+
+01:07:39.690 --> 01:07:43.870
+I like using for this this data set in Which each row
+
+01:07:43.870 --> 01:07:46.410
+corresponds to a penguin?
+
+01:07:46.410 --> 01:07:48.710
+It's a real data set researchers went to Antarctica and like
+
+01:07:48.710 --> 01:07:51.270
+measured penguins for whatever
+
+01:07:51.270 --> 01:07:54.510
+penguin studies they wanted to do and
+
+01:07:54.510 --> 01:07:57.510
+We have various pieces of information for each penguin,
+
+01:07:57.510 --> 01:08:01.260
+you know, the their penguin species
+
+01:08:01.850 --> 01:08:03.750
+Island it is random. Does anyone play the game
+
+01:08:03.750 --> 01:08:04.750
+krillion?
+
+01:08:05.090 --> 01:08:07.770
+People yeah a couple days ago One of the questions was name a
+
+01:08:07.770 --> 01:08:10.430
+type of bird or penguin and because I knew about this data
+
+01:08:10.430 --> 01:08:12.550
+set I used one of these and I got a really rare answer.
+
+01:08:12.550 --> 01:08:13.750
+You don't know what krillion is search up.
+
+01:08:13.750 --> 01:08:15.010
+You should play
+
+01:08:15.010 --> 01:08:16.010
+anyways
+
+01:08:17.330 --> 01:08:20.990
+Suppose I wanted to visualize all of this information at once
+
+01:08:20.990 --> 01:08:23.470
+Let's ignore the categorical information for now.
+
+01:08:23.470 --> 01:08:27.890
+Let's just think about these middle four columns.
+
+01:08:28.870 --> 01:08:34.120
+I can think of each penguin as being a vector in R what?
+
+01:08:43.650 --> 01:08:47.690
+Like what R is each, if I if I think of each penguin as a
+
+01:08:47.690 --> 01:08:48.690
+vector,
+
+01:08:48.890 --> 01:08:52.640
+it's a vector in r1.
+
+01:08:54.970 --> 01:08:57.220
+Ignoring the categorical information.
+
+01:08:57.290 --> 01:08:58.290
+4.
+
+01:08:59.110 --> 01:09:01.910
+So I can think of my penguins as living in r4 rather than
+
+01:09:01.910 --> 01:09:02.910
+Antarctica.
+
+01:09:02.970 --> 01:09:06.530
+The issue is I can't visualize in r4.
+
+01:09:06.530 --> 01:09:10.750
+And so it would be nice if I could somehow visualize
+
+01:09:10.750 --> 01:09:14.430
+all of my penguins in r2 or r3.
+
+01:09:14.430 --> 01:09:15.430
+OK?
+
+01:09:16.010 --> 01:09:18.290
+Now, what's one naive way I could do that?
+
+01:09:18.290 --> 01:09:21.550
+Well, a naive way I could do that is say, all right,
+
+01:09:21.550 --> 01:09:26.800
+let's just look at all pairs of these variables.
+
+01:09:32.510 --> 01:09:33.230
+OK?
+
+01:09:33.230 --> 01:09:33.830
+I said, OK,
+
+01:09:33.830 --> 01:09:35.250
+four variables here,
+
+01:09:35.250 --> 01:09:38.590
+four things about each penguin, rather than trying to draw them
+
+01:09:38.590 --> 01:09:41.330
+all at once, why don't I look at all pairs of these variables and
+
+01:09:41.330 --> 01:09:42.830
+visualize those?
+
+01:09:44.030 --> 01:09:45.770
+But suppose I had,
+
+01:09:45.770 --> 01:09:49.770
+instead of a penguin being an R4, that is,
+
+01:09:49.770 --> 01:09:51.970
+having four pieces of information per penguin, what if
+
+01:09:51.970 --> 01:09:54.870
+I had 100 pieces of information per penguin?
+
+01:09:54.870 --> 01:09:56.990
+I'm not going to sit here looking at 100 choose two
+
+01:09:56.990 --> 01:09:58.490
+scatter plots.
+
+01:09:58.950 --> 01:10:01.730
+So what I'm getting at is it would be nice if there were a
+
+01:10:01.730 --> 01:10:06.110
+way to take these vectors that were an R4 or R5 or R100
+
+01:10:06.110 --> 01:10:11.950
+and sort of project them into a lower dimensional vector space
+
+01:10:11.950 --> 01:10:16.450
+in which some of the information is retained.
+
+01:10:17.210 --> 01:10:19.670
+So I want to take a data set.
+
+01:10:19.670 --> 01:10:22.790
+Another way of looking at this is a data set that has lots of
+
+01:10:22.790 --> 01:10:23.650
+features
+
+01:10:23.650 --> 01:10:35.310
+and
+
+01:10:35.310 --> 01:10:40.890
+produce a data set with just a few
+
+01:10:40.890 --> 01:10:41.790
+features
+
+01:10:41.790 --> 01:10:45.610
+to make it easier to visualize and interpret,
+
+01:10:45.610 --> 01:10:46.610
+OK?
+
+01:10:48.230 --> 01:10:53.990
+And this problem is called dimensionality reduction,
+
+01:10:57.430 --> 01:10:58.430
+OK?
+
+01:10:58.470 --> 01:11:02.590
+Now, what's a naive way to do dimensionality reduction?
+
+01:11:02.590 --> 01:11:05.590
+I have these four things I know about each penguin.
+
+01:11:05.590 --> 01:11:08.010
+What's the easiest thing I could do?
+
+01:11:08.010 --> 01:11:10.890
+Yeah, just delete the things we seem are useless.
+
+01:11:10.890 --> 01:11:12.890
+Like okay, who cares how long its flipper is or whatever,
+
+01:11:12.890 --> 01:11:13.370
+right?
+
+01:11:13.370 --> 01:11:14.810
+That's one thing you could do.
+
+01:11:14.810 --> 01:11:15.710
+But again,
+
+01:11:15.710 --> 01:11:17.970
+we have this hypothetical example where you know the names
+
+01:11:17.970 --> 01:11:19.890
+of the four things.
+
+01:11:19.890 --> 01:11:22.430
+You have to imagine what if I have hundreds or thousands of
+
+01:11:22.430 --> 01:11:24.030
+things per penguin. I'm not gonna sit there looking
+
+01:11:24.030 --> 01:11:26.490
+at each one and thinking about which one is relevant and maybe
+
+01:11:26.490 --> 01:11:28.590
+there are some numerical metrics I could compute.
+
+01:11:28.590 --> 01:11:30.670
+Like I could look at the correlations between pairs of
+
+01:11:30.670 --> 01:11:31.130
+them.
+
+01:11:31.130 --> 01:11:34.010
+And if two of them are highly correlated,
+
+01:11:34.010 --> 01:11:35.430
+like, I don't know, if height and weight are highly
+
+01:11:35.430 --> 01:11:37.230
+correlated, maybe I don't need the heights.
+
+01:11:37.230 --> 01:11:39.290
+Because I could just think about the weights.
+
+01:11:39.290 --> 01:11:42.410
+But what I want to think about is another approach.
+
+01:11:42.410 --> 01:11:47.660
+What we're going to do is take all d of our original features,
+
+01:11:48.850 --> 01:11:52.750
+that is, we're not just going to pick random ones to ignore,
+
+01:11:52.750 --> 01:11:56.500
+and we're going to instead invent new features.
+
+01:11:57.730 --> 01:12:01.830
+And we want these new features to try and capture as much
+
+01:12:01.830 --> 01:12:05.950
+information about the original penguins as we can.
+
+01:12:06.910 --> 01:12:10.890
+Another way to think about what we're going to do is this.
+
+01:12:10.890 --> 01:12:12.430
+Okay, and this is not hypothetical, it's true,
+
+01:12:12.430 --> 01:12:12.710
+right?
+
+01:12:12.710 --> 01:12:17.230
+Somewhere on my computer lives some database that has one row
+
+01:12:17.230 --> 01:12:20.730
+per each of you and one column for everything you've done in
+
+01:12:20.730 --> 01:12:22.410
+this class. Did you come to lecture today?
+
+01:12:22.590 --> 01:12:24.550
+Did you come to last lecture? What was your score on homework
+
+01:12:24.550 --> 01:12:26.990
+five? What was your score on midterm 2?
+
+01:12:26.990 --> 01:12:31.490
+I have lots of pieces of information per individual,
+
+01:12:31.950 --> 01:12:34.210
+many more than four.
+
+01:12:34.210 --> 01:12:37.430
+You can think of the goal of what I'm trying to do as being
+
+01:12:37.430 --> 01:12:42.910
+to invent one or two or three or four, some small number of new
+
+01:12:42.910 --> 01:12:46.110
+features that I write down for each of you that somehow
+
+01:12:46.110 --> 01:12:48.360
+summarizes your performance.
+
+01:12:49.570 --> 01:12:53.320
+But rather than inventing those new features, Like,
+
+01:12:53.350 --> 01:12:55.910
+in some way that I do myself,
+
+01:12:55.910 --> 01:13:00.430
+I want the math to tell me what the best new features should be.
+
+01:13:00.430 --> 01:13:01.290
+OK?
+
+01:13:01.290 --> 01:13:05.790
+And that's sort of what we're going to do here.
+
+01:13:15.730 --> 01:13:19.480
+And those new features are called principal components.
+
+01:13:22.270 --> 01:13:26.020
+For some visual intuition of where this is going,
+
+01:13:27.630 --> 01:13:30.970
+why don't I look at this graph of just two of the original
+
+01:13:30.970 --> 01:13:31.970
+features?
+
+01:13:32.930 --> 01:13:36.070
+What we're about to explore extends to no matter how many
+
+01:13:36.070 --> 01:13:37.510
+original features there are.
+
+01:13:37.510 --> 01:13:42.010
+But let's just work with this for now.
+
+01:13:42.450 --> 01:13:44.510
+In this data set,
+
+01:13:44.510 --> 01:13:47.090
+suppose I start off just knowing two things per penguin,
+
+01:13:47.090 --> 01:13:49.950
+a penguin's body mass and a penguin's flipper length.
+
+01:13:49.950 --> 01:13:52.350
+And what I'm trying to do is say, OK,
+
+01:13:52.350 --> 01:13:55.210
+I don't want to write down both their body mass and their
+
+01:13:55.210 --> 01:13:56.670
+flipper length.
+
+01:13:56.670 --> 01:14:00.590
+Rather, it would be nice if I could write down one number that
+
+01:14:00.590 --> 01:14:05.890
+describes a penguin.
+
+01:14:06.170 --> 01:14:09.070
+I'd like to think of a new number to write down per penguin
+
+01:14:09.070 --> 01:14:11.320
+that still captures
+
+01:14:11.390 --> 01:14:15.140
+the variation in the penguins.
+
+01:14:18.650 --> 01:14:20.910
+So this is sort of vague, but what I'm trying to do is I'm
+
+01:14:20.910 --> 01:14:22.990
+trying to take this two-dimensional data set and
+
+01:14:22.990 --> 01:14:25.990
+turn it into a one-dimensional data set that does more than
+
+01:14:25.990 --> 01:14:30.310
+just look at the body mass or just look at the flipper length.
+
+01:14:30.310 --> 01:14:34.970
+And if what I'm trying to do is capture the variation in the
+
+01:14:34.970 --> 01:14:35.970
+data,
+
+01:14:36.030 --> 01:14:39.730
+what I might want to do is try and come up with a number that
+
+01:14:39.730 --> 01:14:44.230
+describes where a penguin is on some new number line.
+
+01:14:45.570 --> 01:14:48.430
+But where do you think that number line should be oriented?
+
+01:14:48.430 --> 01:14:51.500
+I don't think it should look like this or this,
+
+01:14:51.500 --> 01:14:52.450
+but rather,
+
+01:14:52.450 --> 01:14:55.330
+I might want a new number line that looks something a little
+
+01:14:55.330 --> 01:14:56.330
+different.
+
+01:14:56.790 --> 01:14:58.510
+What do you think I'm getting? I'm kind of being vague here,
+
+01:14:58.510 --> 01:15:02.510
+because I don't want to spoil the main idea here.
+
+01:15:02.510 --> 01:15:07.760
+If I had to write down one number about each penguin,
+
+01:15:09.350 --> 01:15:11.930
+And I had to, you know,
+
+01:15:11.930 --> 01:15:15.490
+try and do that geometrically.
+
+01:15:15.490 --> 01:15:17.290
+Let me put it this way.
+
+01:15:17.290 --> 01:15:19.540
+In this graph,
+
+01:15:20.070 --> 01:15:24.750
+there is a direction I could draw along which the data is
+
+01:15:24.750 --> 01:15:26.290
+most spread out.
+
+01:15:26.290 --> 01:15:26.930
+What is it?
+
+01:15:26.930 --> 01:15:28.150
+I think that's a more clear question.
+
+01:15:28.150 --> 01:15:30.210
+What is that direction?
+
+01:15:30.210 --> 01:15:31.690
+It's up and to the right,
+
+01:15:31.690 --> 01:15:32.210
+right?
+
+01:15:32.210 --> 01:15:34.290
+Specifically, it's not that or this.
+
+01:15:34.290 --> 01:15:35.790
+It's this.
+
+01:15:36.570 --> 01:15:38.370
+We agree with that, right?
+
+01:15:38.370 --> 01:15:39.890
+This is the direction
+
+01:15:39.890 --> 01:15:45.770
+the data varies
+
+01:15:45.770 --> 01:15:47.270
+the most.
+
+01:15:49.750 --> 01:15:51.910
+Let me just tell you the cliffhanger.
+
+01:15:51.910 --> 01:15:56.570
+This is v1 in the SVD of x.
+
+01:15:56.570 --> 01:15:58.730
+It's not at all clear why that should be the case.
+
+01:15:58.730 --> 01:16:01.170
+But if you took the singular value decomposition of the data
+
+01:16:01.170 --> 01:16:02.170
+matrix,
+
+01:16:02.610 --> 01:16:05.070
+the first column of v
+
+01:16:05.070 --> 01:16:07.320
+describes that direction.
+
+01:16:07.730 --> 01:16:09.950
+The second column of v,
+
+01:16:09.950 --> 01:16:13.700
+what would its direction be?
+
+01:16:16.610 --> 01:16:18.710
+The second column of v actually doesn't depend on this picture
+
+01:16:18.710 --> 01:16:19.670
+at all.
+
+01:16:19.670 --> 01:16:21.950
+Once we've decided the first column of v,
+
+01:16:21.950 --> 01:16:25.870
+the second column of v is told to us.
+
+01:16:25.870 --> 01:16:28.290
+What is the second column? Let me make this not orange because
+
+01:16:28.290 --> 01:16:31.290
+it's hard to read.
+
+01:16:47.230 --> 01:16:48.630
+What is the second comma?
+
+01:16:48.630 --> 01:16:49.490
+Yeah.
+
+01:16:49.490 --> 01:16:53.570
+Yeah, it has to be orthogonal to this, because in the SVD,
+
+01:16:53.570 --> 01:16:55.310
+the v-vectors are orthogonal to each other.
+
+01:16:55.310 --> 01:16:58.410
+So, if I call this V1,
+
+01:16:58.410 --> 01:17:01.410
+the next is V2.
+
+01:17:01.830 --> 01:17:04.590
+And so the high-level idea is this.
+
+01:17:04.590 --> 01:17:06.870
+If all I'm allowed to do is write down one number per
+
+01:17:06.870 --> 01:17:07.590
+penguin,
+
+01:17:07.590 --> 01:17:11.510
+and I ideally want that number to still describe how varied my
+
+01:17:11.510 --> 01:17:13.010
+penguins are,
+
+01:17:13.130 --> 01:17:16.880
+what that number will be
+
+01:17:17.030 --> 01:17:21.950
+is a measurement of how far along this line my penguin is.
+
+01:17:21.950 --> 01:17:24.390
+And to figure out that number,
+
+01:17:24.390 --> 01:17:28.790
+what I need to do is figure out what the closest point on this
+
+01:17:28.790 --> 01:17:32.540
+line is from each penguin.
+
+01:17:32.710 --> 01:17:35.470
+And what that will involve, as we will see on Thursday,
+
+01:17:35.470 --> 01:17:39.670
+is projecting each of these penguins' vectors onto this
+
+01:17:39.670 --> 01:17:40.670
+vector.
+
+01:17:41.450 --> 01:17:43.590
+And I'm going to take this projection, and this projection,
+
+01:17:43.590 --> 01:17:44.930
+and this projection, and this projection.
+
+01:17:44.930 --> 01:17:50.230
+Those will all give me values
+
+01:17:50.230 --> 01:17:54.170
+along this line.
+
+01:17:58.260 --> 01:18:03.000
+And how far along this line my penguins fall,
+
+01:18:03.000 --> 01:18:06.010
+those numbers will be my new feature,
+
+01:18:06.010 --> 01:18:07.510
+principal component.
+
+01:18:08.840 --> 01:18:10.190
+So that's the short answer.
+
+01:18:10.190 --> 01:18:11.810
+The singular value decomposition reason,
+
+01:18:11.810 --> 01:18:17.060
+tells us how to produce the new features.
+
+01:18:29.520 --> 01:18:32.210
+But for a reason we'll talk about on Thursday,
+
+01:18:32.210 --> 01:18:35.090
+you don't find the SVD of x itself.
+
+01:18:35.090 --> 01:18:40.810
+you have to find the SVD of X tilde which I'll say is X
+
+01:18:40.810 --> 01:18:45.090
+if you subtract
+
+01:18:45.090 --> 01:18:48.410
+the mean
+
+01:18:48.410 --> 01:18:52.510
+from each column
+
+01:18:52.510 --> 01:18:57.810
+not clear why that's necessary yet we'll talk about on
+
+01:18:57.810 --> 01:18:58.810
+Thursday.
+
+01:19:12.310 --> 01:19:18.050
+So the first new feature
+
+01:19:18.050 --> 01:19:23.870
+comes from multiplying x by that
+
+01:19:23.870 --> 01:19:24.910
+first vector,
+
+01:19:24.910 --> 01:19:25.910
+v1.
+
+01:19:25.990 --> 01:19:28.690
+Again, I kind of glossed over it because I wanted you to have
+
+01:19:28.690 --> 01:19:31.030
+some idea of what to do in the lab,
+
+01:19:31.030 --> 01:19:35.530
+but we'll talk more about this on Thursday.
+
+01:19:35.750 --> 01:19:38.000
+So that's it.
+
+01:19:38.290 --> 01:19:42.750
+And make sure to check in with the tendons on the way out.
+
+01:19:42.750 --> 01:19:43.750
+Cool.

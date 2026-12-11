@@ -1,0 +1,4207 @@
+WEBVTT
+
+00:00:20.300 --> 00:00:21.300
+OK,
+
+00:00:23.020 --> 00:00:25.280
+it's 10 30 so we can get started.
+
+00:00:25.280 --> 00:00:27.400
+Last night while I was brushing my teeth, I was like,
+
+00:00:27.400 --> 00:00:29.160
+Spotify wraps came out yesterday.
+
+00:00:29.160 --> 00:00:31.580
+And I was like, what if we delivered the grade report in
+
+00:00:31.580 --> 00:00:33.400
+the style of a rat?
+
+00:00:33.400 --> 00:00:37.000
+This isn't anyone's real data. It's just PPT generated.
+
+00:00:37.000 --> 00:00:40.220
+But maybe if I have time, I'll think about a cooler way to show
+
+00:00:40.220 --> 00:00:42.880
+you your grade report information.
+
+00:00:42.880 --> 00:00:45.020
+As far as announcements go,
+
+00:00:45.020 --> 00:00:46.380
+homework 10, as you know, is due on Sunday.
+
+00:00:46.380 --> 00:00:50.080
+And then yesterday, we released an updated grade report, which
+
+00:00:50.080 --> 00:00:52.500
+has all of your scores on everything so far, including
+
+00:00:52.500 --> 00:00:53.840
+homework 9.
+
+00:00:53.840 --> 00:00:57.480
+But it also has your current overall grade in the class.
+
+00:00:57.480 --> 00:01:00.080
+Now it's calculated in this very specific way.
+
+00:01:00.080 --> 00:01:03.720
+The highest grade you could have right now is a 65 because we've
+
+00:01:03.720 --> 00:01:04.980
+only given,
+
+00:01:04.980 --> 00:01:07.020
+we've only graded 65% of the class.
+
+00:01:07.020 --> 00:01:09.440
+So if you got perfect on everything so far, that's the
+
+00:01:09.440 --> 00:01:10.400
+grade you would have.
+
+00:01:10.400 --> 00:01:14.460
+I don't like really showing a grade that is like, you know,
+
+00:01:14.460 --> 00:01:16.920
+you have a 92 in this class because you don't, because the
+
+00:01:16.920 --> 00:01:19.840
+final exam is 30% of the grade. And so it's like a little
+
+00:01:19.840 --> 00:01:22.280
+misleading to claim that you have a grade that's like
+
+00:01:22.280 --> 00:01:24.700
+artificially high and that the final exam would lower your
+
+00:01:24.700 --> 00:01:25.760
+grade. I know that's how people think
+
+00:01:25.760 --> 00:01:28.460
+about it, but philosophically, I don't like that, which is why
+
+00:01:28.460 --> 00:01:30.400
+I've set up the grade report the way that it is.
+
+00:01:30.400 --> 00:01:33.580
+But if you want to, you can interpret your current
+
+00:01:33.580 --> 00:01:37.330
+standing in the classes being your grade over 65.
+
+00:01:38.600 --> 00:01:41.620
+And there are details on Ed with regards to how to interpret
+
+00:01:41.620 --> 00:01:42.580
+this. And if you have other questions
+
+00:01:42.580 --> 00:01:43.540
+about that,
+
+00:01:43.540 --> 00:01:44.920
+feel free to let me know.
+
+00:01:44.920 --> 00:01:47.560
+The thing is, the number that you see there can only go up,
+
+00:01:47.560 --> 00:01:51.120
+because we're only going to add to it as we grade more things.
+
+00:01:51.120 --> 00:01:55.360
+And then we haven't yet included the drops there so that you know
+
+00:01:55.360 --> 00:01:58.220
+once homework 11 is graded and we've gone through all labs and
+
+00:01:58.220 --> 00:02:00.820
+homeworks then your lowest four homework sorry your lowest four
+
+00:02:00.820 --> 00:02:03.800
+labs will be those four lectures will be dropped lowest three
+
+00:02:03.800 --> 00:02:06.940
+labs lowest two homeworks so that score that you see is only
+
+00:02:06.940 --> 00:02:09.840
+gonna go up and up and up and if you want to see like a relative
+
+00:02:09.840 --> 00:02:14.900
+measure of how you've done so far I've also posted the
+
+00:02:14.900 --> 00:02:20.720
+distribution of those grades on ed so you can logistical
+
+00:02:20.720 --> 00:02:21.720
+questions?
+
+00:02:23.220 --> 00:02:24.220
+Okay,
+
+00:02:24.940 --> 00:02:28.020
+one other thing I want to point out is if you go to the exam
+
+00:02:28.020 --> 00:02:30.300
+site, which again is
+
+00:02:30.300 --> 00:02:33.560
+now more conveniently linked in the toolbar of the course
+
+00:02:33.560 --> 00:02:37.360
+website, you'll see a new row here that I added called post
+
+00:02:37.360 --> 00:02:41.480
+mid-term to practice problems. So in addition to all three old
+
+00:02:41.480 --> 00:02:42.840
+final exams,
+
+00:02:42.840 --> 00:02:46.660
+this practice problems worksheet has lots of problems about the
+
+00:02:46.660 --> 00:02:49.560
+stuff that we've introduced since mid-term to Eigenvalues
+
+00:02:49.560 --> 00:02:52.080
+and eigenvectors we've done, you know by today you'll be able to
+
+00:02:52.080 --> 00:02:55.000
+do all of those and then the new things We're gonna introduce
+
+00:02:55.000 --> 00:02:57.520
+today and on Tuesday the singular value decomposition.
+
+00:02:57.520 --> 00:03:00.060
+We'll start that today and principal components analysis
+
+00:03:00.060 --> 00:03:02.160
+That'll be next week. Here are more problems for all
+
+00:03:02.160 --> 00:03:03.580
+of those ideas as well
+
+00:03:03.580 --> 00:03:06.900
+So you have plenty more practice problems to work through and we
+
+00:03:06.900 --> 00:03:09.720
+will actually do some of these today in class
+
+00:03:09.720 --> 00:03:15.560
+the plan for today is to start by introducing or reintroducing,
+
+00:03:15.580 --> 00:03:17.680
+because you saw this in yesterday's lab,
+
+00:03:17.680 --> 00:03:21.000
+the spectral theorem, which tells us something about
+
+00:03:21.000 --> 00:03:24.750
+symmetric matrices, which are a type of square matrix.
+
+00:03:25.380 --> 00:03:28.620
+And then we will extend what we've been discussing about
+
+00:03:28.620 --> 00:03:30.480
+eigenvalues and eigenvectors
+
+00:03:30.480 --> 00:03:34.300
+to non-square matrices. And that will lead to us
+
+00:03:34.300 --> 00:03:37.900
+developing what's called the singular value decomposition,
+
+00:03:37.920 --> 00:03:41.860
+which applies to any matrix X. It's super powerful and has a
+
+00:03:41.860 --> 00:03:44.700
+lot of interesting applications, which we will see over our final
+
+00:03:44.700 --> 00:03:46.200
+week together.
+
+00:03:46.520 --> 00:03:47.520
+OK.
+
+00:03:49.020 --> 00:03:52.020
+So the spectral theorem,
+
+00:03:54.840 --> 00:03:59.920
+what it says is that suppose A
+
+00:03:59.920 --> 00:04:05.480
+is an n by n symmetric
+
+00:04:05.480 --> 00:04:09.100
+matrix.
+
+00:04:12.300 --> 00:04:16.400
+algebraically how do you express the fact that a is symmetric
+
+00:04:16.400 --> 00:04:19.540
+what's an equation that I can write that tells me a is
+
+00:04:19.540 --> 00:04:25.540
+symmetric what does that yeah it's a matrix who is equal to
+
+00:04:25.540 --> 00:04:31.520
+its transpose okay so we're thinking
+
+00:04:31.520 --> 00:04:35.000
+about two by two matrices something like you know this
+
+00:04:35.000 --> 00:04:38.860
+that's symmetric the first row is the same as the first column
+
+00:04:38.860 --> 00:04:41.700
+the second row is the same as the second column,
+
+00:04:41.700 --> 00:04:42.700
+OK?
+
+00:04:47.960 --> 00:04:50.960
+Then the spectral theorem,
+
+00:04:51.100 --> 00:04:54.200
+I want you to think of it as being made up of several
+
+00:04:54.200 --> 00:04:58.300
+components that we put together to interpret in one convenient
+
+00:04:58.300 --> 00:04:59.300
+way,
+
+00:04:59.620 --> 00:05:00.440
+OK?
+
+00:05:00.440 --> 00:05:05.740
+The first component is that A has
+
+00:05:05.740 --> 00:05:11.200
+n real-valued eigenvalues,
+
+00:05:16.860 --> 00:05:18.360
+including multiplicities.
+
+00:05:20.860 --> 00:05:22.320
+Now, you may say, hold up.
+
+00:05:22.320 --> 00:05:25.600
+Didn't we already see that every n by n matrix has n eigenvalues?
+
+00:05:25.600 --> 00:05:29.350
+What does this really say?
+
+00:05:39.440 --> 00:05:42.220
+It's saying they're not complex eigenvalues.
+
+00:05:42.220 --> 00:05:42.700
+Correct.
+
+00:05:42.700 --> 00:05:45.160
+It's saying a symmetric matrix does not have complex
+
+00:05:45.160 --> 00:05:46.160
+eigenvalues.
+
+00:05:55.020 --> 00:05:57.180
+And I should add,
+
+00:05:57.180 --> 00:05:58.660
+we're dealing with symmetric matrices.
+
+00:05:58.660 --> 00:06:02.100
+is where all of the components are real numbers, which I don't
+
+00:06:02.100 --> 00:06:04.080
+really need to say as a preface, because that's been the setting
+
+00:06:04.080 --> 00:06:06.120
+in which we worked this whole semester.
+
+00:06:06.120 --> 00:06:08.420
+But if you have a symmetric matrix with complex numbers,
+
+00:06:08.420 --> 00:06:11.980
+then it might have complex eigenvalues.
+
+00:06:11.980 --> 00:06:15.880
+With real valued components.
+
+00:06:18.880 --> 00:06:19.880
+OK.
+
+00:06:19.880 --> 00:06:22.840
+So no complex eigenvalues. That's the first thing.
+
+00:06:22.840 --> 00:06:28.600
+The second thing is that for every
+
+00:06:28.600 --> 00:06:34.300
+eigenvalue lambda i,
+
+00:06:38.400 --> 00:06:43.360
+AM of lambda i is equal to GM of lambda i.
+
+00:06:43.360 --> 00:06:47.180
+Can you remind me from Tuesday's lecture what AM and GM stand
+
+00:06:47.180 --> 00:06:48.180
+for?
+
+00:06:50.300 --> 00:06:51.300
+Yeah.
+
+00:06:51.380 --> 00:06:53.300
+Algebraic and geometric multiplicity.
+
+00:06:53.300 --> 00:06:56.100
+Good, algebraic multiplicity
+
+00:06:56.100 --> 00:07:00.780
+and geometric
+
+00:07:00.780 --> 00:07:02.440
+multiplicity.
+
+00:07:07.500 --> 00:07:12.960
+So facts one and two together tell you that a symmetric matrix
+
+00:07:12.960 --> 00:07:13.900
+is what?
+
+00:07:13.900 --> 00:07:17.650
+There's a word for it.
+
+00:07:18.020 --> 00:07:18.880
+What's the word?
+
+00:07:18.880 --> 00:07:21.300
+Talked about it all day on Tuesday,
+
+00:07:21.300 --> 00:07:25.460
+that facts one and two tell us about A.
+
+00:07:25.460 --> 00:07:26.960
+It's diagonalizable.
+
+00:07:28.220 --> 00:07:29.220
+Remember,
+
+00:07:29.420 --> 00:07:34.680
+a matrix is diagonalizable if it has n linearly
+
+00:07:34.680 --> 00:07:36.920
+independent eigenvectors.
+
+00:07:38.340 --> 00:07:41.380
+And if the algebraic multiplicity of every eigenvalue
+
+00:07:41.380 --> 00:07:43.880
+is equal to the geometric multiplicity,
+
+00:07:43.880 --> 00:07:47.320
+that means that every one of our eigenvalues it lives up to its
+
+00:07:47.320 --> 00:07:48.400
+full potential.
+
+00:07:48.400 --> 00:07:51.440
+It has the maximum number of linearly independent
+
+00:07:51.440 --> 00:07:53.760
+eigenvectors that it could.
+
+00:07:53.760 --> 00:07:57.340
+And if every eigenvalue lives up to its full potential,
+
+00:07:57.340 --> 00:08:00.020
+then we have the right number of linearly independent
+
+00:08:00.020 --> 00:08:00.940
+eigenvectors.
+
+00:08:00.940 --> 00:08:02.940
+Our matrix is diagonalizable.
+
+00:08:02.940 --> 00:08:04.300
+So with one and two alone,
+
+00:08:04.300 --> 00:08:08.800
+we know that a symmetric matrix is diagonalizable.
+
+00:08:09.040 --> 00:08:10.540
+The third thing,
+
+00:08:10.540 --> 00:08:14.300
+and this is one that you explored in yesterday's lab.
+
+00:08:14.300 --> 00:08:19.550
+You saw the proof of it there.
+
+00:08:20.540 --> 00:08:22.820
+Eigenvectors for different
+
+00:08:22.820 --> 00:08:26.880
+eigenvalues
+
+00:08:26.880 --> 00:08:30.040
+are what?
+
+00:08:34.880 --> 00:08:36.980
+This is in yesterday's lab.
+
+00:08:36.980 --> 00:08:38.380
+For a symmetric matrix,
+
+00:08:38.380 --> 00:08:43.460
+eigenvectors corresponding to different eigenvalues are
+
+00:08:43.460 --> 00:08:45.420
+orthogonal.
+
+00:08:54.300 --> 00:08:56.580
+That's the really beautiful part.
+
+00:08:56.580 --> 00:09:00.160
+Now, if we put these statements together,
+
+00:09:00.160 --> 00:09:04.760
+what it says is that any symmetric matrix
+
+00:09:04.760 --> 00:09:09.780
+can be written
+
+00:09:09.780 --> 00:09:14.320
+as, well,
+
+00:09:14.920 --> 00:09:18.200
+if we just use the first two statements, we know it's
+
+00:09:18.200 --> 00:09:19.180
+diagonalizable.
+
+00:09:19.180 --> 00:09:22.500
+And what's the decomposition we write for a diagonalizable
+
+00:09:22.500 --> 00:09:23.500
+matrix?
+
+00:09:24.540 --> 00:09:27.540
+The matrix is diagonalizable. How can we express it?
+
+00:09:29.080 --> 00:09:32.280
+Yeah? Isn't it like v capital lambda v inverse?
+
+00:09:32.280 --> 00:09:34.020
+v lambda v inverse.
+
+00:09:34.020 --> 00:09:35.220
+OK, good.
+
+00:09:35.220 --> 00:09:41.180
+But we can
+
+00:09:41.180 --> 00:09:44.930
+write an even more convenient form because of statement 3.
+
+00:09:45.380 --> 00:09:46.540
+Just from 1 and 2,
+
+00:09:46.540 --> 00:09:49.540
+that's telling us is diagonalizable.
+
+00:09:49.580 --> 00:09:53.040
+But statement 3 is telling us for different eigenvalues,
+
+00:09:53.040 --> 00:09:56.040
+the eigenvectors are orthogonal.
+
+00:09:56.060 --> 00:09:59.340
+Now, for the same eigenvalue, suppose you have a geometric
+
+00:09:59.340 --> 00:10:02.160
+multiplicity of two, meaning there are two linearly
+
+00:10:02.160 --> 00:10:04.960
+independent eigenvectors for an eigenvalue.
+
+00:10:04.960 --> 00:10:08.300
+Are all pairs of eigenvectors orthogonal
+
+00:10:08.300 --> 00:10:09.820
+within that eigenspace?
+
+00:10:09.820 --> 00:10:12.520
+Not necessarily, but you could choose them to be.
+
+00:10:12.520 --> 00:10:15.360
+For example, if you have a plane in R3,
+
+00:10:15.360 --> 00:10:19.240
+and I ask you to write down two vectors that span the plane, you
+
+00:10:19.240 --> 00:10:21.860
+could write down two orthogonal vectors, or you could choose not
+
+00:10:21.860 --> 00:10:22.860
+to.
+
+00:10:22.940 --> 00:10:26.600
+But whatever subspace you have, you can choose to write it as
+
+00:10:26.600 --> 00:10:29.080
+the span of orthogonal vectors.
+
+00:10:29.080 --> 00:10:31.020
+Can you remind me the name of the technique that you learned
+
+00:10:31.020 --> 00:10:34.260
+about before mid-term two that takes a collection of linearly
+
+00:10:34.260 --> 00:10:37.260
+independent vectors and makes them orthogonal?
+
+00:10:37.380 --> 00:10:38.380
+Yeah.
+
+00:10:38.680 --> 00:10:40.620
+Yeah, the Gram-Schmidt procedure.
+
+00:10:40.620 --> 00:10:43.410
+It takes a collection of linearly independent vectors
+
+00:10:43.410 --> 00:10:45.580
+and turns them into an orthogonal or actually an
+
+00:10:45.580 --> 00:10:48.580
+orthonormal collection that has the same span.
+
+00:10:49.400 --> 00:10:53.520
+So we can go from linearly independent to orthogonal.
+
+00:10:53.520 --> 00:10:59.080
+So what this tells you is that 1 and 2 tell us a symmetric matrix
+
+00:10:59.080 --> 00:11:00.580
+is diagonalizable.
+
+00:11:00.760 --> 00:11:01.700
+Statement 3 says,
+
+00:11:01.700 --> 00:11:05.320
+well, in addition to it being diagonalizable,
+
+00:11:05.320 --> 00:11:07.640
+eigenvectors for different eigenvalues are orthogonal.
+
+00:11:08.300 --> 00:11:10.080
+Within the same eigenvalue,
+
+00:11:10.080 --> 00:11:12.660
+we can choose eigenvectors that are orthogonal using
+
+00:11:12.660 --> 00:11:13.660
+Gram-Schmidt.
+
+00:11:13.700 --> 00:11:18.980
+So we can actually write a more friendly looking decomposition
+
+00:11:18.980 --> 00:11:24.660
+for symmetric matrices. We can upgrade from V to
+
+00:11:24.660 --> 00:11:25.660
+Q,
+
+00:11:26.080 --> 00:11:31.840
+where Q is an orthogonal
+
+00:11:31.840 --> 00:11:36.100
+matrix made up of eigenvectors for the matrix A.
+
+00:11:38.700 --> 00:11:43.950
+And why did I write Q transpose instead of Q?
+
+00:11:44.300 --> 00:11:46.800
+Sorry, instead of Q inverse.
+
+00:11:46.800 --> 00:11:51.300
+Why did I write Q transpose instead of Q inverse?
+
+00:11:56.900 --> 00:11:57.900
+Good.
+
+00:12:01.180 --> 00:12:03.720
+And why are they the same?
+
+00:12:03.720 --> 00:12:09.340
+Because it's an orthogonal matrix.
+
+00:12:09.340 --> 00:12:11.240
+Because Q is an orthogonal matrix, good.
+
+00:12:11.240 --> 00:12:15.740
+What was the definition of an orthogonal matrix?
+
+00:12:19.480 --> 00:12:21.980
+It's more than that.
+
+00:12:21.980 --> 00:12:23.100
+That's true.
+
+00:12:23.100 --> 00:12:24.100
+An orthogonal matrix,
+
+00:12:24.100 --> 00:12:26.780
+its columns are all orthogonal, but there's more than that.
+
+00:12:26.780 --> 00:12:29.980
+What are some of the other stipulations?
+
+00:12:29.980 --> 00:12:30.580
+Yeah.
+
+00:12:30.580 --> 00:12:32.760
+All the columns are unit vectors.
+
+00:12:32.760 --> 00:12:35.060
+They're also unit vectors.
+
+00:12:35.060 --> 00:12:38.980
+Q times Q is the identity matrix?
+
+00:12:38.980 --> 00:12:44.300
+It's both that Q Q transpose is the identity and Q transpose Q.
+
+00:12:44.300 --> 00:12:48.760
+which tells you that Q has to be square as well.
+
+00:12:48.760 --> 00:12:51.860
+If you just have Q transpose Q as the identity,
+
+00:12:51.860 --> 00:12:54.820
+that just means Q has orthonormal columns, but it
+
+00:12:54.820 --> 00:12:56.320
+doesn't have to be square.
+
+00:12:56.320 --> 00:12:57.360
+For example,
+
+00:12:57.360 --> 00:12:58.860
+this matrix,
+
+00:12:59.500 --> 00:13:00.940
+3 over 5, 0,
+
+00:13:00.940 --> 00:13:01.400
+0,
+
+00:13:01.400 --> 00:13:03.620
+0, 4 over 5,
+
+00:13:03.620 --> 00:13:05.240
+negative 4 over 5,
+
+00:13:05.240 --> 00:13:08.020
+0, 0, 0, 3 over 5,
+
+00:13:08.020 --> 00:13:10.640
+if you call this matrix, I don't know,
+
+00:13:10.640 --> 00:13:11.640
+C,
+
+00:13:11.780 --> 00:13:15.640
+then C transpose C is the identity.
+
+00:13:15.640 --> 00:13:19.360
+It is 1 0 0 1.
+
+00:13:19.360 --> 00:13:21.760
+But C C transpose is not the
+
+00:13:21.760 --> 00:13:23.960
+5 by 5 identity.
+
+00:13:23.960 --> 00:13:26.700
+C is not square.
+
+00:13:26.700 --> 00:13:29.900
+So C transpose C being the identity just tells you C's
+
+00:13:29.900 --> 00:13:31.800
+columns are orthonormal.
+
+00:13:31.800 --> 00:13:35.600
+If C C transpose were also the identity it tells you C's rows
+
+00:13:35.600 --> 00:13:38.580
+are orthonormal and an orthogonal matrix is one whose
+
+00:13:38.580 --> 00:13:42.330
+Those in columns are both orthonormal,
+
+00:13:42.400 --> 00:13:43.400
+OK?
+
+00:13:44.380 --> 00:13:45.540
+So if q is orthonormal,
+
+00:13:45.540 --> 00:13:48.800
+then qq transpose is the same as q transpose q, which is the
+
+00:13:48.800 --> 00:13:49.800
+identity,
+
+00:13:50.440 --> 00:13:54.120
+which means q's transpose is its inverse.
+
+00:13:54.120 --> 00:13:57.760
+And it's much easier to think of,
+
+00:13:57.760 --> 00:14:02.260
+it's much easier to perform a transpose than it is an inverse.
+
+00:14:02.900 --> 00:14:03.260
+Yeah?
+
+00:14:03.260 --> 00:14:06.780
+How do we know that q has to be squared? OK.
+
+00:14:06.780 --> 00:14:09.780
+If you look here,
+
+00:14:12.080 --> 00:14:15.420
+in order for these shapes to both be the same,
+
+00:14:15.420 --> 00:14:18.180
+the number of rows and columns in Q has to be the same.
+
+00:14:18.180 --> 00:14:19.880
+Well, I was just saying in terms of,
+
+00:14:19.880 --> 00:14:20.220
+like,
+
+00:14:20.220 --> 00:14:22.780
+we know it's orthogonal because it's square.
+
+00:14:22.780 --> 00:14:25.060
+But how do we know it was square to begin with?
+
+00:14:25.060 --> 00:14:27.500
+If you go back to this decomposition, v and lambda were
+
+00:14:27.500 --> 00:14:29.000
+also square.
+
+00:14:31.940 --> 00:14:36.160
+If A was n by n, then so is V, so is lambda, and so is V
+
+00:14:36.160 --> 00:14:36.720
+inverse.
+
+00:14:36.720 --> 00:14:37.980
+The same applies here as well.
+
+00:14:37.980 --> 00:14:42.480
+Is that just by definition of that? Yeah.
+
+00:14:42.520 --> 00:14:45.920
+Let's think about where the factors here came from.
+
+00:14:45.920 --> 00:14:47.440
+What is stored in V?
+
+00:14:47.440 --> 00:14:49.940
+V's columns are eigenvectors of A.
+
+00:14:49.940 --> 00:14:52.660
+Each eigenvector is in Rn, and there's n of them.
+
+00:14:52.660 --> 00:14:54.360
+So that's an n by n matrix.
+
+00:14:54.360 --> 00:14:57.520
+And then what goes in lambda along its diagonal are the n
+
+00:14:57.520 --> 00:14:58.520
+eigenvalues.
+
+00:14:59.460 --> 00:15:01.160
+Some may be repeated, some may be 0,
+
+00:15:01.160 --> 00:15:02.660
+or whatever.
+
+00:15:02.820 --> 00:15:05.580
+So it's a diagonal matrix with n things on the diagonal.
+
+00:15:05.580 --> 00:15:07.160
+So it had to be n by n.
+
+00:15:07.160 --> 00:15:08.660
+Yeah, good.
+
+00:15:08.820 --> 00:15:09.560
+OK,
+
+00:15:09.560 --> 00:15:12.620
+so yeah, go for it.
+
+00:15:12.620 --> 00:15:17.480
+So I bet that the columns of V are all orthogonal,
+
+00:15:17.480 --> 00:15:21.740
+because of the eigenvectors that are all orthogonal.
+
+00:15:22.000 --> 00:15:25.720
+So it doesn't automatically make the rows orthogonal to each
+
+00:15:25.720 --> 00:15:27.220
+other. If it's a square matrix, yes,
+
+00:15:27.360 --> 00:15:28.700
+from this fact.
+
+00:15:28.700 --> 00:15:32.520
+So the one way to think about it is that a square matrix,
+
+00:15:32.520 --> 00:15:34.800
+its inverse can be multiplied in either order.
+
+00:15:34.800 --> 00:15:36.320
+Let me just use a different letter.
+
+00:15:36.320 --> 00:15:37.220
+OK, B.
+
+00:15:37.220 --> 00:15:41.600
+B B inverse has to be the same as B inverse B.
+
+00:15:41.600 --> 00:15:44.200
+What that tells you is if you have a square matrix and Q
+
+00:15:44.200 --> 00:15:46.260
+transpose Q is the identity,
+
+00:15:46.260 --> 00:15:48.720
+then Q Q transpose also automatically has to be the
+
+00:15:48.720 --> 00:15:49.720
+identity.
+
+00:15:50.140 --> 00:15:52.660
+That's not true for a not square matrix because a not square
+
+00:15:52.660 --> 00:15:53.420
+matrix,
+
+00:15:53.420 --> 00:15:56.620
+like this one, It doesn't have an inverse to begin with, so
+
+00:15:56.620 --> 00:15:58.820
+that logic doesn't hold.
+
+00:15:58.820 --> 00:16:03.480
+But if q is square and q transpose q is the identity,
+
+00:16:03.480 --> 00:16:06.460
+then it has to be that qq transpose is the identity,
+
+00:16:06.460 --> 00:16:09.040
+which is kind of a cool fact that doesn't immediately
+
+00:16:09.040 --> 00:16:11.720
+seem like it has to be true. If you have a square matrix
+
+00:16:11.720 --> 00:16:14.720
+whose columns are orthonormal,
+
+00:16:14.920 --> 00:16:17.100
+then its rows also have to be orthonormal,
+
+00:16:17.100 --> 00:16:18.320
+which is interesting.
+
+00:16:18.320 --> 00:16:21.920
+Not true for a not square matrix.
+
+00:16:21.920 --> 00:16:24.460
+OK, awesome. So what this is saying is that
+
+00:16:24.460 --> 00:16:27.540
+if you have a symmetric matrix,
+
+00:16:27.540 --> 00:16:32.200
+you can write it in this way.
+
+00:16:32.200 --> 00:16:36.660
+It requires you to choose unit vectors as the eigenvectors,
+
+00:16:36.660 --> 00:16:37.680
+which you can do.
+
+00:16:37.680 --> 00:16:40.580
+For any particular eigenvalue, there are infinitely many
+
+00:16:40.580 --> 00:16:41.580
+eigenvectors.
+
+00:16:41.620 --> 00:16:44.860
+If you choose unit vectors as your eigenvectors,
+
+00:16:44.860 --> 00:16:49.260
+and then when you're within one repeated eigenvalue, if you
+
+00:16:49.260 --> 00:16:52.260
+choose eigenvectors in that eigenspace that are orthogonal,
+
+00:16:52.400 --> 00:16:54.840
+then you can make this decomposition,
+
+00:16:54.840 --> 00:16:55.640
+OK?
+
+00:16:55.640 --> 00:16:58.920
+That's what this is saying for a symmetric matrix,
+
+00:16:58.920 --> 00:16:59.920
+OK?
+
+00:17:00.860 --> 00:17:06.280
+Here's a good past exam problem, actually, that I want us to do
+
+00:17:06.280 --> 00:17:07.260
+together.
+
+00:17:07.260 --> 00:17:11.260
+Sort of burning one exam question, but I think it's worth
+
+00:17:11.260 --> 00:17:11.880
+it here.
+
+00:17:11.880 --> 00:17:17.130
+This is from the Winter 26 final exam.
+
+00:17:36.760 --> 00:17:42.010
+I'd like you to take a few minutes to attempt this.
+
+00:17:47.900 --> 00:17:51.840
+It tells you that S is a symmetric matrix with particular
+
+00:17:51.840 --> 00:17:52.840
+eigenvectors,
+
+00:17:53.240 --> 00:17:56.920
+not particular, but eigenvectors v1, v2, v3 corresponding to
+
+00:17:56.920 --> 00:17:59.080
+eigenvalues 5, 2, and negative 1.
+
+00:17:59.080 --> 00:18:01.040
+Assume the v's are unit vectors.
+
+00:18:01.040 --> 00:18:05.320
+Suppose x is some other vector in R3 that's equal to this
+
+00:18:05.320 --> 00:18:08.240
+specific linear combination of the eigenvectors,
+
+00:18:08.240 --> 00:18:14.240
+and it asks you for a few other results.
+
+00:18:18.280 --> 00:18:23.220
+See if you can figure out how to piece together
+
+00:18:23.220 --> 00:18:26.560
+these two parts using what we've just discussed.
+
+00:18:26.560 --> 00:18:27.440
+Part A,
+
+00:18:27.440 --> 00:18:29.620
+actually, I'm not going to comment on how to do each one.
+
+00:18:29.620 --> 00:18:31.820
+I want you to attempt these for a few minutes before we take
+
+00:18:31.820 --> 00:18:33.320
+them up.
+
+00:19:06.600 --> 00:19:08.660
+Thank
+
+00:19:08.660 --> 00:19:14.340
+you very
+
+00:19:14.340 --> 00:19:32.600
+much.
+
+00:20:23.420 --> 00:20:29.420
+I'm just going to put it on the top of my mouth,
+
+00:20:36.580 --> 00:20:42.580
+then I'm going to put it on the top of my
+
+00:20:48.740 --> 00:20:52.520
+Oh, this must be easier than you thought it was going
+
+00:20:52.520 --> 00:21:06.460
+to
+
+00:21:06.460 --> 00:21:07.460
+be.
+
+00:21:15.940 --> 00:21:18.940
+Give you another 30 seconds or so, I'm seeing good work.
+
+00:21:18.940 --> 00:21:46.660
+Okay.
+
+00:21:46.660 --> 00:21:47.660
+Okay,
+
+00:21:47.880 --> 00:21:49.200
+so,
+
+00:21:50.380 --> 00:21:54.880
+let me re-write some of the information here.
+
+00:22:01.060 --> 00:22:03.310
+S is symmetric,
+
+00:22:05.820 --> 00:22:08.070
+is eigenvector v1,
+
+00:22:08.980 --> 00:22:13.400
+where lambda 1 is equal to 5,
+
+00:22:13.400 --> 00:22:17.580
+v2 lambda 2 is equal to 2, I think,
+
+00:22:17.580 --> 00:22:22.800
+and v3 lambda 3 is equal to negative 1.
+
+00:22:22.800 --> 00:22:27.660
+Assume that all of these v's are unit vectors.
+
+00:22:27.660 --> 00:22:33.520
+We give you x is equal to 3v1 minus
+
+00:22:33.520 --> 00:22:37.320
+4v2 plus v3.
+
+00:22:38.760 --> 00:22:40.300
+And the first part asks,
+
+00:22:40.300 --> 00:22:44.050
+what is s squared x?
+
+00:22:46.000 --> 00:22:47.000
+OK.
+
+00:22:55.340 --> 00:22:58.340
+What do we think?
+
+00:22:59.080 --> 00:23:01.800
+There are a couple of ways you could approach this.
+
+00:23:01.800 --> 00:23:02.920
+Two circles,
+
+00:23:02.920 --> 00:23:04.420
+one circle.
+
+00:23:04.680 --> 00:23:06.180
+How do you approach it?
+
+00:23:06.180 --> 00:23:09.880
+I think it started by doing like the decomposition where you have
+
+00:23:09.880 --> 00:23:12.100
+q length and q transpose.
+
+00:23:12.100 --> 00:23:16.600
+And then since it's squared, you can just square the lambda term.
+
+00:23:17.080 --> 00:23:17.940
+So, okay,
+
+00:23:17.940 --> 00:23:20.360
+we'll do it that way in just a bit, but it turns out to answer
+
+00:23:20.360 --> 00:23:23.400
+this you don't actually need to use the spectral theorem
+
+00:23:23.400 --> 00:23:24.400
+decomposition,
+
+00:23:24.920 --> 00:23:28.220
+okay? You could just use the fact that you know the
+
+00:23:28.220 --> 00:23:30.220
+eigenvalues for each eigenvector.
+
+00:23:30.220 --> 00:23:34.100
+So if you wanted to do that, what could you do?
+
+00:23:34.100 --> 00:23:36.240
+Well, we'll do it the way you mentioned as well, just to
+
+00:23:36.240 --> 00:23:36.920
+illustrate.
+
+00:23:36.920 --> 00:23:40.480
+But if you want, if you didn't know anything about the spectral
+
+00:23:40.480 --> 00:23:42.560
+theorem and I just said, okay, this is an eigenvalue question,
+
+00:23:42.560 --> 00:23:44.600
+you still could have done it, what would you have done.
+
+00:23:44.600 --> 00:23:45.600
+Yeah.
+
+00:23:46.360 --> 00:23:47.360
+Yeah,
+
+00:23:47.920 --> 00:23:50.820
+why don't we just multiply x by s.
+
+00:23:50.820 --> 00:23:56.520
+So we have s times x is equal to s times 3 v 1 minus 4 v 2
+
+00:23:56.520 --> 00:23:58.720
+plus v 3.
+
+00:23:58.720 --> 00:24:02.780
+Okay, this tells you it's 3 times s v 1
+
+00:24:02.780 --> 00:24:08.280
+minus 4 times s v 2 plus
+
+00:24:08.280 --> 00:24:09.380
+SV3,
+
+00:24:10.740 --> 00:24:15.860
+and these pieces SV1 SV2 and SV3
+
+00:24:15.860 --> 00:24:21.300
+are terms in which we're multiplying the matrix
+
+00:24:21.300 --> 00:24:23.320
+by one of its eigenvectors.
+
+00:24:23.320 --> 00:24:25.600
+So what do those turn into?
+
+00:24:25.600 --> 00:24:29.380
+The first parenthesis, what can I replace that with?
+
+00:24:31.440 --> 00:24:31.980
+Yeah.
+
+00:24:31.980 --> 00:24:32.980
+Good.
+
+00:24:32.980 --> 00:24:35.230
+5 v 1,
+
+00:24:35.560 --> 00:24:36.560
+4,
+
+00:24:36.980 --> 00:24:39.230
+2 v 2,
+
+00:24:39.260 --> 00:24:43.600
+and then plus minus v 3.
+
+00:24:43.600 --> 00:24:45.800
+Are we comfortable with that?
+
+00:24:45.800 --> 00:24:46.400
+Okay.
+
+00:24:46.400 --> 00:24:51.660
+Now suppose I multiply both sides of this equation by S
+
+00:24:51.660 --> 00:24:52.660
+again,
+
+00:24:53.520 --> 00:24:54.700
+what's going to happen?
+
+00:24:54.700 --> 00:24:58.400
+Well, I'm going to distribute the product of S into here,
+
+00:24:58.400 --> 00:25:00.620
+into here, and into here.
+
+00:25:00.620 --> 00:25:01.360
+And the S,
+
+00:25:01.360 --> 00:25:04.400
+when it touches a V1, it turns that into 5V1.
+
+00:25:04.400 --> 00:25:07.420
+The S, when it touches the V2, it turns that into 2V2.
+
+00:25:07.420 --> 00:25:10.720
+And when it touches the V3, it turns that into negative V3.
+
+00:25:10.720 --> 00:25:12.520
+So what's going to happen to these coefficients when I
+
+00:25:12.520 --> 00:25:15.160
+multiply by S again?
+
+00:25:15.160 --> 00:25:20.410
+I'm going to get 3 times what? Yeah,
+
+00:25:21.040 --> 00:25:21.380
+yeah,
+
+00:25:21.380 --> 00:25:26.860
+3 times 5 squared minus 4 times
+
+00:25:26.860 --> 00:25:32.360
+2 squared over v2
+
+00:25:32.360 --> 00:25:37.670
+plus negative 1 squared.
+
+00:25:42.270 --> 00:25:47.910
+So if you work this out, you got 75 v1
+
+00:25:47.910 --> 00:25:53.070
+minus 16 v2
+
+00:25:53.070 --> 00:25:55.270
+plus v3.
+
+00:25:55.830 --> 00:25:57.790
+And those were your answers. 75,
+
+00:25:57.790 --> 00:26:00.790
+negative 16, and 1.
+
+00:26:02.010 --> 00:26:06.710
+So this didn't strictly require knowing anything about
+
+00:26:06.710 --> 00:26:08.450
+diagonalization.
+
+00:26:10.070 --> 00:26:13.870
+But I do think it's useful to try and look at this through the
+
+00:26:13.870 --> 00:26:16.870
+lens we just discussed.
+
+00:26:19.510 --> 00:26:22.330
+It makes it more complicated for this particular part, but it's
+
+00:26:22.330 --> 00:26:25.270
+just good to know in general.
+
+00:26:25.270 --> 00:26:27.520
+Going back here,
+
+00:26:27.730 --> 00:26:31.570
+remember the fact that s is symmetric
+
+00:26:31.570 --> 00:26:37.570
+tells us you can write it like Q lambda Q transpose.
+
+00:26:40.030 --> 00:26:43.950
+What is in the Q matrix in terms of the stuff they gave us in the
+
+00:26:43.950 --> 00:26:44.950
+question?
+
+00:26:45.290 --> 00:26:49.790
+What is in the Q matrix?
+
+00:26:51.330 --> 00:26:52.270
+Yeah?
+
+00:26:52.270 --> 00:26:55.030
+It should be V1 stretched out, V2.
+
+00:26:55.030 --> 00:26:56.030
+Yeah.
+
+00:26:56.110 --> 00:26:58.770
+The V vectors are the columns of Q.
+
+00:26:58.770 --> 00:27:02.510
+We already tell you that they're unit vectors,
+
+00:27:02.510 --> 00:27:05.570
+and we know they're orthogonal to each other because they are
+
+00:27:05.570 --> 00:27:08.570
+all eigenvectors for different eigenvalues.
+
+00:27:09.430 --> 00:27:11.990
+So here's a subtlety.
+
+00:27:11.990 --> 00:27:17.970
+If I instead said that v2 and v3 were not necessarily, well, I
+
+00:27:17.970 --> 00:27:19.070
+didn't tell you that they're orthogonal.
+
+00:27:19.070 --> 00:27:22.070
+We know they're orthogonal because of the spectral theorem.
+
+00:27:22.670 --> 00:27:26.150
+But if I said this,
+
+00:27:26.150 --> 00:27:29.710
+that lambda 3 was also 2, and that v2 and v3 were just
+
+00:27:29.710 --> 00:27:30.710
+different,
+
+00:27:31.270 --> 00:27:36.290
+you don't know that v2 and v3 are orthogonal to each other.
+
+00:27:36.290 --> 00:27:38.710
+What we know is that in theory,
+
+00:27:38.710 --> 00:27:40.750
+if this were the setup,
+
+00:27:40.750 --> 00:27:44.610
+then the set of eigenvectors for lambda equals 2 is a plane,
+
+00:27:44.610 --> 00:27:47.950
+but I could pick any two vectors on that plane to write down as
+
+00:27:47.950 --> 00:27:49.450
+my v's. And maybe they're orthogonal to
+
+00:27:49.450 --> 00:27:50.570
+each other, and maybe they're not.
+
+00:27:50.570 --> 00:27:52.190
+So I don't know what the question gave me.
+
+00:27:52.190 --> 00:27:56.790
+But because I'm dealing with a matrix whose eigenvalues are all
+
+00:27:56.790 --> 00:27:57.790
+different,
+
+00:27:59.450 --> 00:28:02.010
+I know their eigenvectors are all linearly independent.
+
+00:28:02.010 --> 00:28:04.050
+And because it's a symmetric matrix,
+
+00:28:04.050 --> 00:28:07.050
+their eigenvectors are all orthogonal to each other.
+
+00:28:08.070 --> 00:28:10.690
+So that's how we know this is a Q.
+
+00:28:10.690 --> 00:28:13.030
+Then what goes in the lambda?
+
+00:28:13.030 --> 00:28:16.780
+Well, it's the eigenvalue still.
+
+00:28:18.570 --> 00:28:20.730
+And then what goes in Q transpose? Well, it's just the
+
+00:28:20.730 --> 00:28:23.730
+transpose of this thing.
+
+00:28:24.750 --> 00:28:25.750
+Okay,
+
+00:28:25.830 --> 00:28:28.530
+so, using these factors,
+
+00:28:28.530 --> 00:28:34.530
+can you think of a way to write x?
+
+00:28:35.470 --> 00:28:36.470
+Yeah.
+
+00:28:36.490 --> 00:28:38.970
+Q times the vector 3 negative 4.
+
+00:28:38.970 --> 00:28:39.970
+Good.
+
+00:28:40.130 --> 00:28:42.070
+X is the vector 3,
+
+00:28:42.070 --> 00:28:43.570
+uh, Q.
+
+00:28:44.010 --> 00:28:46.590
+Well, it's the vector you get when you multiply the matrix Q
+
+00:28:46.590 --> 00:28:48.670
+by the vector 3,
+
+00:28:48.670 --> 00:28:51.670
+negative 4, and 2.
+
+00:28:53.090 --> 00:28:56.310
+Do we agree with that?
+
+00:28:56.310 --> 00:28:57.270
+Because remember,
+
+00:28:57.270 --> 00:28:59.910
+matrix vector is always a linear combination of the matrix's
+
+00:28:59.910 --> 00:29:00.910
+columns.
+
+00:29:01.590 --> 00:29:02.890
+Yeah, sorry.
+
+00:29:02.890 --> 00:29:03.890
+OK,
+
+00:29:06.330 --> 00:29:07.330
+next.
+
+00:29:07.530 --> 00:29:09.210
+Are we comfortable with where that came from?
+
+00:29:09.210 --> 00:29:09.570
+Question?
+
+00:29:09.570 --> 00:29:13.710
+Sorry, can you explain how you got that as x again?
+
+00:29:13.710 --> 00:29:15.470
+What is this thing?
+
+00:29:15.470 --> 00:29:18.990
+This is saying x is a linear combination of the eigenvectors.
+
+00:29:18.990 --> 00:29:22.330
+but the columns of Q are the eigenvectors.
+
+00:29:22.330 --> 00:29:25.430
+So this is saying take a linear combination of the eigenvectors
+
+00:29:25.430 --> 00:29:27.730
+where you take three of the first negative four of the
+
+00:29:27.730 --> 00:29:30.050
+second and one of the third it's these same three numbers.
+
+00:29:30.050 --> 00:29:34.550
+You can do that because they're orthogonal unit vectors?
+
+00:29:35.010 --> 00:29:37.970
+The fact that they're orthogonal is not relevant to why you can
+
+00:29:37.970 --> 00:29:39.550
+go from here to here.
+
+00:29:39.550 --> 00:29:42.150
+The fact that they're orthogonal is why this is an orthogonal
+
+00:29:42.150 --> 00:29:43.150
+matrix.
+
+00:29:46.690 --> 00:29:50.190
+That's OK, so pretend the matrix wasn't symmetric and these
+
+00:29:50.190 --> 00:29:51.990
+eigenvectors weren't orthogonal.
+
+00:29:51.990 --> 00:29:53.370
+They'd still be linearly independent, just not
+
+00:29:53.370 --> 00:29:54.870
+necessarily orthogonal.
+
+00:29:55.550 --> 00:29:57.490
+This logic is still true.
+
+00:29:57.490 --> 00:29:59.110
+We have it like here.
+
+00:29:59.110 --> 00:30:00.910
+To go from here to here,
+
+00:30:00.910 --> 00:30:03.130
+we did not at all use the fact that the eigenvectors are
+
+00:30:03.130 --> 00:30:04.130
+orthogonal.
+
+00:30:08.670 --> 00:30:11.670
+So on this page, really, the only place where we've used the
+
+00:30:11.670 --> 00:30:14.730
+fact that the eigenvectors are orthogonal is the fact that we
+
+00:30:14.730 --> 00:30:18.480
+wrote Q transpose here rather than V inverse.
+
+00:30:18.570 --> 00:30:23.070
+That's so far the only place that has come up on this page.
+
+00:30:23.170 --> 00:30:24.830
+Whether or not they were orthogonal,
+
+00:30:24.830 --> 00:30:26.470
+would Q it?
+
+00:30:26.470 --> 00:30:27.910
+Like if they weren't orthogonal?
+
+00:30:27.910 --> 00:30:29.610
+We would have written V. It would have just been V, but
+
+00:30:29.610 --> 00:30:31.690
+it would have been the same basically.
+
+00:30:31.690 --> 00:30:33.310
+I would have written V.
+
+00:30:33.310 --> 00:30:35.710
+Yeah, correct, correct, correct,
+
+00:30:35.710 --> 00:30:38.250
+Only in part B of this question do we actually use the fact that
+
+00:30:38.250 --> 00:30:40.500
+S is symmetric. And we're getting there.
+
+00:30:41.190 --> 00:30:43.250
+So you could have set it up this way.
+
+00:30:43.250 --> 00:30:48.500
+And then we ask you for s squared x.
+
+00:30:49.610 --> 00:30:54.860
+Well, s squared is q lambda q transpose squared.
+
+00:30:55.270 --> 00:30:57.530
+And x, as we just saw,
+
+00:30:57.530 --> 00:31:02.780
+is q times 3, negative 4, 1.
+
+00:31:03.350 --> 00:31:05.190
+So it works out this way, too.
+
+00:31:05.190 --> 00:31:08.050
+What is q lambda q transpose squared? Well, it's just q
+
+00:31:08.050 --> 00:31:13.450
+lambda q transpose multiplied by Q Lambda Q transpose
+
+00:31:13.450 --> 00:31:19.150
+and all of that's being multiplied by our X 3 negative 4
+
+00:31:19.150 --> 00:31:24.830
+1 ok but check it out so many things cancel here what is this
+
+00:31:24.830 --> 00:31:30.710
+Q transpose Q hi good now what is this Q transpose
+
+00:31:30.710 --> 00:31:35.490
+Q also I okay so what am I left with q lambda
+
+00:31:35.490 --> 00:31:38.750
+lambda 3,
+
+00:31:38.950 --> 00:31:40.870
+negative 4, 1.
+
+00:31:40.870 --> 00:31:46.410
+But this is q lambda squared 3, negative 4, 1.
+
+00:31:47.150 --> 00:31:52.400
+But this is just q times that lambda matrix
+
+00:31:52.730 --> 00:31:55.450
+with its components squared. When you take a diagonal matrix
+
+00:31:55.450 --> 00:31:56.630
+and square it,
+
+00:31:56.630 --> 00:31:58.810
+all that happens is the components on the diagonal get
+
+00:31:58.810 --> 00:32:00.770
+squared. So this is a diagonal matrix
+
+00:32:00.770 --> 00:32:01.770
+with 25,
+
+00:32:01.770 --> 00:32:02.490
+4,
+
+00:32:02.490 --> 00:32:03.990
+and 1.
+
+00:32:12.410 --> 00:32:17.660
+Let me try and save some space here.
+
+00:32:23.110 --> 00:32:25.610
+But then this is saying,
+
+00:32:25.610 --> 00:32:29.810
+remember, So multiplying a diagonal matrix by a vector,
+
+00:32:32.050 --> 00:32:33.850
+it's likely that some of you find this confusing.
+
+00:32:33.850 --> 00:32:35.690
+Because I find it confusing too. You don't know, are you supposed
+
+00:32:35.690 --> 00:32:37.210
+to get a vector, a number,
+
+00:32:37.210 --> 00:32:38.150
+a matrix?
+
+00:32:38.150 --> 00:32:40.910
+Like for some reason, a diagonal matrix just makes us think of
+
+00:32:40.910 --> 00:32:42.810
+things a little differently, because it feels like this is
+
+00:32:42.810 --> 00:32:44.910
+just one vector written weird.
+
+00:32:44.910 --> 00:32:47.970
+Remember, matrix times vector is always another vector.
+
+00:32:47.970 --> 00:32:50.810
+What is the vector that results from this matrix times this
+
+00:32:50.810 --> 00:32:51.810
+vector?
+
+00:32:55.990 --> 00:32:58.990
+What is that product?
+
+00:32:59.450 --> 00:32:59.930
+Yeah?
+
+00:32:59.930 --> 00:33:03.310
+It would be 75, negative 16, 1.
+
+00:33:03.310 --> 00:33:05.550
+75, negative 16, and 1.
+
+00:33:05.550 --> 00:33:08.270
+But those are the coefficients we found in the last part.
+
+00:33:08.270 --> 00:33:13.150
+What is this saying? This is saying s squared x is the linear
+
+00:33:13.150 --> 00:33:15.690
+combination of q's columns,
+
+00:33:15.690 --> 00:33:18.370
+resulting from taking 75 of the first,
+
+00:33:18.370 --> 00:33:22.050
+negative 16 of the second, and 1 of the third.
+
+00:33:22.050 --> 00:33:26.270
+So it also works out this way, too.
+
+00:33:26.270 --> 00:33:27.270
+OK?
+
+00:33:40.750 --> 00:33:41.750
+OK.
+
+00:33:42.450 --> 00:33:45.770
+What questions do we have about this approach to part A of the
+
+00:33:45.770 --> 00:33:46.690
+problem?
+
+00:33:46.690 --> 00:33:48.190
+You OK?
+
+00:33:48.410 --> 00:33:49.910
+All right.
+
+00:33:49.970 --> 00:33:53.130
+Now what was part B asking us? It was asking us,
+
+00:33:53.130 --> 00:33:58.530
+for the squared length of
+
+00:33:58.530 --> 00:33:59.530
+Sx,
+
+00:34:02.950 --> 00:34:05.850
+a few ways you could go about this.
+
+00:34:05.850 --> 00:34:09.070
+What's one way you could do it?
+
+00:34:09.070 --> 00:34:12.820
+How did you approach it?
+
+00:34:17.010 --> 00:34:18.290
+Go for it.
+
+00:34:18.290 --> 00:34:22.830
+The fact that if you find the multiples of the vectors, and we
+
+00:34:22.830 --> 00:34:24.750
+know that since they're unit vectors,
+
+00:34:24.750 --> 00:34:27.830
+you can just use that to find them all.
+
+00:34:27.830 --> 00:34:30.130
+The fact that they're orthogonal unit vectors.
+
+00:34:30.130 --> 00:34:30.590
+OK,
+
+00:34:30.590 --> 00:34:32.840
+so you're saying,
+
+00:34:32.850 --> 00:34:36.330
+what if you just find what sx is and find its length directly?
+
+00:34:36.330 --> 00:34:37.250
+Yeah, OK, good.
+
+00:34:37.250 --> 00:34:38.870
+So that's one way we could do it.
+
+00:34:38.870 --> 00:34:44.410
+This is saying, find the squared length of this vector right
+
+00:34:44.410 --> 00:34:45.570
+here. That is sx.
+
+00:34:46.310 --> 00:34:48.530
+We didn't do any we didn't do much with it it was just an
+
+00:34:48.530 --> 00:34:51.690
+intermediate step in our previous problem, but it's right
+
+00:34:51.690 --> 00:34:57.690
+there 15 v1 minus 8 v2 minus v3.
+
+00:35:02.510 --> 00:35:07.290
+All they're asking us is for the squared length of this vector.
+
+00:35:07.290 --> 00:35:10.610
+Do we agree with that?
+
+00:35:10.610 --> 00:35:13.910
+Okay but what's the squared length of a vector?
+
+00:35:13.910 --> 00:35:16.790
+To me sounds the same thing as the dot product of the vector
+
+00:35:16.790 --> 00:35:18.290
+with itself.
+
+00:35:28.030 --> 00:35:30.230
+Do we agree with that?
+
+00:35:30.230 --> 00:35:30.790
+OK.
+
+00:35:30.790 --> 00:35:32.610
+Now here is the fact,
+
+00:35:32.610 --> 00:35:37.210
+like here is where the fact that S is symmetric comes in.
+
+00:35:37.210 --> 00:35:39.610
+What is simple about this calculation?
+
+00:35:39.610 --> 00:35:42.690
+In principle, there are nine terms in this if we were to
+
+00:35:42.690 --> 00:35:45.190
+expand this out, right. You take you have to multiply
+
+00:35:45.190 --> 00:35:47.810
+everything in the first parentheses by everything in the
+
+00:35:47.810 --> 00:35:49.530
+second parentheses and then collect like terms.
+
+00:35:49.530 --> 00:35:51.450
+But a lot of these terms fall out.
+
+00:35:51.450 --> 00:35:52.450
+Why?
+
+00:35:52.610 --> 00:35:53.610
+Yeah.
+
+00:35:55.230 --> 00:35:56.230
+Yes,
+
+00:35:56.630 --> 00:36:02.170
+remember the the v's are orthogonal
+
+00:36:02.170 --> 00:36:07.890
+because S is symmetric,
+
+00:36:09.310 --> 00:36:10.890
+OK?
+
+00:36:11.670 --> 00:36:14.050
+So if you read the question again, it never tells you the
+
+00:36:14.050 --> 00:36:16.300
+v's are orthogonal.
+
+00:36:16.650 --> 00:36:20.130
+That was the key insight you had to bring using the fact that S
+
+00:36:20.130 --> 00:36:21.730
+is a symmetric matrix.
+
+00:36:21.730 --> 00:36:24.370
+If you didn't know that they were orthogonal,
+
+00:36:24.370 --> 00:36:27.370
+there's not enough information to solve the question,
+
+00:36:27.610 --> 00:36:30.410
+OK? You have to know that a symmetric matrix means
+
+00:36:30.410 --> 00:36:32.950
+eigenvectors for different eigenvalues are orthogonal and
+
+00:36:32.950 --> 00:36:34.870
+that allows you to expand this out.
+
+00:36:34.870 --> 00:36:35.850
+So
+
+00:36:35.850 --> 00:36:40.690
+You know, this would look like 15 V 1 dotted with 15 V 1
+
+00:36:42.290 --> 00:36:45.410
+Let's just say minus 15 V 1
+
+00:36:45.410 --> 00:36:49.570
+dotted with 8 V 2 But that's 0 because V 1 and V 2 are
+
+00:36:49.570 --> 00:36:52.290
+orthogonal and all those other cross terms are also 0 so you
+
+00:36:52.290 --> 00:36:58.170
+can just focus on vector dotted with itself So you have
+
+00:36:58.170 --> 00:37:02.650
+negative 8v2 dotted with negative 8v2, and then negative
+
+00:37:02.650 --> 00:37:06.400
+v3 dotted with negative v3.
+
+00:37:08.490 --> 00:37:13.740
+In the first term, what do we get?
+
+00:37:13.830 --> 00:37:17.580
+What is that first highlighted dot product, 15v1 dot 15v1?
+
+00:37:20.750 --> 00:37:23.750
+What does that become?
+
+00:37:24.610 --> 00:37:25.950
+It's 225.
+
+00:37:25.950 --> 00:37:29.990
+Why did you not factor in the v1?
+
+00:37:29.990 --> 00:37:32.390
+The magnitude of v1 is 1.
+
+00:37:32.390 --> 00:37:35.170
+Yeah, v1 is a unit vector. So v1 dot v1 is 1.
+
+00:37:35.170 --> 00:37:40.420
+So we're just left with 15 times 15.
+
+00:37:45.670 --> 00:37:51.490
+So hopefully you're seeing when we're dealing
+
+00:37:51.490 --> 00:37:52.350
+with
+
+00:37:52.350 --> 00:37:54.710
+orthonormal vectors, that is vectors that are orthogonal and
+
+00:37:54.710 --> 00:37:55.670
+unit vectors,
+
+00:37:55.670 --> 00:37:58.650
+it makes a lot of calculations simple.
+
+00:37:58.650 --> 00:38:01.990
+So we're left with 225 plus,
+
+00:38:01.990 --> 00:38:05.650
+what else do we have? I think we get a 64 plus a 1.
+
+00:38:05.650 --> 00:38:08.310
+That looks like 289 plus 1, which is 290,
+
+00:38:08.310 --> 00:38:11.150
+which hopefully is one of the answers.
+
+00:38:11.150 --> 00:38:12.650
+Is it?
+
+00:38:13.190 --> 00:38:14.130
+Yeah.
+
+00:38:14.130 --> 00:38:15.130
+Good.
+
+00:38:18.530 --> 00:38:23.450
+So here we use the fact that we had a symmetric matrix.
+
+00:38:23.450 --> 00:38:26.210
+Now, there's another way you could have approached this using
+
+00:38:26.210 --> 00:38:32.090
+the fact that you know x is q times 3,
+
+00:38:32.090 --> 00:38:33.350
+negative 4, 1.
+
+00:38:33.350 --> 00:38:36.450
+I'll just, I'm not going to work it all out, but you could have
+
+00:38:36.450 --> 00:38:39.630
+gone to the squared length of Sx.
+
+00:38:39.630 --> 00:38:41.470
+And a few of you did this when I was walking around.
+
+00:38:41.470 --> 00:38:44.230
+What did you write this as? Instead of taking the dot
+
+00:38:44.230 --> 00:38:48.730
+product of Sx with itself, what did you do?
+
+00:38:48.830 --> 00:38:52.580
+What's the other thing that comes to mind?
+
+00:38:55.890 --> 00:38:58.790
+I guess it still technically involves the dot product of Sx
+
+00:38:58.790 --> 00:39:01.170
+with itself, but you didn't find Sx first.
+
+00:39:01.170 --> 00:39:04.170
+What did you do?
+
+00:39:04.570 --> 00:39:06.820
+People did this.
+
+00:39:09.170 --> 00:39:13.790
+You could write this as Sx dot Sx,
+
+00:39:13.790 --> 00:39:19.210
+but that's the same as Sx transpose Sx.
+
+00:39:19.970 --> 00:39:24.750
+But that's the same as x transpose S transpose Sx.
+
+00:39:25.330 --> 00:39:28.750
+But x is symmetric, which means it's equal to its transpose.
+
+00:39:28.750 --> 00:39:33.250
+So you have x transpose S squared x,
+
+00:39:33.450 --> 00:39:36.450
+because S is symmetric.
+
+00:39:39.070 --> 00:39:42.310
+But what is s squared x?
+
+00:39:42.310 --> 00:39:46.850
+It's q lambda squared q transpose x.
+
+00:39:47.110 --> 00:39:49.510
+And then you could again plug in the fact that you know x is
+
+00:39:49.510 --> 00:39:54.490
+equal to q times 3, negative 4, 1.
+
+00:39:54.490 --> 00:39:57.310
+This is a quadratic form, by the way, in terms of x.
+
+00:39:57.310 --> 00:39:59.730
+You talked about these again in yesterday's lab.
+
+00:39:59.730 --> 00:40:03.570
+X transpose a matrix times x.
+
+00:40:03.570 --> 00:40:05.950
+In quadratic forms, you can think of them as like the
+
+00:40:05.950 --> 00:40:08.950
+equivalent of parabolas in higher dimensions.
+
+00:40:09.710 --> 00:40:12.210
+They're functions that take in a vector and return a number.
+
+00:40:12.210 --> 00:40:14.470
+So this whole thing is going to evaluate to a number.
+
+00:40:14.470 --> 00:40:18.810
+And if you expand out using the fact that Q transpose Q is the
+
+00:40:18.810 --> 00:40:19.810
+identity,
+
+00:40:21.070 --> 00:40:24.820
+you'll get the same result.
+
+00:40:27.430 --> 00:40:30.250
+When I was writing this question last winter, this is the way
+
+00:40:30.250 --> 00:40:32.130
+that I did it. But then afterwards, I was like,
+
+00:40:32.130 --> 00:40:33.570
+wait, you could just do it
+
+00:40:33.570 --> 00:40:34.510
+this way,
+
+00:40:34.510 --> 00:40:36.890
+which I think is simpler. But either way,
+
+00:40:36.890 --> 00:40:39.010
+you use the fact that the v's are orthogonal, which isn't
+
+00:40:39.010 --> 00:40:40.770
+given in the question.
+
+00:40:40.770 --> 00:40:44.630
+But you know that because S is a symmetric matrix.
+
+00:40:44.630 --> 00:40:49.570
+So this is sort of the essence of the spectral theorems.
+
+00:40:49.570 --> 00:40:53.320
+Questions so far about this activity?
+
+00:40:54.570 --> 00:40:56.430
+You OK with that?
+
+00:40:56.430 --> 00:40:59.250
+OK, there's a conceptual thing I want to show you.
+
+00:40:59.250 --> 00:41:01.010
+I'll give you a forewarning. it's going to be a little
+
+00:41:01.010 --> 00:41:03.470
+confusing because it's sort of just abstract to wrap your head
+
+00:41:03.470 --> 00:41:04.470
+around.
+
+00:41:05.210 --> 00:41:09.190
+But to illustrate, I want to start with the matrix 1,
+
+00:41:09.190 --> 00:41:10.170
+2,
+
+00:41:10.170 --> 00:41:10.630
+2,
+
+00:41:10.630 --> 00:41:11.630
+1.
+
+00:41:12.530 --> 00:41:14.670
+Actually, this looks like more symmetric than it needs to.
+
+00:41:14.670 --> 00:41:16.730
+Why don't we use 1, 2, 2,
+
+00:41:16.730 --> 00:41:17.730
+5?
+
+00:41:19.190 --> 00:41:23.470
+Note that a 2 by 2 matrix is symmetric as long as the top
+
+00:41:23.470 --> 00:41:25.750
+right and bottom left numbers are the same.
+
+00:41:25.750 --> 00:41:27.830
+It's not necessary that these are the same.
+
+00:41:27.830 --> 00:41:30.030
+If you take the transpose, the 5 is still going to be in the
+
+00:41:30.030 --> 00:41:31.250
+bottom right.
+
+00:41:31.250 --> 00:41:34.130
+So that's why putting a 1 here may have misled you into
+
+00:41:34.130 --> 00:41:36.510
+thinking it had to be x, y, y, x.
+
+00:41:36.510 --> 00:41:37.010
+It doesn't.
+
+00:41:37.010 --> 00:41:39.390
+This is still symmetric.
+
+00:41:39.390 --> 00:41:41.550
+Remember back in the day,
+
+00:41:41.550 --> 00:41:45.190
+so between midterm 1 and midterm 2, when we learned about linear
+
+00:41:45.190 --> 00:41:46.190
+transformations,
+
+00:41:46.290 --> 00:41:52.230
+the kind of picture we drew was one in which we started off
+
+00:41:52.230 --> 00:41:55.230
+with a unit square.
+
+00:41:59.390 --> 00:42:03.430
+which was the parallelogram spanned by the standard basis
+
+00:42:03.430 --> 00:42:04.530
+vectors of R2,
+
+00:42:04.530 --> 00:42:05.750
+1, 0, and 0, 1.
+
+00:42:05.750 --> 00:42:09.130
+And then what we did to understand the impact of the
+
+00:42:09.130 --> 00:42:10.130
+transformation
+
+00:42:12.290 --> 00:42:17.270
+is we drew the result of transforming this square by the
+
+00:42:17.270 --> 00:42:18.270
+matrix.
+
+00:42:22.330 --> 00:42:23.450
+Put another way,
+
+00:42:23.450 --> 00:42:26.990
+what I did was I drew the parallelogram enclosed not by 1,
+
+00:42:26.990 --> 00:42:28.430
+0, and 0, 1,
+
+00:42:28.430 --> 00:42:30.710
+but by 1,
+
+00:42:30.950 --> 00:42:31.950
+2,
+
+00:42:33.130 --> 00:42:35.510
+and 2, 5.
+
+00:42:37.690 --> 00:42:38.690
+Sure.
+
+00:42:38.930 --> 00:42:40.630
+I'm not going to draw this perfectly to scale, but you get
+
+00:42:40.630 --> 00:42:42.130
+the idea.
+
+00:42:49.150 --> 00:42:50.150
+OK.
+
+00:42:52.530 --> 00:42:53.530
+OK,
+
+00:42:54.090 --> 00:42:59.790
+and we learned how to
+
+00:42:59.790 --> 00:43:03.050
+calculate the area of that parallelogram.
+
+00:43:03.050 --> 00:43:06.800
+How do you do it?
+
+00:43:07.010 --> 00:43:09.470
+What is the area of that parallelogram?
+
+00:43:09.470 --> 00:43:13.220
+Yes, the determinant of the matrix,
+
+00:43:13.450 --> 00:43:16.950
+or the absolute value of the determinant of the matrix
+
+00:43:16.950 --> 00:43:18.510
+equals the area,
+
+00:43:18.510 --> 00:43:22.250
+which makes sense why this parallelogram is really squished
+
+00:43:22.250 --> 00:43:25.250
+and long, because its determinant is also 1.
+
+00:43:25.330 --> 00:43:27.790
+But the determinant of S is 1, which means the square in this
+
+00:43:27.790 --> 00:43:30.270
+parallelogram should have the same area.
+
+00:43:30.270 --> 00:43:33.930
+And so it makes sense that it's a little squished here.
+
+00:43:33.930 --> 00:43:37.890
+So we learned about several linear transformations that were
+
+00:43:37.890 --> 00:43:39.730
+easy to explain in English,
+
+00:43:39.730 --> 00:43:44.170
+like a rotation, which is what an orthogonal matrix does, or a
+
+00:43:44.170 --> 00:43:45.110
+reflection,
+
+00:43:45.110 --> 00:43:47.710
+or a stretch. Those were ones that were easy
+
+00:43:47.710 --> 00:43:50.490
+to explain in English.
+
+00:43:50.490 --> 00:43:53.310
+This particular transformation is not any one of those.
+
+00:43:54.110 --> 00:43:58.070
+It looks like it takes a square to an arbitrary parallelogram.
+
+00:43:58.070 --> 00:44:00.990
+There's no easy way to describe this.
+
+00:44:00.990 --> 00:44:01.770
+Do you agree with that?
+
+00:44:01.770 --> 00:44:04.570
+This is not one of those interpretable ones.
+
+00:44:04.570 --> 00:44:07.190
+But it actually is,
+
+00:44:07.190 --> 00:44:10.210
+if you think about it from the lens of the spectral theorem.
+
+00:44:10.210 --> 00:44:12.590
+What does the spectral theorem say?
+
+00:44:12.590 --> 00:44:17.830
+it says that a symmetric matrix S, like this one,
+
+00:44:18.310 --> 00:44:24.190
+is really just Q lambda times Q transpose.
+
+00:44:27.090 --> 00:44:30.790
+So it's saying multiplying a vector by a symmetric matrix
+
+00:44:30.790 --> 00:44:35.610
+really just sends the vector through three
+
+00:44:35.610 --> 00:44:38.070
+back-to-back-to-back linear transformations.
+
+00:44:39.090 --> 00:44:41.650
+And it turns out that all three of these individual pieces, Q
+
+00:44:41.650 --> 00:44:43.550
+lambda and Q transpose,
+
+00:44:43.550 --> 00:44:47.300
+we have easy ways of interpreting.
+
+00:44:47.650 --> 00:44:48.930
+And so to be clear,
+
+00:44:48.930 --> 00:44:52.490
+the kind of thing I want you to imagine is imagine we multiply
+
+00:44:52.490 --> 00:44:53.490
+this
+
+00:44:54.290 --> 00:44:57.230
+by a vector x.
+
+00:44:57.230 --> 00:44:59.970
+Suppose I'm a vector x,
+
+00:44:59.970 --> 00:45:02.710
+and they transform me by, OK, that's a weird thing to think
+
+00:45:02.710 --> 00:45:07.210
+about, but they transform me by the matrix S.
+
+00:45:08.550 --> 00:45:12.330
+What is the first matrix, if you look at the decomposition as S
+
+00:45:12.330 --> 00:45:14.710
+being Q lambda Q transpose?
+
+00:45:14.710 --> 00:45:18.460
+What's the first thing that happens to me? We don't know.
+
+00:45:22.670 --> 00:45:25.890
+What's the first thing that happens to me?
+
+00:45:25.890 --> 00:45:28.130
+There's an English word for it. Yeah?
+
+00:45:28.130 --> 00:45:30.390
+It rotates me.
+
+00:45:30.750 --> 00:45:33.730
+Q transpose X is a rotation of X.
+
+00:45:33.730 --> 00:45:38.230
+Why? Well, Q is an orthogonal matrix, and so is Q transpose.
+
+00:45:38.630 --> 00:45:41.190
+So you can think of this as being three stages.
+
+00:45:41.190 --> 00:45:42.810
+First, it rotates.
+
+00:45:42.810 --> 00:45:45.210
+Then it does what?
+
+00:45:45.210 --> 00:45:47.050
+What's the middle piece?
+
+00:45:47.050 --> 00:45:48.550
+It's stretch.
+
+00:45:48.770 --> 00:45:52.610
+So they rotate me, they stretch me, and then rotate back.
+
+00:45:52.610 --> 00:45:54.860
+Let's visualize that.
+
+00:45:55.630 --> 00:45:57.880
+Sticker for this.
+
+00:45:58.150 --> 00:46:00.400
+There you go.
+
+00:46:07.230 --> 00:46:09.870
+OK, this is not exactly the same matrix as before.
+
+00:46:09.870 --> 00:46:10.770
+Ours was a little,
+
+00:46:10.770 --> 00:46:16.510
+would lead to a parallelogram that's a little wider.
+
+00:46:16.710 --> 00:46:18.550
+But you get the idea.
+
+00:46:18.550 --> 00:46:21.830
+You see where this parallelogram comes from because it results
+
+00:46:21.830 --> 00:46:24.030
+from three intermediate transformations.
+
+00:46:24.030 --> 00:46:26.930
+First, it takes the unit square and rotates it.
+
+00:46:26.930 --> 00:46:28.730
+Then after it's rotated,
+
+00:46:28.730 --> 00:46:31.330
+it just stretches in the x direction and in the y
+
+00:46:31.330 --> 00:46:33.070
+direction. How much do you think it's
+
+00:46:33.070 --> 00:46:34.570
+stretching by?
+
+00:46:37.270 --> 00:46:39.410
+The amount that it stretches in each direction.
+
+00:46:39.410 --> 00:46:41.830
+What is that determined by?
+
+00:46:41.830 --> 00:46:43.330
+The eigenvalues.
+
+00:46:43.710 --> 00:46:45.210
+The eigenvalues.
+
+00:46:45.910 --> 00:46:50.170
+And then it rotates it back.
+
+00:46:50.170 --> 00:46:51.930
+Now, the thing that's confusing, maybe,
+
+00:46:51.930 --> 00:46:55.390
+is if I'm thinking of this as rotate, stretch, rotate back,
+
+00:46:55.390 --> 00:46:58.710
+it feels like q should come first, and then q transpose at
+
+00:46:58.710 --> 00:47:01.810
+the end. But why does Q transpose coming
+
+00:47:01.810 --> 00:47:03.190
+first actually make sense?
+
+00:47:03.190 --> 00:47:05.450
+And the example that we did, the past exam question, I think
+
+00:47:05.450 --> 00:47:07.330
+helps illuminate this.
+
+00:47:07.330 --> 00:47:12.580
+Why does it make sense that Q transpose comes first?
+
+00:47:18.430 --> 00:47:23.470
+Why does it make sense that Q transpose comes first?
+
+00:47:23.470 --> 00:47:25.490
+What is Q transpose really doing?
+
+00:47:25.490 --> 00:47:28.490
+Because matrix multiplication is right to left.
+
+00:47:28.610 --> 00:47:30.170
+Well, yeah, I mean, that's why that is.
+
+00:47:30.170 --> 00:47:32.690
+But I'm saying, conceptually,
+
+00:47:32.690 --> 00:47:33.710
+why does it,
+
+00:47:33.710 --> 00:47:34.390
+like,
+
+00:47:34.390 --> 00:47:37.270
+convince me that this is OK and I'm not, like, misinterpreting
+
+00:47:37.270 --> 00:47:38.970
+it? Why, conceptually,
+
+00:47:38.970 --> 00:47:41.290
+should the Q transpose part come first?
+
+00:47:41.290 --> 00:47:45.790
+Would it be a nonproduct of eigenvectors?
+
+00:47:46.290 --> 00:47:49.050
+But, like, conceptually, what does that do?
+
+00:47:49.050 --> 00:47:52.090
+Pretend x is some vector in R2.
+
+00:47:52.090 --> 00:47:54.110
+What is Q transpose x?
+
+00:47:54.110 --> 00:47:56.530
+I could explain it to someone who's not in this class.
+
+00:47:56.530 --> 00:47:58.090
+If x is a vector in R2,
+
+00:47:58.090 --> 00:48:01.840
+what is Q transpose x?
+
+00:48:08.330 --> 00:48:09.330
+Yeah.
+
+00:48:09.910 --> 00:48:13.230
+It is also a vector in R2, but it means something.
+
+00:48:13.230 --> 00:48:15.510
+How do you interpret it?
+
+00:48:15.510 --> 00:48:20.760
+Suppose x is a vector in R2, what is Q transpose x?
+
+00:48:24.450 --> 00:48:26.770
+Yeah. Was it like you're representing
+
+00:48:26.770 --> 00:48:29.290
+x using a basis of the eigenvectors?
+
+00:48:29.290 --> 00:48:30.990
+Exactly. It's telling you how to make x
+
+00:48:30.990 --> 00:48:33.240
+using the eigenvectors.
+
+00:48:33.670 --> 00:48:34.670
+Well,
+
+00:48:34.750 --> 00:48:38.500
+let's emphasize that one more time.
+
+00:48:40.970 --> 00:48:44.390
+Suppose x is a vector in R2,
+
+00:48:44.390 --> 00:48:48.870
+and S is a symmetric matrix.
+
+00:48:48.870 --> 00:48:52.310
+So S is equal to Q lambda Q transpose.
+
+00:48:52.310 --> 00:48:57.810
+It being a symmetric matrix tells you it's
+
+00:48:57.810 --> 00:48:58.650
+diagonalizable.
+
+00:48:58.650 --> 00:49:01.650
+And it being diagonalizable tells you that its eigenvectors
+
+00:49:01.650 --> 00:49:03.810
+span all of Rn,
+
+00:49:03.810 --> 00:49:07.870
+which means any other vector I write down in Rn, here R2,
+
+00:49:07.870 --> 00:49:10.410
+can be made using the eigenvectors.
+
+00:49:10.410 --> 00:49:12.630
+That's true for any diagonalizable matrix, even if
+
+00:49:12.630 --> 00:49:14.090
+it's not symmetric. If your matrix is
+
+00:49:14.090 --> 00:49:15.090
+diagonalizable,
+
+00:49:15.390 --> 00:49:19.140
+then its eigenvectors span all of Rn.
+
+00:49:19.430 --> 00:49:21.450
+Do we agree with that? That's the, like, one sentence
+
+00:49:21.450 --> 00:49:24.730
+consequence of a matrix being diagonalizable.
+
+00:49:24.730 --> 00:49:27.610
+Its eigenvectors span the whole space.
+
+00:49:27.610 --> 00:49:29.130
+What that means is
+
+00:49:29.130 --> 00:49:39.110
+it
+
+00:49:39.110 --> 00:49:43.630
+must be possible to write x as a linear combination of S's
+
+00:49:43.630 --> 00:49:44.630
+eigenvectors.
+
+00:49:45.690 --> 00:49:47.570
+And let's just use the same convention that we did in that
+
+00:49:47.570 --> 00:49:49.550
+other question. Then let's suppose those
+
+00:49:49.550 --> 00:49:53.300
+eigenvectors here are just v1 and v2.
+
+00:49:54.410 --> 00:49:56.730
+Okay, how do I make that linear combination? I don't know.
+
+00:49:56.730 --> 00:50:00.810
+Let's just use some placeholders, c1v1 plus c2v2,
+
+00:50:01.290 --> 00:50:03.090
+okay?
+
+00:50:03.950 --> 00:50:07.610
+How can I write this in as a matrix vector product?
+
+00:50:07.610 --> 00:50:09.750
+We did this already.
+
+00:50:09.750 --> 00:50:13.510
+This is saying x is really something times something.
+
+00:50:13.510 --> 00:50:18.010
+What's the matrix and what's the vector?
+
+00:50:20.570 --> 00:50:24.430
+Q times matrix with C1 and C2.
+
+00:50:24.430 --> 00:50:24.950
+Good.
+
+00:50:24.950 --> 00:50:26.730
+Just Q times C1, C2.
+
+00:50:26.730 --> 00:50:28.870
+This is the same thing we did in that other exam question where
+
+00:50:28.870 --> 00:50:33.930
+we took 3V1 minus 4V2 plus V3 and wrote that as Q times 3,
+
+00:50:33.930 --> 00:50:36.180
+negative 4, 1.
+
+00:50:36.410 --> 00:50:37.810
+Do we agree with that?
+
+00:50:37.810 --> 00:50:39.390
+Because S is symmetric,
+
+00:50:39.390 --> 00:50:41.630
+its eigenvectors span all of Rn,
+
+00:50:41.630 --> 00:50:45.190
+all of R2 here, which means any random vector x can be made
+
+00:50:45.190 --> 00:50:48.650
+using a linear combination of the eigenvectors, which means
+
+00:50:48.650 --> 00:50:52.670
+every vector x can be written as q times something.
+
+00:50:52.670 --> 00:50:57.920
+But then what is q transpose x?
+
+00:50:58.890 --> 00:51:04.310
+Well, that's just q transpose times q times c1, c2.
+
+00:51:05.910 --> 00:51:08.450
+But that's just c1, c2.
+
+00:51:08.450 --> 00:51:12.150
+So Q transpose X is telling me how to make X using the
+
+00:51:12.150 --> 00:51:13.150
+eigenvectors.
+
+00:51:27.110 --> 00:51:30.110
+So here are the three stages of this process.
+
+00:51:30.110 --> 00:51:34.590
+Q transpose X takes X, which is some vector in Rn, and tells us
+
+00:51:34.590 --> 00:51:40.290
+how to write x as
+
+00:51:40.290 --> 00:51:41.790
+linear combination
+
+00:51:41.990 --> 00:51:45.740
+of the eigenvectors of the matrix,
+
+00:51:47.370 --> 00:51:48.950
+then it says,
+
+00:51:48.950 --> 00:51:49.850
+well,
+
+00:51:49.850 --> 00:51:52.150
+from the perspective of an eigenvector,
+
+00:51:52.150 --> 00:51:55.170
+all this matrix does is it stretches them.
+
+00:51:55.170 --> 00:51:57.730
+If I'm an eigenvector, all this matrix can do to me is stretch
+
+00:51:57.730 --> 00:51:58.350
+me.
+
+00:51:58.350 --> 00:52:01.070
+If I'm not an eigenvector, then it will do some other thing.
+
+00:52:01.070 --> 00:52:04.510
+But if I'm an eigenvector, all this is going to do a stretch.
+
+00:52:04.510 --> 00:52:07.070
+And what this first step did is say, OK, well, x,
+
+00:52:07.070 --> 00:52:09.210
+you're maybe or maybe not an eigenvector.
+
+00:52:09.210 --> 00:52:11.670
+But let me figure out how to make you using the eigenvectors.
+
+00:52:11.670 --> 00:52:13.570
+That's what Q transpose x did.
+
+00:52:13.570 --> 00:52:15.990
+And then it says, OK, well, I'm going to stretch each one of
+
+00:52:15.990 --> 00:52:19.750
+your eigenvectors separately, because each eigenvector has its
+
+00:52:19.750 --> 00:52:21.250
+own eigenvalue.
+
+00:52:21.690 --> 00:52:23.810
+And then once it does the stretching, which is what you're
+
+00:52:23.810 --> 00:52:25.310
+seeing here,
+
+00:52:25.490 --> 00:52:29.530
+it rotates you back because you aren't an eigenvector.
+
+00:52:29.530 --> 00:52:32.030
+Instead, you're some linear combination of them.
+
+00:52:32.030 --> 00:52:33.130
+So this says,
+
+00:52:33.130 --> 00:52:34.110
+OK, x,
+
+00:52:34.110 --> 00:52:35.930
+whatever you are, I'm going to figure out how to make you using
+
+00:52:35.930 --> 00:52:38.010
+the eigenvectors. I'm going to stretch each
+
+00:52:38.010 --> 00:52:40.130
+eigenvector direction separately, and then I'm going
+
+00:52:40.130 --> 00:52:42.890
+to rotate you back
+
+00:52:42.890 --> 00:52:44.430
+because you're not actually an eigenvector.
+
+00:52:44.430 --> 00:52:47.430
+You're a linear combination.
+
+00:52:47.670 --> 00:52:48.310
+OK,
+
+00:52:48.310 --> 00:52:51.450
+so you can think of the linear transformation
+
+00:52:51.450 --> 00:52:55.130
+performed by a symmetric matrix as being a rotation,
+
+00:52:55.130 --> 00:52:57.970
+a stretch, and then a rotation again,
+
+00:52:57.970 --> 00:53:02.610
+which gives us context for why back at, you know, a month ago
+
+00:53:02.610 --> 00:53:04.750
+when we learned about linear transformations, we saw these,
+
+00:53:04.750 --> 00:53:06.950
+you know,
+
+00:53:07.770 --> 00:53:10.020
+weird arbitrary looking parallelograms,
+
+00:53:10.090 --> 00:53:13.070
+but they result from these three successive transformations.
+
+00:53:13.070 --> 00:53:15.390
+So I think it's kind of interesting.
+
+00:53:15.390 --> 00:53:16.390
+Okay?
+
+00:53:17.030 --> 00:53:19.930
+What questions do we have with this idea?
+
+00:53:19.930 --> 00:53:21.370
+Upper rotation,
+
+00:53:21.370 --> 00:53:22.370
+stretch,
+
+00:53:22.670 --> 00:53:24.170
+and rotation.
+
+00:53:25.470 --> 00:53:27.730
+Okay, this is gonna come up in the final thing that we do as
+
+00:53:27.730 --> 00:53:28.730
+well.
+
+00:53:29.670 --> 00:53:31.170
+Feel OK?
+
+00:53:31.210 --> 00:53:33.510
+Again, this is conceptually challenging.
+
+00:53:33.510 --> 00:53:35.450
+I understand it better today than I ever did before.
+
+00:53:35.450 --> 00:53:38.670
+So I'm not expecting you to be a master at this right now.
+
+00:53:38.670 --> 00:53:42.420
+This is sort of abstract.
+
+00:53:43.550 --> 00:53:44.510
+Feel OK?
+
+00:53:44.510 --> 00:53:46.270
+We'll take a short break for attendance, and then we'll start
+
+00:53:46.270 --> 00:53:47.710
+our final idea.
+
+00:53:47.710 --> 00:53:52.210
+Why don't we start at 11.27.
+
+00:54:16.330 --> 00:54:17.330
+Yeah,
+
+00:54:17.370 --> 00:54:19.150
+no, but it was also partially building.
+
+00:54:19.150 --> 00:54:20.150
+Sorry.
+
+00:54:21.570 --> 00:54:23.690
+It only has two. I'll just open some more which
+
+00:54:23.690 --> 00:54:24.630
+was here.
+
+00:54:24.630 --> 00:54:28.380
+There's a lot of room. Yeah, she has a lot of room.
+
+00:54:28.570 --> 00:54:30.710
+Make sure to re-in the base right because that connects the
+
+00:54:30.710 --> 00:54:31.790
+two buildings.
+
+00:54:31.790 --> 00:54:33.290
+Oh, wait.
+
+00:54:34.290 --> 00:54:34.510
+Yeah,
+
+00:54:34.510 --> 00:54:36.390
+you don't have to re-in the whole thing.
+
+00:54:36.390 --> 00:54:38.670
+We'll re-in the whole thing.
+
+00:54:38.670 --> 00:54:42.390
+And we can re-in something maybe into the box.
+
+00:54:42.390 --> 00:54:43.050
+Okay,
+
+00:54:43.050 --> 00:54:44.050
+next.
+
+00:54:44.290 --> 00:54:47.150
+I'm going to re-in this here. I'm going to re-in this here.
+
+00:54:47.150 --> 00:54:48.830
+So it's true,
+
+00:54:48.830 --> 00:54:50.670
+since that's the definition.
+
+00:54:50.670 --> 00:54:54.420
+And then my house birds.
+
+00:55:00.810 --> 00:55:05.310
+I don't think there is anything.
+
+00:55:13.050 --> 00:55:16.110
+An algebraic velocity is equal to the geometric for every
+
+00:55:16.110 --> 00:55:17.110
+eigenvalue,
+
+00:55:17.330 --> 00:55:20.330
+which n eigenvalues is.
+
+00:55:20.490 --> 00:55:25.370
+So that's what we're supposed to have around here.
+
+00:55:25.750 --> 00:55:27.690
+That'd be one, yeah. Do you imagine all the plus e's,
+
+00:55:27.690 --> 00:55:29.990
+the number of linearly eigenvectors is trolling?
+
+00:55:29.990 --> 00:55:31.330
+Yes. Name for this?
+
+00:55:31.550 --> 00:55:32.850
+Eigenvectors are trolling.
+
+00:55:32.850 --> 00:55:34.390
+OK, I don't even know if that was.
+
+00:55:34.390 --> 00:55:37.290
+But it also means that it's related
+
+00:55:37.290 --> 00:55:39.030
+to the smoke in our building.
+
+00:55:39.030 --> 00:55:42.270
+So in terms of dust and smoke in the building,
+
+00:55:42.270 --> 00:55:44.670
+there's another layer to this.
+
+00:55:44.670 --> 00:55:49.170
+I think value decomposition is A equals V lambda V inverse.
+
+00:55:49.570 --> 00:55:52.750
+But value decomposition only exists for
+
+00:55:52.750 --> 00:55:57.170
+symmetric matrix of diagonal integral.
+
+00:55:58.590 --> 00:56:03.090
+It only has six fire trucks inside of it.
+
+00:56:03.830 --> 00:56:06.530
+So it might be time to get renter's insurance.
+
+00:56:06.530 --> 00:56:09.330
+I already have it.
+
+00:56:09.330 --> 00:56:14.650
+You're supposed to have it. like for yourself
+
+00:56:14.650 --> 00:56:19.900
+but it's like 10 a month or something
+
+00:57:11.810 --> 00:57:12.970
+all right
+
+00:57:12.970 --> 00:57:18.010
+okay
+
+00:57:18.010 --> 00:57:22.630
+so with our final time here
+
+00:57:22.630 --> 00:57:28.150
+I want to introduce at least our
+
+00:57:28.150 --> 00:57:32.250
+last big topic which is the singular value decomposition
+
+00:57:32.250 --> 00:57:36.190
+which starts
+
+00:57:36.850 --> 00:57:40.710
+chapter 10 of the course no this is what we're gonna focus on for
+
+00:57:40.710 --> 00:57:43.230
+the for the rest of this semester.
+
+00:57:43.230 --> 00:57:46.750
+So everything we've done since midterm two with eigenvalues and
+
+00:57:46.750 --> 00:57:49.650
+eigenvectors and adjacency matrices and Markov chains and
+
+00:57:49.650 --> 00:57:52.490
+now the spectral theorem and diagonalization, that was all
+
+00:57:52.490 --> 00:57:54.810
+only for square matrices.
+
+00:57:54.810 --> 00:57:58.890
+But if you think back to the types of applied problems we
+
+00:57:58.890 --> 00:58:02.410
+worked on before studying eigenvalues and eigenvectors,
+
+00:58:02.570 --> 00:58:05.010
+things like linear regression,
+
+00:58:05.010 --> 00:58:08.370
+we were usually dealing with an n by d matrix X,
+
+00:58:08.370 --> 00:58:11.270
+who wasn't generally square,
+
+00:58:11.270 --> 00:58:16.130
+one in which perhaps you have more rows than columns.
+
+00:58:17.830 --> 00:58:21.370
+Or maybe in other contexts, you have a matrix that has more
+
+00:58:21.370 --> 00:58:23.230
+columns than rows.
+
+00:58:23.230 --> 00:58:27.050
+And nothing we've done so far with eigenvalues and
+
+00:58:27.050 --> 00:58:32.750
+eigenvectors allows us to use these rectangular matrices.
+
+00:58:34.950 --> 00:58:37.330
+So what we're going to develop, the singular value decomposition
+
+00:58:37.330 --> 00:58:41.270
+will allow us to extend what we've seen so far to a matrix of
+
+00:58:41.270 --> 00:58:42.050
+any shape,
+
+00:58:42.050 --> 00:58:43.810
+square or not.
+
+00:58:43.810 --> 00:58:44.410
+OK,
+
+00:58:44.410 --> 00:58:46.030
+here's the general idea.
+
+00:58:46.030 --> 00:58:49.230
+When we first introduced eigenvalues and eigenvectors.
+
+00:59:11.870 --> 00:59:15.570
+So we started with a square matrix A.
+
+00:59:15.570 --> 00:59:19.450
+And we said an eigenvector is a vector who,
+
+00:59:19.450 --> 00:59:23.950
+after multiplying it by A, what happens to it?
+
+00:59:24.550 --> 00:59:26.010
+What happens to it? Yeah?
+
+00:59:26.010 --> 00:59:28.170
+It becomes like a scalar multiple.
+
+00:59:28.170 --> 00:59:32.170
+A scalar multiple of that V.
+
+00:59:32.170 --> 00:59:35.430
+So an eigenvector is a special vector for A, where multiplying
+
+00:59:35.430 --> 00:59:39.310
+it by A is the same as multiplying it by a scalar.
+
+00:59:39.310 --> 00:59:42.410
+What were the shapes involved here?
+
+00:59:42.410 --> 00:59:48.230
+If A was n by n and v was n
+
+00:59:48.230 --> 00:59:49.810
+by 1,
+
+00:59:50.670 --> 00:59:54.010
+the output here also had to be n by 1.
+
+00:59:54.010 --> 00:59:56.390
+And because A was a square matrix,
+
+00:59:56.390 --> 01:00:00.140
+the input matrix and output matrix had the same shape.
+
+01:00:00.950 --> 01:00:02.530
+By the way, there was a point that I meant to make when I
+
+01:00:02.530 --> 01:00:04.730
+first introduced eigen stuff, but I think I forgot to.
+
+01:00:04.730 --> 01:00:09.230
+Does anyone here speak or know any German?
+
+01:00:09.610 --> 01:00:10.510
+No?
+
+01:00:10.510 --> 01:00:11.010
+OK.
+
+01:00:11.010 --> 01:00:13.450
+Well, I was going to ask, what does eigen mean?
+
+01:00:13.450 --> 01:00:17.950
+And eigen means yourself, or of yourself.
+
+01:00:18.770 --> 01:00:24.020
+So why do you think it's called eigenvector?
+
+01:00:24.090 --> 01:00:25.090
+Yeah?
+
+01:00:25.670 --> 01:00:28.030
+Because it retains its direction.
+
+01:00:28.030 --> 01:00:29.810
+Yeah, exactly. It still stays in its own
+
+01:00:29.810 --> 01:00:30.810
+direction.
+
+01:00:31.930 --> 01:00:33.670
+I didn't make up the name. I'm just telling you why it's
+
+01:00:33.670 --> 01:00:34.990
+called. All right.
+
+01:00:36.630 --> 01:00:42.290
+Now the issue with a non-square
+
+01:00:42.290 --> 01:00:43.330
+matrix
+
+01:00:47.550 --> 01:00:50.630
+is that when you multiply it by a vector,
+
+01:00:50.630 --> 01:00:53.430
+the thing you get back is a new vector, but of a different shape
+
+01:00:53.430 --> 01:00:55.750
+than the vector you started.
+
+01:00:55.750 --> 01:00:57.650
+You see what I mean by that?
+
+01:00:57.650 --> 01:01:02.190
+Let's suppose we take our n by d matrix x
+
+01:01:02.190 --> 01:01:07.010
+and multiply it by vector v.
+
+01:01:10.510 --> 01:01:16.130
+What must the shape of v be once again?
+
+01:01:16.130 --> 01:01:17.010
+v by one,
+
+01:01:17.010 --> 01:01:18.010
+good.
+
+01:01:20.770 --> 01:01:24.210
+The way we're going to extend the fact that v stays in the
+
+01:01:24.210 --> 01:01:27.130
+same, and it stays on the same line when it gets multiplied by
+
+01:01:27.130 --> 01:01:28.130
+a,
+
+01:01:28.770 --> 01:01:32.890
+is we're going to say, OK, if you multiply x by v,
+
+01:01:32.890 --> 01:01:35.850
+you're not going to get back a scalar multiple of v.
+
+01:01:35.850 --> 01:01:39.600
+The shapes don't allow that, because xv has what shape?
+
+01:01:43.270 --> 01:01:45.290
+What shape is xv?
+
+01:01:45.290 --> 01:01:45.930
+Yeah. n by 1.
+
+01:01:45.930 --> 01:01:46.770
+n by 1.
+
+01:01:46.770 --> 01:01:48.890
+So the result can't be a scalar multiple of v,
+
+01:01:48.890 --> 01:01:50.390
+because v is d by 1.
+
+01:01:50.390 --> 01:01:51.310
+Instead,
+
+01:01:51.310 --> 01:01:53.910
+it's going to be a scalar multiple,
+
+01:01:53.910 --> 01:01:55.110
+not a v,
+
+01:01:55.110 --> 01:01:56.530
+but a v's friend,
+
+01:01:56.530 --> 01:01:57.530
+u.
+
+01:02:04.610 --> 01:02:09.210
+And that scalar is called a singular value.
+
+01:02:13.710 --> 01:02:16.830
+So the way to think about what's happening here is we're
+
+01:02:16.830 --> 01:02:19.790
+multiplying our not necessarily square.
+
+01:02:19.790 --> 01:02:22.090
+It could be square, but in general,
+
+01:02:22.090 --> 01:02:26.590
+not square matrix x by a singular vector v.
+
+01:02:27.190 --> 01:02:31.350
+And what comes back is a scalar multiple of the singular
+
+01:02:31.350 --> 01:02:32.850
+vector's friend.
+
+01:02:36.010 --> 01:02:39.690
+So these singular vectors, they come in pairs.
+
+01:02:39.690 --> 01:02:43.050
+v has a corresponding friend u.
+
+01:02:43.050 --> 01:02:45.550
+Let me write this out one more time.
+
+01:02:45.550 --> 01:02:50.250
+the general equation here is that x times v i
+
+01:02:50.250 --> 01:02:55.410
+is equal to sigma i u i
+
+01:02:55.410 --> 01:03:00.590
+so a matrix may have in general many lots of pairs of these
+
+01:03:00.590 --> 01:03:05.030
+friends it doesn't have to have just one singular one v and one
+
+01:03:05.030 --> 01:03:08.770
+u now what are the names for these things,
+
+01:03:08.770 --> 01:03:13.530
+the v's are called the right singular vectors.
+
+01:03:18.610 --> 01:03:22.290
+The u's are called the left singular
+
+01:03:22.290 --> 01:03:25.730
+vectors.
+
+01:03:26.830 --> 01:03:32.070
+And the sigmas are called the singular value.
+
+01:03:33.850 --> 01:03:35.570
+So you should think of,
+
+01:03:35.570 --> 01:03:38.490
+actually, It's like a friend group of three.
+
+01:03:38.490 --> 01:03:40.110
+They got the scalar.
+
+01:03:40.110 --> 01:03:42.230
+They got the u.
+
+01:03:42.230 --> 01:03:43.770
+They got the v.
+
+01:03:43.770 --> 01:03:49.020
+Think of this like a triplet of friends.
+
+01:03:49.730 --> 01:03:54.980
+Multiplying x by v is the same as scaling u.
+
+01:03:57.930 --> 01:04:01.530
+This is the essence of the singular value decomposition.
+
+01:04:01.530 --> 01:04:02.530
+Now,
+
+01:04:02.570 --> 01:04:03.570
+remember,
+
+01:04:03.710 --> 01:04:09.670
+when we started with A
+
+01:04:09.670 --> 01:04:14.170
+v is equal to lambda v,
+
+01:04:15.590 --> 01:04:19.850
+we then built up to a way of writing this in matrix form.
+
+01:04:19.850 --> 01:04:21.930
+And that was the eigenvalue decomposition.
+
+01:04:21.930 --> 01:04:27.930
+That gave us A equals v lambda v inverse, OK?
+
+01:04:31.410 --> 01:04:33.660
+In matrix form.
+
+01:04:35.770 --> 01:04:40.270
+The thing is, not every matrix could be written in that way,
+
+01:04:40.830 --> 01:04:43.010
+because it depended on if it had
+
+01:04:43.010 --> 01:04:45.260
+n linearly independent eigenvectors or not.
+
+01:04:45.790 --> 01:04:47.550
+It turns out, for reasons we're about to see,
+
+01:04:47.550 --> 01:04:49.790
+or we'll see probably on Tuesday, it,
+
+01:04:49.790 --> 01:04:55.750
+this singular value relationship can
+
+01:04:55.750 --> 01:04:59.390
+always be expressed in matrix form.
+
+01:04:59.390 --> 01:05:04.640
+And here's the way you write it.
+
+01:05:07.770 --> 01:05:10.570
+So once again, for one triplet,
+
+01:05:10.570 --> 01:05:12.070
+singular value,
+
+01:05:12.210 --> 01:05:13.510
+left singular vector,
+
+01:05:13.510 --> 01:05:14.970
+right singular vector,
+
+01:05:14.970 --> 01:05:20.050
+what we write is xvi equals sigma i ui
+
+01:05:20.050 --> 01:05:23.050
+for a whole matrix.
+
+01:05:23.790 --> 01:05:28.290
+Maybe I'll say in matrix form.
+
+01:05:30.630 --> 01:05:35.870
+The decomposition says x is equal to a matrix u,
+
+01:05:38.570 --> 01:05:40.820
+a matrix sigma. This is not a sum.
+
+01:05:41.070 --> 01:05:45.210
+The matrix whose name is sigma. And I didn't make it.
+
+01:05:45.210 --> 01:05:48.410
+I'm just telling you what it's called.
+
+01:05:48.410 --> 01:05:50.660
+Times the transpose.
+
+01:05:51.590 --> 01:05:55.340
+That is the singular value decomposition.
+
+01:06:07.930 --> 01:06:09.870
+OK, what are the shapes on these things?
+
+01:06:09.870 --> 01:06:12.250
+There's a lot going on here.
+
+01:06:12.250 --> 01:06:17.500
+x, in general, is n by d.
+
+01:06:18.110 --> 01:06:19.110
+U,
+
+01:06:20.150 --> 01:06:21.150
+actually,
+
+01:06:21.510 --> 01:06:23.910
+kind of gave it away.
+
+01:06:23.910 --> 01:06:27.090
+What do you think the shape of U is,
+
+01:06:27.090 --> 01:06:29.210
+given the
+
+01:06:30.690 --> 01:06:33.830
+single equation at the very top here?
+
+01:06:33.830 --> 01:06:35.690
+Just pattern matching.
+
+01:06:35.690 --> 01:06:38.210
+What do you think the shape of U is?
+
+01:06:38.210 --> 01:06:43.460
+At least how many rows does U have? n, y.
+
+01:06:46.210 --> 01:06:47.110
+Well,
+
+01:06:47.110 --> 01:06:52.360
+I guess that's true, but I more meant from here.
+
+01:06:54.570 --> 01:06:58.250
+It's likely, based on how I've chosen these names,
+
+01:06:58.250 --> 01:07:03.500
+that the matrix big U has the vectors u in its columns.
+
+01:07:03.770 --> 01:07:06.750
+And the vectors u are in Rn.
+
+01:07:06.750 --> 01:07:07.970
+So probably,
+
+01:07:07.970 --> 01:07:10.830
+this matrix has n rows. And then also, of course, by the
+
+01:07:10.830 --> 01:07:11.930
+shape of x,
+
+01:07:11.930 --> 01:07:14.180
+there's no choice. It had to have n rows.
+
+01:07:15.830 --> 01:07:21.050
+So U is an n by n matrix,
+
+01:07:21.050 --> 01:07:23.300
+and it stores
+
+01:07:26.730 --> 01:07:30.010
+these left singular vectors.
+
+01:07:31.490 --> 01:07:35.240
+and U is actually orthogonal,
+
+01:07:36.190 --> 01:07:42.030
+meaning U transpose U is U U
+
+01:07:42.030 --> 01:07:44.730
+transpose is the identity,
+
+01:07:44.730 --> 01:07:47.750
+the n by n identity matrix.
+
+01:07:47.750 --> 01:07:48.690
+Okay,
+
+01:07:48.690 --> 01:07:52.440
+following the pattern, what do you think V is?
+
+01:07:54.090 --> 01:07:56.340
+It's also orthogonal.
+
+01:07:58.030 --> 01:08:00.630
+So note that what we have here is V V transpose, not V, but V
+
+01:08:00.630 --> 01:08:01.530
+is orthogonal,
+
+01:08:01.530 --> 01:08:04.250
+which means V transpose is also orthogonal.
+
+01:08:04.250 --> 01:08:08.110
+V transpose V is VV transpose is also the identity, but it's not
+
+01:08:08.110 --> 01:08:11.090
+the n by n identity. It's the what?
+
+01:08:11.090 --> 01:08:14.090
+D by D identity.
+
+01:08:21.190 --> 01:08:26.440
+And if you had to guess here,
+
+01:08:27.570 --> 01:08:32.820
+What goes in the columns of v?
+
+01:08:35.570 --> 01:08:38.030
+That's the right of singular vectors,
+
+01:08:38.030 --> 01:08:42.530
+the things that I call v.
+
+01:08:48.890 --> 01:08:51.890
+Something that's a little confusing and we will explain
+
+01:08:52.650 --> 01:08:56.710
+is is the number of u vectors is not necessarily the same as the
+
+01:08:56.710 --> 01:08:58.370
+number of v vectors.
+
+01:08:58.370 --> 01:08:59.810
+There's a mismatch.
+
+01:08:59.810 --> 01:09:03.510
+And it turns out the number of relevant pairs of u's and v's is
+
+01:09:03.510 --> 01:09:05.570
+equal to the rank of the matrix x.
+
+01:09:05.570 --> 01:09:07.410
+So these ideas all come together.
+
+01:09:07.410 --> 01:09:09.660
+We're getting there.
+
+01:09:10.010 --> 01:09:13.610
+And then what do you think the shape of the sigma matrix is?
+
+01:09:13.610 --> 01:09:15.570
+There's only one choice here.
+
+01:09:15.570 --> 01:09:21.570
+It has to be n by d, same
+
+01:09:21.570 --> 01:09:23.820
+shape as x.
+
+01:09:23.950 --> 01:09:25.610
+And what we put here
+
+01:09:25.610 --> 01:09:31.190
+on
+
+01:09:31.190 --> 01:09:34.190
+its kind of diagonal
+
+01:09:34.410 --> 01:09:37.250
+is we put the singular values. The thing is, this is not a
+
+01:09:37.250 --> 01:09:39.890
+square matrix. So it's not exactly diagonal,
+
+01:09:39.890 --> 01:09:42.810
+but you can still consider all of the entries in which the row
+
+01:09:42.810 --> 01:09:44.310
+number and column number are equal.
+
+01:09:44.310 --> 01:09:45.630
+Position 1-1,
+
+01:09:45.630 --> 01:09:47.630
+position 2-2, position 3-3,
+
+01:09:47.630 --> 01:09:52.130
+and we put the singular values there.
+
+01:09:54.010 --> 01:09:54.730
+Turns out,
+
+01:09:54.730 --> 01:09:57.150
+as we will see,
+
+01:09:57.150 --> 01:10:02.710
+the number of non-zero singular values is equal to the rank of
+
+01:10:02.710 --> 01:10:04.210
+the matrix.
+
+01:10:18.230 --> 01:10:19.230
+OK,
+
+01:10:20.710 --> 01:10:21.970
+so now you might wonder,
+
+01:10:21.970 --> 01:10:23.830
+all right, this is all fine,
+
+01:10:23.830 --> 01:10:29.650
+but how is anyone supposed to find relationships of vectors v,
+
+01:10:29.770 --> 01:10:32.810
+vectors u, and singular values sigma
+
+01:10:32.810 --> 01:10:35.060
+that match this?
+
+01:10:35.950 --> 01:10:38.530
+Turns out we've actually done all of the work we need to do to
+
+01:10:38.530 --> 01:10:40.030
+find these.
+
+01:10:41.470 --> 01:10:42.810
+You might say, how? Now,
+
+01:10:42.810 --> 01:10:43.810
+well,
+
+01:10:44.030 --> 01:10:48.050
+we know x in general is not a square matrix,
+
+01:10:48.050 --> 01:10:50.300
+but it's SVD,
+
+01:10:50.670 --> 01:10:52.850
+that is what singular value decomposition
+
+01:10:52.850 --> 01:10:54.090
+stands for,
+
+01:10:54.090 --> 01:10:56.630
+is x equals u sigma v transpose.
+
+01:10:56.630 --> 01:10:58.010
+x is not square,
+
+01:10:58.010 --> 01:11:02.510
+but it has friends who are square.
+
+01:11:12.250 --> 01:11:18.210
+Can you tell me two matrices that I can make using x that are
+
+01:11:18.210 --> 01:11:19.610
+for sure square?
+
+01:11:19.610 --> 01:11:22.350
+And we've seen them several times.
+
+01:11:22.350 --> 01:11:24.090
+Tell me one of them.
+
+01:11:24.090 --> 01:11:24.490
+Yeah?
+
+01:11:24.490 --> 01:11:26.070
+x x transpose.
+
+01:11:26.070 --> 01:11:28.320
+x x transpose.
+
+01:11:28.510 --> 01:11:30.760
+What's another one?
+
+01:11:31.990 --> 01:11:32.350
+Yeah?
+
+01:11:32.350 --> 01:11:33.630
+x transpose x.
+
+01:11:33.630 --> 01:11:35.070
+x transpose x.
+
+01:11:35.070 --> 01:11:36.070
+R.
+
+01:11:37.310 --> 01:11:39.890
+In addition to those being square,
+
+01:11:39.890 --> 01:11:42.230
+what are they also?
+
+01:11:42.230 --> 01:11:46.390
+It's related to other things we talked about today.
+
+01:11:46.390 --> 01:11:47.850
+They're square,
+
+01:11:47.850 --> 01:11:50.850
+and they're also symmetric.
+
+01:11:52.530 --> 01:11:54.930
+Why? Well, remember, you can think of x transpose x as
+
+01:11:54.930 --> 01:11:55.930
+including
+
+01:11:55.930 --> 01:11:58.070
+the dot products of all pairs of columns.
+
+01:11:58.070 --> 01:12:01.350
+And the dot product of column 2 and column 7 is the same as the
+
+01:12:01.350 --> 01:12:03.630
+dot product of column 7 and column 2.
+
+01:12:03.630 --> 01:12:05.630
+So that matrix is symmetric.
+
+01:12:05.630 --> 01:12:07.850
+x x transpose has the dot products of the pairs of the
+
+01:12:07.850 --> 01:12:08.850
+rows.
+
+01:12:09.690 --> 01:12:12.510
+Because the dot product operation is commutative,
+
+01:12:12.510 --> 01:12:14.630
+that matrix is also symmetric.
+
+01:12:14.630 --> 01:12:16.670
+And if you want to see it another way,
+
+01:12:16.670 --> 01:12:19.490
+apply the transpose operation to xx transpose,
+
+01:12:19.490 --> 01:12:22.630
+and you get x transpose transpose times x transpose,
+
+01:12:22.630 --> 01:12:27.130
+which is the same as xx transpose,
+
+01:12:29.270 --> 01:12:31.520
+also both symmetric.
+
+01:12:35.250 --> 01:12:39.090
+What that means is that they both
+
+01:12:39.090 --> 01:12:42.490
+are diagonalizable,
+
+01:12:43.350 --> 01:12:49.190
+and we can find orthogonal matrices made up of eigenvectors
+
+01:12:49.190 --> 01:12:51.350
+of both ones.
+
+01:12:51.350 --> 01:12:54.050
+This seems convenient because on the last page I told you the
+
+01:12:54.050 --> 01:12:56.750
+matrix U and the matrix V needs to be orthogonal.
+
+01:12:56.750 --> 01:13:00.130
+So maybe we can learn about them from XX transpose and X
+
+01:13:00.130 --> 01:13:01.630
+transpose X.
+
+01:13:01.670 --> 01:13:04.670
+Let's check it out.
+
+01:13:06.070 --> 01:13:09.730
+Can you tell me what XX transpose is in terms of the
+
+01:13:09.730 --> 01:13:11.730
+singular value decomposition of X?
+
+01:13:11.730 --> 01:13:14.730
+How does this simplify?
+
+01:13:16.730 --> 01:13:21.980
+XX transpose in terms of the SVD of X.
+
+01:13:23.990 --> 01:13:27.110
+The kind of thing I'm getting at here is I can write this as U
+
+01:13:27.110 --> 01:13:32.290
+sigma v transpose times u sigma v transpose transpose.
+
+01:13:34.510 --> 01:13:36.370
+OK, what happens there?
+
+01:13:36.370 --> 01:13:42.210
+Well, you get u sigma v transpose times, what does the
+
+01:13:42.210 --> 01:13:44.460
+second factor become?
+
+01:13:52.830 --> 01:13:55.790
+What does the second factor become?
+
+01:13:55.790 --> 01:13:56.790
+Yeah.
+
+01:13:57.110 --> 01:13:59.870
+I mean, I kind of did the thing where you sort of split it up
+
+01:13:59.870 --> 01:14:04.210
+into U transpose and then sigma, V transpose, transpose,
+
+01:14:04.210 --> 01:14:06.470
+and then you just end up flipping the whole thing and
+
+01:14:06.470 --> 01:14:07.750
+transposing everything. Good.
+
+01:14:07.750 --> 01:14:10.410
+So you're going to get V transpose transpose, which is
+
+01:14:10.410 --> 01:14:11.910
+just V,
+
+01:14:12.270 --> 01:14:15.410
+then sigma transpose U transpose.
+
+01:14:18.370 --> 01:14:21.290
+But, what happens to V transpose V?
+
+01:14:21.290 --> 01:14:24.710
+That's just the identity, so it goes away, and I'm left with u
+
+01:14:24.710 --> 01:14:28.970
+sigma sigma transpose u transpose.
+
+01:14:33.790 --> 01:14:37.190
+Orthogonal matrix transpose of that same orthogonal matrix.
+
+01:14:38.070 --> 01:14:40.830
+Now, it's not immediately obvious here,
+
+01:14:40.830 --> 01:14:45.790
+but sigma sigma transpose, it is a square diagonal matrix.
+
+01:14:46.470 --> 01:14:49.310
+It's square using the logic we've just seen.
+
+01:14:49.310 --> 01:14:53.530
+x x transpose is square no matter what the shape of x is so
+
+01:14:53.530 --> 01:14:57.350
+sigma sigma transpose is square No matter what the shape of
+
+01:14:57.350 --> 01:15:02.600
+Sigma is though Sigma and X have the same shape
+
+01:15:03.550 --> 01:15:08.050
+Okay, why is it diagonal let's just make up a small example
+
+01:15:08.170 --> 01:15:13.950
+Let's pretend Sigma is 9 to 0
+
+01:15:15.690 --> 01:15:19.350
+And it looks something like this
+
+01:15:19.350 --> 01:15:22.710
+So this is a 4 by 3 matrix.
+
+01:15:22.710 --> 01:15:26.460
+What is sigma sigma transpose?
+
+01:15:28.210 --> 01:15:30.610
+Well, you can think of this as the dot products of all pairs of
+
+01:15:30.610 --> 01:15:32.860
+rows of sigma.
+
+01:15:34.050 --> 01:15:35.130
+And what do you get?
+
+01:15:35.130 --> 01:15:39.630
+What should the shape of this thing be?
+
+01:15:47.790 --> 01:15:50.390
+What's the shape of sigma sigma transpose?
+
+01:15:50.390 --> 01:15:52.130
+4 by 4. 4 by 4.
+
+01:15:52.130 --> 01:15:55.130
+What are its components?
+
+01:16:05.170 --> 01:16:07.070
+Give you a hint. There's only two non-zero values
+
+01:16:07.070 --> 01:16:08.310
+in here.
+
+01:16:08.310 --> 01:16:10.450
+Most of them are zero.
+
+01:16:10.450 --> 01:16:13.510
+Let me start by filling this out with 16 zeros.
+
+01:16:13.510 --> 01:16:18.010
+And we'll figure out what's not zero.
+
+01:16:18.970 --> 01:16:21.330
+There are only two numbers in here that are not zero.
+
+01:16:21.330 --> 01:16:23.270
+And what are they?
+
+01:16:23.270 --> 01:16:24.090
+Yeah?
+
+01:16:24.090 --> 01:16:25.650
+The 81 and 4.
+
+01:16:25.650 --> 01:16:27.470
+It's these two numbers,
+
+01:16:27.470 --> 01:16:29.810
+81 and 4.
+
+01:16:34.350 --> 01:16:36.670
+Now, what is sigma transpose sigma?
+
+01:16:36.670 --> 01:16:38.550
+We're going to use that in a second.
+
+01:16:38.550 --> 01:16:41.790
+What's its shape going to be? It's going to be 3 by 3.
+
+01:16:41.790 --> 01:16:44.630
+You can think of this as the dot products of all pairs of columns
+
+01:16:44.630 --> 01:16:46.130
+of sigma.
+
+01:16:46.510 --> 01:16:50.550
+Sigma has three columns, so I should have a 3 by 3 grid here.
+
+01:16:50.550 --> 01:16:52.950
+Column 1 dot column 1 is 81.
+
+01:16:52.950 --> 01:16:54.310
+Column 1 dot 2 is 0.
+
+01:16:54.310 --> 01:16:55.710
+1 dot 3 is 0.
+
+01:16:55.710 --> 01:16:57.190
+2 dot 1 is 0.
+
+01:16:57.190 --> 01:16:59.770
+2 dot 2 is 4. and then 2.3
+
+01:16:59.770 --> 01:17:00.890
+is 0.
+
+01:17:00.890 --> 01:17:03.650
+So what do I get?
+
+01:17:03.650 --> 01:17:07.310
+I get a diagonal matrix with 81 and 4
+
+01:17:07.310 --> 01:17:11.810
+as the non-zero entries in the diagonals.
+
+01:17:12.610 --> 01:17:15.010
+The third diagonal entry is 0.
+
+01:17:15.010 --> 01:17:17.190
+And this is also a diagonal matrix.
+
+01:17:17.190 --> 01:17:19.450
+It just has a different shape.
+
+01:17:19.450 --> 01:17:21.450
+The padding of the zeros is different.
+
+01:17:21.450 --> 01:17:25.950
+But the non-zero values are the same.
+
+01:17:26.030 --> 01:17:30.490
+So my point here is that this is diagonal
+
+01:17:30.490 --> 01:17:36.330
+and if I apply this same
+
+01:17:36.330 --> 01:17:40.080
+idea to x transpose x,
+
+01:17:40.130 --> 01:17:45.550
+well you got u sigma v transpose transpose u sigma v
+
+01:17:45.550 --> 01:17:51.170
+transpose. That becomes v sigma transpose u
+
+01:17:51.170 --> 01:17:54.920
+transpose u sigma v transpose.
+
+01:17:55.370 --> 01:17:59.010
+And now a different piece falls out.
+
+01:17:59.010 --> 01:18:02.150
+Before v transpose v left the picture,
+
+01:18:02.150 --> 01:18:04.390
+now u transpose u is leaving the picture.
+
+01:18:04.390 --> 01:18:08.590
+And now we're left with v sigma transpose sigma
+
+01:18:08.590 --> 01:18:12.210
+v transpose.
+
+01:18:14.410 --> 01:18:18.870
+So both XX transpose and X transpose X
+
+01:18:18.870 --> 01:18:22.890
+seem like they share this diagonal matrix of eigenvalues.
+
+01:18:24.030 --> 01:18:26.370
+Their non-zero values are the same.
+
+01:18:26.370 --> 01:18:29.670
+It's just that whichever is bigger, the number of rows or
+
+01:18:29.670 --> 01:18:30.830
+number of columns,
+
+01:18:30.830 --> 01:18:33.830
+that corresponding dot product matrix,
+
+01:18:34.330 --> 01:18:37.110
+that is XX transpose as the dot products of the rows.
+
+01:18:37.110 --> 01:18:40.770
+So XX transpose is bigger than X transpose X if you have more
+
+01:18:40.770 --> 01:18:42.870
+rows than columns. That thing will just have more
+
+01:18:42.870 --> 01:18:43.850
+zeroes.
+
+01:18:43.850 --> 01:18:46.550
+But the non-zero entries in these diagonal matrices are the
+
+01:18:46.550 --> 01:18:47.550
+same.
+
+01:18:59.370 --> 01:19:02.010
+Setting aside the diagonal matrix part, what's the bigger
+
+01:19:02.010 --> 01:19:03.410
+picture takeaway?
+
+01:19:03.410 --> 01:19:06.090
+On the page, this is telling us
+
+01:19:06.090 --> 01:19:09.840
+where the right and left singular vectors come from.
+
+01:19:10.230 --> 01:19:13.980
+What is it telling us?
+
+01:19:14.490 --> 01:19:17.270
+What we've done here is we've just applied the spectral
+
+01:19:17.270 --> 01:19:22.430
+theorem to x, x transpose and x transpose x.
+
+01:19:22.430 --> 01:19:26.930
+So what is this telling us?
+
+01:19:27.850 --> 01:19:32.170
+What is this telling me about the columns of u
+
+01:19:32.170 --> 01:19:35.210
+in x equals u sigma v transpose?
+
+01:19:35.210 --> 01:19:40.460
+Where do the columns of u come from?
+
+01:19:42.430 --> 01:19:46.180
+Where does u appear here?
+
+01:19:48.610 --> 01:19:50.750
+Yeah. The eigenvectors of xx
+
+01:19:50.750 --> 01:19:51.750
+transpose.
+
+01:19:53.290 --> 01:19:55.870
+The u's in the singular value decomposition are the
+
+01:19:55.870 --> 01:19:58.330
+eigenvectors of xx transpose.
+
+01:19:58.330 --> 01:20:03.580
+See, I have the u right here.
+
+01:20:11.450 --> 01:20:14.730
+And what are the v's?
+
+01:20:14.730 --> 01:20:20.310
+They're eigenvectors of x, t, x.
+
+01:20:26.190 --> 01:20:29.940
+So in this singular value decomposition,
+
+01:20:29.990 --> 01:20:33.610
+the columns of u are eigenvectors of x, x, t.
+
+01:20:33.610 --> 01:20:35.210
+And the columns of v,
+
+01:20:35.210 --> 01:20:38.050
+even though this is v transpose, of the columns of v are
+
+01:20:38.050 --> 01:20:41.800
+eigenvectors of x t x.
+
+01:20:56.810 --> 01:21:02.670
+Now, this decomposition here is showing us
+
+01:21:02.670 --> 01:21:07.630
+that xtx and xxt actually have the same non-zero eigenvalues.
+
+01:21:10.770 --> 01:21:15.630
+And it's their square roots that become the singular values of x.
+
+01:21:16.310 --> 01:21:17.990
+Why square roots?
+
+01:21:17.990 --> 01:21:18.990
+Well,
+
+01:21:20.030 --> 01:21:24.910
+if 81 and 4 were the eigenvalues of xxt,
+
+01:21:24.910 --> 01:21:27.810
+then the numbers I started with in sigma were 9 and 2.
+
+01:21:27.810 --> 01:21:32.590
+So I'm squaring to get the eigenvalues of xtx and xxt,
+
+01:21:33.090 --> 01:21:36.530
+so I square root to get the singular values.
+
+01:21:36.530 --> 01:21:42.310
+So the singular value i of x is equal
+
+01:21:42.310 --> 01:21:47.910
+to the square root of lambda i of xxt or
+
+01:21:47.910 --> 01:21:51.660
+xtx, which share the same non-zero eigenvalue.
+
+01:21:53.130 --> 01:21:53.830
+OK,
+
+01:21:53.830 --> 01:21:56.350
+that was a lot, but this is an introduction to this idea.
+
+01:21:56.350 --> 01:22:00.290
+we will spend all day on Tuesday talking more about the singular
+
+01:22:00.290 --> 01:22:02.530
+value decomposition and
+
+01:22:02.530 --> 01:22:06.280
+Then wrap up with cool applications of it
