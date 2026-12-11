@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "builtAt": "2026-12-11T02:03:03.296889+00:00",
+    "builtAt": "2026-12-11T02:53:17.563107+00:00",
     "releaseMetadata": "first addition in committed public repository history",
     "commits": {
       "notes": "a56337938c83d6e7bcc1eb07c147550335680263",
-      "website": "5aceb4f8f37afc84999e4d04f2f553eb04a18bd2",
+      "website": "09b9a1e98d7a72d8598f78e9d6691d265ec67f91",
       "exams": "7d37a9f008a03795c855dc02493961d2b65634f6"
     },
-    "documents": 170,
-    "records": 8485,
+    "documents": 174,
+    "records": 9384,
     "ocrPages": 491,
     "recordings": {
       "published": 26,
-      "available": 22,
+      "available": 26,
       "recordings": [
         {
           "recordingId": "2iFFo0",
@@ -352,8 +352,12 @@
           "releaseAt": "2026-12-01T12:53:11-05:00",
           "schedulePath": "_modules/week-14.md",
           "scheduleSha256": "2e0c5fdd7e0f309f8bf490f4e4595e0807baf85fd9dbe84753b27b12b80e55f8",
-          "status": "missing",
-          "reason": "Caption export not cached"
+          "status": "available",
+          "reason": "",
+          "cues": 1359,
+          "passages": 242,
+          "firstCaptionAt": 27.48,
+          "lastCaptionAt": 4892.82
         },
         {
           "recordingId": "xpDIIt",
@@ -363,8 +367,12 @@
           "releaseAt": "2026-12-03T13:16:30-05:00",
           "schedulePath": "_modules/week-14.md",
           "scheduleSha256": "2e0c5fdd7e0f309f8bf490f4e4595e0807baf85fd9dbe84753b27b12b80e55f8",
-          "status": "missing",
-          "reason": "Caption export not cached"
+          "status": "available",
+          "reason": "",
+          "cues": 1402,
+          "passages": 228,
+          "firstCaptionAt": 20.3,
+          "lastCaptionAt": 4926.28
         },
         {
           "recordingId": "Esm48j",
@@ -374,8 +382,12 @@
           "releaseAt": "2026-12-08T13:01:18-05:00",
           "schedulePath": "_modules/week-15.md",
           "scheduleSha256": "58e1042749f79f445e82446c5cc158dd6187c88177d49d485dca14d9c448d471",
-          "status": "missing",
-          "reason": "Caption export not cached"
+          "status": "available",
+          "reason": "",
+          "cues": 1489,
+          "passages": 223,
+          "firstCaptionAt": 14.62,
+          "lastCaptionAt": 4783.75
         },
         {
           "recordingId": "FTtBMR",
@@ -385,15 +397,19 @@
           "releaseAt": "2026-12-10T16:36:41-05:00",
           "schedulePath": "_modules/week-15.md",
           "scheduleSha256": "58e1042749f79f445e82446c5cc158dd6187c88177d49d485dca14d9c448d471",
-          "status": "missing",
-          "reason": "Caption export not cached"
+          "status": "available",
+          "reason": "",
+          "cues": 1551,
+          "passages": 206,
+          "firstCaptionAt": 2.78,
+          "lastCaptionAt": 4870.24
         }
       ]
     },
     "categories": {
       "Notes": 1393,
       "Lecture PDFs": 418,
-      "Lecture recordings": 5306,
+      "Lecture recordings": 6205,
       "Homeworks": 452,
       "Labs": 287,
       "Past exams": 587,
@@ -2447,6 +2463,54 @@
       "schedulePath": "_modules/week-13.md",
       "scheduleSha256": "e78cbd8004006bf7e4670582e95dd7bfc541103dadfc4a76e8f1199cac54cdfc",
       "releaseAt": "2026-11-24T12:54:21-05:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/pTkxfI",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/downloadcaptionasset/i5bxzrl4yfn5ax843mh/571284/captions/428576",
+      "method": "Instructor WebVTT export trimmed to lecture hours",
+      "importedAt": "2026-12-11T02:33:38.478099+00:00",
+      "sha256": "d2df7ef049eb37040a8800a1f0ea9a14ec04c017e4c24a4cc44cf0b7384a4c5d",
+      "path": "tools/course-search/scripts/caption-cache/pTkxfI.vtt",
+      "schedulePath": "_modules/week-14.md",
+      "scheduleSha256": "2e0c5fdd7e0f309f8bf490f4e4595e0807baf85fd9dbe84753b27b12b80e55f8",
+      "releaseAt": "2026-12-01T12:53:11-05:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/xpDIIt",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/downloadcaptionasset/i5bxzrl4yfn5ax843mh/572605/captions/429978",
+      "method": "Instructor WebVTT export trimmed to lecture hours",
+      "importedAt": "2026-12-11T02:33:38.486294+00:00",
+      "sha256": "e946712bed8fece5e18429d138f243f1f6ded6c469b3861836ea507497051942",
+      "path": "tools/course-search/scripts/caption-cache/xpDIIt.vtt",
+      "schedulePath": "_modules/week-14.md",
+      "scheduleSha256": "2e0c5fdd7e0f309f8bf490f4e4595e0807baf85fd9dbe84753b27b12b80e55f8",
+      "releaseAt": "2026-12-03T13:16:30-05:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/Esm48j",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/downloadcaptionasset/i5bxzrl4yfn5ax843mh/574199/captions/431711",
+      "method": "Instructor WebVTT export trimmed to lecture hours",
+      "importedAt": "2026-12-11T02:33:38.495072+00:00",
+      "sha256": "e662d6a59d7b1b98d2d547ca419e7c0800828e6807f29b37144930eaf0e2ecf3",
+      "path": "tools/course-search/scripts/caption-cache/Esm48j.vtt",
+      "schedulePath": "_modules/week-15.md",
+      "scheduleSha256": "58e1042749f79f445e82446c5cc158dd6187c88177d49d485dca14d9c448d471",
+      "releaseAt": "2026-12-08T13:01:18-05:00"
+    },
+    {
+      "status": "available",
+      "recordingUrl": "https://leccap.engin.umich.edu/leccap/player/r/FTtBMR",
+      "sourceUrl": "https://leccap.engin.umich.edu/leccap/manage/recording/downloadcaptionasset/i5bxzrl4yfn5ax843mh/575507/captions/433093",
+      "method": "Instructor WebVTT export trimmed to lecture hours",
+      "importedAt": "2026-12-11T02:33:38.503946+00:00",
+      "sha256": "264355dd53d2a03a59d3102cbaaca332c5c673e465971c2102b3042d0415dcce",
+      "path": "tools/course-search/scripts/caption-cache/FTtBMR.vtt",
+      "schedulePath": "_modules/week-15.md",
+      "scheduleSha256": "58e1042749f79f445e82446c5cc158dd6187c88177d49d485dca14d9c448d471",
+      "releaseAt": "2026-12-10T16:36:41-05:00"
     },
     {
       "repo": "website",
