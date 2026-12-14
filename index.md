@@ -23,7 +23,7 @@ EECS 245, Fall 2026 at the <b><span style="background-color: #FFCB05; color: #00
 **Lectures**: Tuesdays and Thursdays, 10:30AM-12PM, 1010 DOW • **Labs**: Various [times](calendar) on Wednesday
 
 {: .green }
-See Final Exam logistics [**here**](https://edstem.org/us/courses/101561/discussion/8610910) on Ed.
+The Final Exam is on Wednesday, December 16th from 1:30-3:30PM. See logistics [**here**](https://edstem.org/us/courses/101561/discussion/8610910) on Ed.
 
 <a class="btn" style="background-color: #00274C; color: white;" data-current-week-link href="#{{ site.modules.first.title | slugify }}">Jump to the current week</a>
 
