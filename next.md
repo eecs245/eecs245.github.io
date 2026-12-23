@@ -84,6 +84,7 @@ The course counts for:
     - **Computer Science** majors (CS-Eng and CS-LSA*).
     - **Data Science** majors (DS-Eng and DS-LSA).
     - **Statistics** majors.
+    - **Mechanical Engineering** majors in the **Robotics** concentration.
     - **Artificial Intelligence** minors.
 - The linear algebra prerequisite for:
     - EECS 442, EECS 445, EECS 448, EECS 474, EECS 476, and CSE 576.
