@@ -32,7 +32,7 @@ days:
   events:
   - name: QUIZ
     type: quiz
-    title: Quiz 2 (open Feb 15–19)
+    title: Quiz 2 (open Feb 15-19)
     buttons:
     - label: 📝 Logistics
       url: /quiz-logistics/#quiz-dates-and-scheduling

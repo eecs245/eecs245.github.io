@@ -12,7 +12,7 @@
   };
   const fmt = (d, options) => d.toLocaleDateString('en-US',options);
   const time = h => (Math.floor(h)%12 || 12)+(h%1 ? ':'+String(Math.round(h%1*60)).padStart(2,'0'):'');
-  const times = (a,b) => time(a)+(a<12 && b>=12?' AM':'')+'–'+time(b)+(b<12?' AM':' PM');
+  const times = (a,b) => time(a)+(a<12 && b>=12?' AM':'')+'-'+time(b)+(b<12?' AM':' PM');
   const eastern = () => new Date().toLocaleString('sv-SE',{timeZone:'America/Detroit'});
   let weeks, index=0, filter='all', loading=false;
   if(widget){
@@ -104,7 +104,7 @@
   }
   function render(){
     const w=weeks[index], first=date(w,0), last=date(w,6);
-    byId('range').textContent=fmt(first,{month:'long',day:'numeric'})+'–'+(first.getMonth()===last.getMonth()?last.getDate():fmt(last,{month:'short',day:'numeric'}))+', '+last.getFullYear();
+    byId('range').textContent=fmt(first,{month:'long',day:'numeric'})+'-'+(first.getMonth()===last.getMonth()?last.getDate():fmt(last,{month:'short',day:'numeric'}))+', '+last.getFullYear();
     byId('prev').disabled=index===0;
     byId('next').disabled=index===weeks.length-1;
     const days=byId('days');

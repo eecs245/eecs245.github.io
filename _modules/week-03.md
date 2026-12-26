@@ -33,7 +33,7 @@ days:
   events:
   - name: QUIZ
     type: quiz
-    title: Quiz 1 (open Jan 25–29)
+    title: Quiz 1 (open Jan 25-29)
     buttons:
     - label: 📝 Logistics
       url: /quiz-logistics/#quiz-dates-and-scheduling

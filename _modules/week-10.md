@@ -31,7 +31,7 @@ days:
   events:
   - name: QUIZ
     type: quiz
-    title: Quiz 3 (open Mar 15–19)
+    title: Quiz 3 (open Mar 15-19)
     buttons:
     - label: 📝 Logistics
       url: /quiz-logistics/#quiz-dates-and-scheduling

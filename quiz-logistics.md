@@ -31,11 +31,11 @@ Quizzes, on the other hand, are administered in person, but in the College of En
 
 | Quiz | Open From | Content | Topics |
 | --- | --- | --- | --- |
-| Quiz 1 | Jan 25–29 | Lectures 1–3 | Modeling, empirical risk, the constant model, and simple linear regression. |
-| Quiz 2 | Feb 15–19 | Lectures 4–9 | Correlation, vectors, projections, span, planes, linear independence, and subspaces. |
-| Quiz 3 | Mar 15–19 | Lectures 10–14 | Matrices, rank, column and null spaces, inverses, linear transformations, and the normal equations. Projection matrices begin on Quiz 4. |
-| Quiz 4 | Mar 29–Apr 2 | Lectures 15–18 | Projection matrices, regression, gradients, gradient descent, and convexity. Excludes Hessians and the homework activity on backpropagation. |
-| Quiz 5 | Apr 19–23 | Lectures 19–23 | Eigenvalues, Markov chains and convergence, diagonalization, the spectral theorem, Hessians, positive semidefiniteness, and SVD. Low-rank approximation, the Rayleigh quotient, and PCA are outside the scope of this quiz. |
+| Quiz 1 | Jan 25-29 | Lectures 1-3 | Modeling, empirical risk, the constant model, and simple linear regression. |
+| Quiz 2 | Feb 15-19 | Lectures 4-9 | Correlation, vectors, projections, span, planes, linear independence, and subspaces. |
+| Quiz 3 | Mar 15-19 | Lectures 10-14 | Matrices, rank, column and null spaces, inverses, linear transformations, and the normal equations. Projection matrices begin on Quiz 4. |
+| Quiz 4 | Mar 29-Apr 2 | Lectures 15-18 | Projection matrices, regression, gradients, gradient descent, and convexity. Excludes Hessians and the homework activity on backpropagation. |
+| Quiz 5 | Apr 19-23 | Lectures 19-23 | Eigenvalues, Markov chains and convergence, diagonalization, the spectral theorem, Hessians, positive semidefiniteness, and SVD. Low-rank approximation, the Rayleigh quotient, and PCA are outside the scope of this quiz. |
 
 Each quiz covers material through the Thursday before the quiz opens. We’ll announce reservation opening dates on Ed. You can check available sessions in PrairieTest.
 

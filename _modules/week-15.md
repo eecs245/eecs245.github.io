@@ -29,7 +29,7 @@ days:
   events:
   - name: QUIZ
     type: quiz
-    title: Quiz 5 (open Apr 19–23)
+    title: Quiz 5 (open Apr 19-23)
     buttons:
     - label: 📝 Logistics
       url: /quiz-logistics/#quiz-dates-and-scheduling
