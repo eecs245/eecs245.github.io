@@ -2,7 +2,7 @@
 layout: page
 title: 🏡 Home
 description: >-
-  Information about EECS 245: Mathematics for Machine Learning in Fall 2026 at the University of Michigan.
+  Information about EECS 245: Mathematics for Machine Learning in Winter 2027 at the University of Michigan.
 nav_order: 1
 ---
 
@@ -17,13 +17,13 @@ window.MathJax = {
 # Mathematics for Machine Learning 🧠
 {: .no_toc }
 {: .mb-2 }
-EECS 245, Fall 2026 at the <b><span style="background-color: #FFCB05; color: #00274C">University of Michigan</span></b>
+EECS 245, Winter 2027 at the <b><span style="background-color: #FFCB05; color: #00274C">University of Michigan</span></b>
 {: .no_toc }
 {: .fs-6 .fw-300 .mb-2 }
-**Lectures**: Tuesdays and Thursdays, 10:30AM-12PM, 1010 DOW • **Labs**: Various [times](calendar) on Wednesday
+**Lectures**: Tuesdays and Thursdays, 12-1:30PM, 2365 Leinweber • **Labs**: Various [times](calendar) on Wednesday
 
 {: .green }
-The Final Exam is on Wednesday, December 16th from 1:30-3:30PM. See logistics [**here**](https://edstem.org/us/courses/101561/discussion/8610910) on Ed.
+**Welcome to EECS 245!** The schedule below is tentative. [Syllabus coming soon!](syllabus/)
 
 <a class="btn" style="background-color: #00274C; color: white;" data-current-week-link href="#{{ site.modules.first.title | slugify }}">Jump to the current week</a>
 

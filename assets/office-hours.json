@@ -1,0 +1,314 @@
+[
+  {
+    "monday": "2027-01-18",
+    "days": [
+      [],
+      [
+        [
+          12,
+          13.5,
+          "class",
+          "Lecture 2",
+          "2365 Leinweber"
+        ],
+        [
+          14,
+          16,
+          "campus",
+          "Suraj",
+          "BBB Atrium"
+        ]
+      ],
+      [
+        [
+          10,
+          11.5,
+          "class",
+          "Lab 2",
+          "North Campus"
+        ],
+        [
+          13,
+          15,
+          "campus",
+          "Shubham",
+          "BBB Atrium"
+        ],
+        [
+          16,
+          17,
+          "remote",
+          "Tugrul",
+          "Zoom"
+        ]
+      ],
+      [
+        [
+          10,
+          12,
+          "book",
+          "Suraj",
+          "Zoom"
+        ],
+        [
+          12,
+          13.5,
+          "class",
+          "Lecture 3",
+          "2365 Leinweber"
+        ],
+        [
+          15,
+          17,
+          "campus",
+          "Tugrul",
+          "Leinweber"
+        ]
+      ],
+      [
+        [
+          11,
+          12,
+          "remote",
+          "Shubham",
+          "Zoom"
+        ],
+        [
+          13,
+          14,
+          "book",
+          "Suraj",
+          "Zoom"
+        ]
+      ],
+      [],
+      [
+        [
+          14,
+          15.5,
+          "remote",
+          "Shubham",
+          "Zoom"
+        ]
+      ]
+    ]
+  },
+  {
+    "monday": "2027-01-25",
+    "days": [
+      [
+        [
+          10,
+          12,
+          "campus",
+          "Tugrul",
+          "BBB Atrium"
+        ],
+        [
+          15,
+          16,
+          "book",
+          "Suraj",
+          "Zoom"
+        ]
+      ],
+      [
+        [
+          12,
+          13.5,
+          "class",
+          "Lecture 4",
+          "2365 Leinweber"
+        ],
+        [
+          14,
+          16,
+          "campus",
+          "Suraj",
+          "BBB Atrium"
+        ]
+      ],
+      [
+        [
+          10,
+          11.5,
+          "class",
+          "Lab 3",
+          "North Campus"
+        ],
+        [
+          13,
+          15,
+          "campus",
+          "Shubham",
+          "BBB Atrium"
+        ],
+        [
+          16,
+          17,
+          "remote",
+          "Tugrul",
+          "Zoom"
+        ]
+      ],
+      [
+        [
+          11,
+          12,
+          "book",
+          "Suraj",
+          "Zoom"
+        ],
+        [
+          12,
+          13.5,
+          "class",
+          "Lecture 5",
+          "2365 Leinweber"
+        ],
+        [
+          15,
+          17,
+          "campus",
+          "Tugrul",
+          "Leinweber"
+        ]
+      ],
+      [
+        [
+          11,
+          12,
+          "remote",
+          "Shubham",
+          "Zoom"
+        ],
+        [
+          13,
+          15,
+          "book",
+          "Suraj",
+          "Zoom"
+        ]
+      ],
+      [],
+      [
+        [
+          14,
+          15.5,
+          "remote",
+          "Shubham",
+          "Zoom"
+        ]
+      ]
+    ]
+  },
+  {
+    "monday": "2027-02-01",
+    "days": [
+      [
+        [
+          10,
+          12,
+          "campus",
+          "Tugrul",
+          "BBB Atrium"
+        ],
+        [
+          15,
+          16,
+          "book",
+          "Suraj",
+          "Zoom"
+        ]
+      ],
+      [
+        [
+          12,
+          13.5,
+          "class",
+          "Lecture 6",
+          "2365 Leinweber"
+        ],
+        [
+          14,
+          16,
+          "campus",
+          "Suraj",
+          "BBB Atrium"
+        ]
+      ],
+      [
+        [
+          10,
+          11.5,
+          "class",
+          "Lab 4",
+          "North Campus"
+        ],
+        [
+          13,
+          15,
+          "campus",
+          "Shubham",
+          "BBB Atrium"
+        ],
+        [
+          16,
+          17,
+          "remote",
+          "Tugrul",
+          "Zoom"
+        ]
+      ],
+      [
+        [
+          10,
+          12,
+          "book",
+          "Suraj",
+          "Zoom"
+        ],
+        [
+          12,
+          13.5,
+          "class",
+          "Lecture 7",
+          "2365 Leinweber"
+        ],
+        [
+          15,
+          17,
+          "campus",
+          "Tugrul",
+          "Leinweber"
+        ]
+      ],
+      [
+        [
+          11,
+          12,
+          "remote",
+          "Shubham",
+          "Zoom"
+        ],
+        [
+          13,
+          14,
+          "book",
+          "Suraj",
+          "Zoom"
+        ]
+      ],
+      [],
+      [
+        [
+          14,
+          15.5,
+          "remote",
+          "Shubham",
+          "Zoom"
+        ]
+      ]
+    ]
+  }
+]

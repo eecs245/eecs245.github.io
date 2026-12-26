@@ -1,41 +1,34 @@
 ---
-title: "Week 11: Gradient Descent and Eigenvalues"
+title: 'Week 11: Gradients and Convexity'
 weekNumber: 11
+quiz_signup: Signups for Quiz 4 open on March 22 (tentative).
 days:
-  - date: "2026-11-10"
-    events:
-      - name: LEC 19
-        type: lecture
-        title: Gradient Descent and Convexity
-        recording: https://leccap.engin.umich.edu/leccap/player/r/6Z3J0j
-        live_notes: resources/lecture-pdfs/lec19-filled.pdf
-        reading: https://notes.eecs245.org/gradients/gradient-descent-erm/
-        reading_text: Ch. 8.4
-        reading2: https://notes.eecs245.org/gradients/convexity/
-        reading2_text: Ch. 8.5
-  - date: "2026-11-11"
-    events:
-      - name: LAB 10
-        type: lab
-        title: Gradient Descent and Convexity
-        problems: ../resources/labs/lab10/
-  - date: "2026-11-12"
-    events:
-      - name: LEC 20
-        type: lecture
-        title: Eigenvalues and Eigenvectors
-        recording: https://leccap.engin.umich.edu/leccap/player/r/Tkf8eX
-        live_notes: resources/lecture-pdfs/lec20-filled.pdf
-        reading: https://notes.eecs245.org/eigenvalues-and-eigenvectors/eigenvalues-eigenvectors/
-        reading_text: Ch. 9.1
-        reading2: https://notes.eecs245.org/eigenvalues-and-eigenvectors/characteristic-polynomial/
-        reading2_text: Ch. 9.2
-  - date: "2026-11-15"
-    events:
-      - name: HW 8
-        type: hw
-        title: <b>Multiple Linear Regression; Gradients</b>
-        problems: ../resources/homeworks/hw08/
-        title_suffix: '<strong style="color: red;">(no slip days!)</strong>'
-        solutions: true
+- date: '2027-03-23'
+  events:
+  - name: LEC 17
+    type: lecture
+    title: Gradients and Gradient Descent
+    reading: https://notes.eecs245.org/gradients/gradients-matrix-vector-operations/
+    reading_text: Ch. 8.2
+    reading2: https://notes.eecs245.org/gradients/gradient-descent/
+    reading2_text: Ch. 8.3
+- date: '2027-03-24'
+  events:
+  - name: LAB 9
+    type: lab
+    title: Multiple Linear Regression and Gradients
+- date: '2027-03-25'
+  events:
+  - name: LEC 18
+    type: lecture
+    title: Gradient Descent and Convexity
+    reading: https://notes.eecs245.org/gradients/gradient-descent-erm/
+    reading_text: Ch. 8.4
+    reading2: https://notes.eecs245.org/gradients/convexity/
+    reading2_text: Ch. 8.5
+- date: '2027-03-28'
+  events:
+  - name: HW 7
+    type: hw
+    title: <b>Projection Matrices and Regression</b>
 ---

@@ -188,6 +188,18 @@ iframe {
   vertical-align: middle;
 }
 
+.aux-nav-list-item a[href*="prairielearn.com"]::before {
+  content: '';
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  background-image: url("../../assets/site-images/prairielearn.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
 .aux-nav-list-item a[href*="youtube.com"]::before,
 .aux-nav-list-item a[href*="youtu.be"]::before {
   content: '';

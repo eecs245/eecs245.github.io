@@ -11,6 +11,7 @@ Here, you can find links to the course websites of previous offerings of the cou
 
 | Semester | Website |
 | --- | --- |
+| Fall 2026 | [eecs245.org/fa26](https://eecs245.org/fa26) |
 | Spring 2026 | [eecs245.org/sp26](https://eecs245.org/sp26) |
 | Winter 2026 | [eecs245.org/wn26](https://eecs245.org/wn26) |
 | Fall 2025 | [eecs245.org/fa25](https://eecs245.org/fa25) |

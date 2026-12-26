@@ -1,10 +1,11 @@
-<div class="module"{% if page.days %} data-week-start="{{ page.days.first.date }}" data-week-end="{{ page.days.last.date }}"{% endif %}>
-  <h3 class="module-header" id="{{ page.title | slugify }}">{{ page.title }}</h3>
+<div class="module"{% if page.days %} data-week-start="{{ page.days.first.date }}" data-week-end="{{ page.days.last.date }}"{% elsif page.week_start %} data-week-start="{{ page.week_start }}" data-week-end="{{ page.week_end }}"{% endif %}>
+  <h3 class="module-header" id="{{ page.title | slugify }}">{{ page.title }}{% if page.quiz_signup %}<br><small>{{ page.quiz_signup }}</small>{% endif %}</h3>
   {% if page.days %}
   <dl class="module-days">
     {% for day in page.days %}
       <dt class="module-day main">{{ day.date | date: '%a %b %e' }}</dt>
       {% for event in day.events %}
+        {% assign reading_count = 0 %}
         {% if event.markdown_content %}
           <dd class="module-event{% if forloop.first %} main{% endif %}">
             {{ event.markdown_content | markdownify }}
@@ -51,6 +52,8 @@
                 {% else %}
                 {{ event.title }}
                 {% endif %}
+              {% elsif event.type == "quiz" %}
+                <b>{{ event.title }}</b>
               {% elsif event.url %}
                 <a href="{{ event.url }}">{{ event.title }}</a>
               {% else %}
@@ -59,6 +62,9 @@
               {% if event.title_suffix %}{{ event.title_suffix }}{% endif %}
             </p>
             <div class="event-links">
+                              {%- for button in event.buttons -%}
+              <a href="{{ button.url }}" class="btn btn-info btn-sm">{%- if button.icon == "prairielearn" -%}<img src="{{ '/assets/site-images/prairielearn.png' | relative_url }}" alt="" width="15" height="15" style="vertical-align: middle; margin-right: 5px;">{%- endif -%}{{ button.label }}</a>
+              {%- endfor -%}
                 {%- if event.pl_direct -%}
                 <a href="{{ event.pl_direct }}" class="btn btn-info btn-sm"><img src="{{ '/assets/site-images/prairielearn.png' | relative_url }}" alt="" width="15" height="15" style="vertical-align: middle; margin-right: 5px;">PrairieLearn</a>
                 {%- endif -%}

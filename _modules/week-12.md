@@ -1,26 +1,41 @@
 ---
-title: "Week 12: Midterm 2; Eigenvalues"
+title: 'Week 12: Eigenvalues and Eigenvectors; Quiz 4'
 weekNumber: 12
 days:
-  - date: "2026-11-17"
-    events:
-      - name: OH
-        type: lecture
-        title: Office Hours in Lecture
-      - name: EXAM
-        type: exam
-        title: "<b>Midterm 2 (7-9PM; 1013 DOW)</b>"
-        url: https://exams.eecs245.org/exams/fa26-mt2/
-        problems: https://exams.eecs245.org/exams/fa26-mt2/
-        solutions: true
-        logistics: https://edstem.org/us/courses/101561/discussion/8499664
-  - date: "2026-11-19"
-    events:
-      - name: LEC 21
-        type: lecture
-        title: Eigenvalues and Eigenvectors, Continued
-        recording: https://leccap.engin.umich.edu/leccap/player/r/jVzGFO
-        live_notes: resources/lecture-pdfs/lec21-filled.pdf
-        reading: https://notes.eecs245.org/eigenvalues-and-eigenvectors/markov-chains-adjacency-matrices/
-        reading_text: Ch. 9.3
+- date: '2027-03-30'
+  events:
+  - name: LEC 19
+    type: lecture
+    title: Eigenvalues and Eigenvectors
+    reading: https://notes.eecs245.org/eigenvalues-and-eigenvectors/eigenvalues-eigenvectors/
+    reading_text: Ch. 9.1
+    reading2: https://notes.eecs245.org/eigenvalues-and-eigenvectors/characteristic-polynomial/
+    reading2_text: Ch. 9.2
+- date: '2027-03-31'
+  events:
+  - name: LAB 10
+    type: lab
+    title: Gradient Descent and Convexity
+- date: '2027-04-01'
+  events:
+  - name: LEC 20
+    type: lecture
+    title: Markov Chains and Diagonalization
+    reading: https://notes.eecs245.org/eigenvalues-and-eigenvectors/markov-chains-adjacency-matrices/
+    reading_text: Ch. 9.3
+    reading2: https://notes.eecs245.org/eigenvalues-and-eigenvectors/multiplicities-diagonalization/
+    reading2_text: Ch. 9.4
+- date: '2027-04-02'
+  events:
+  - name: QUIZ
+    type: quiz
+    title: Quiz 4 (open Mar 29–Apr 2)
+    buttons:
+    - label: 📝 Logistics
+      url: /quiz-logistics/#quiz-dates-and-scheduling
+- date: '2027-04-04'
+  events:
+  - name: HW 8
+    type: hw
+    title: <b>Gradients, Backpropagation, and Convexity</b>
 ---

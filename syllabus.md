@@ -6,6 +6,12 @@ description: >-
 nav_order: 2
 ---
 
+# {{ page.title }}
+
+Syllabus coming soon!
+
+{% comment %}
+
 <script type="text/javascript" async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"> </script>
 
 
@@ -104,20 +110,20 @@ You'll need to make accounts on the following sites:
 - **Ed:** We’ll be using Ed as our course message and discussion board. More
   details are in the [Communication](#communication) section below. If you
   didn’t already get an invitation to our Ed course, [sign up
-  here](https://edstem.org/us/join/spf65h).
+  here](https://edstem.org/us/courses/109300/discussion).
 
-- **Pensive:** [Pensive](https://www.pensive.com/student/classes/umich_eecs245_fa26) is where you’ll submit your homeworks and where all of your grades will live. As is discussed below, all homeworks must be handwritten, scanned into a PDF, and submitted to Pensive. Some homeworks will contain autograded Jupyter Notebooks; these will be submitted to Pensive as well (not the EECS department autograder). If you didn’t already receive an invitation to Pensive, please let an instructor know. Pensive is like Gradescope, but it allows for AI grading of handwritten work, with human review and the ability to ask for a regrade. Not only does this enable faster and more accurate grading, but it also frees up instructor time to spend working with students one-on-one, which AI cannot do. Pensive has been approved by the College of Engineering, who ensured that it meets the necessary privacy and accessibility standards; rest assured, Pensive does not train AI models on your work.
+- **Pensive:** [Pensive](https://www.pensive.com/student/classes/umich_eecs245_wi27) is where you’ll submit your homeworks and where all of your grades will live. As is discussed below, all homeworks must be handwritten, scanned into a PDF, and submitted to Pensive. Some homeworks will contain autograded Jupyter Notebooks; these will be submitted to Pensive as well (not the EECS department autograder). If you didn’t already receive an invitation to Pensive, please let an instructor know. Pensive is like Gradescope, but it allows for AI grading of handwritten work, with human review and the ability to ask for a regrade. Not only does this enable faster and more accurate grading, but it also frees up instructor time to spend working with students one-on-one, which AI cannot do. Pensive has been approved by the College of Engineering, who ensured that it meets the necessary privacy and accessibility standards; rest assured, Pensive does not train AI models on your work.
 
 {: .red }
 Note that we will **not** be using Canvas for anything this semester (so please don't try and send us messages on Canvas!).
 
 ### Programming Environment
 
-Some labs and homeworks will involve writing Python code in Jupyter Notebooks. **As soon as you can**, follow the steps in the [Environment Setup](../env-setup) page to set up your programming environment locally on your computer. Alternatively, we've created a Jupyter Notebook server that will allow you to access and write code directly from your browser, but it can be unreliable, so you should only use it as a last resort.
+Some labs and homeworks will involve writing Python code in Jupyter Notebooks. See [Environment Setup](../env-setup/) for instructions on using [Google Colab](../env-setup/#colab) in your browser or [running Jupyter locally](../env-setup/#local) on your computer.
 
 ### Forms
 
-Please fill out the required [Welcome Survey](https://docs.google.com/forms/d/e/1FAIpQLSeqYNWlMgbaSvRbkASe719Eh7-wwAL_CbKmV9loAGkEXRn9uQ/viewform?usp=publish-editor) to tell us a bit more about your background and whether you need alternate exams **no later than Friday, September 11th**.
+Please fill out the required Welcome Survey to tell us a bit more about your background and whether you need alternate exams.
 
 ---
 
@@ -142,7 +148,7 @@ Explaining something is a great way to solidify your understanding of it!
 
 ## Lectures
 
-Lectures will be held in-person on Tuesdays and Thursdays from 10:30AM-12PM in 1010 DOW. Lectures will be recorded and linked directly on the course homepage. Recordings will be made publicly available so that students who are not enrolled – including students not at Michigan – can benefit from the recordings. As part of your participation in this course, you may be recorded (e.g. if you answer a question). If you do not wish to be recorded, please email the instructor to discuss alternate arrangements.
+Lectures will be held in-person on Tuesdays and Thursdays from 12-1:30PM in 2365 Leinweber. Lectures will be recorded and linked directly on the course homepage. Recordings will be made publicly available so that students who are not enrolled – including students not at Michigan – can benefit from the recordings. As part of your participation in this course, you may be recorded (e.g. if you answer a question). If you do not wish to be recorded, please email the instructor to discuss alternate arrangements.
 
 ### Course Notes
 
@@ -157,20 +163,18 @@ Live lectures will closely follow the notes. Instead of presenting using slides 
 
 ### Attendance
 
-Lecture attendance is taken, and is **optionally** worth 5% of your overall course grade. How is this assessed?
+Lecture attendance is **required**, and is worth 5% of your overall course grade. How is this assessed?
 
-- There will be 26 regular lectures throughout the term; each lecture you attend will earn you 1 "lecture point", up to a maximum of 22 lecture points. (Lectures on the days of the two midterms will not count for lecture points.)
-- Your lecture score will be the number of lecture points you earn out of 22. This means you can miss up to 4 lectures for any reason (late add, extenuating circumstances, etc.) and still earn a full lecture attendance score.
+- There will be 26 regular lectures throughout the term; each lecture you attend will earn you 1 "lecture point", up to a maximum of 20 lecture points. (Lectures on the days of the two midterms will not count for lecture points.)
+- Your lecture score will be the number of lecture points you earn out of 20. This means you can miss up to 6 lectures for any reason (late add, extenuating circumstances, etc.) and still earn a full lecture attendance score.
 
-5% of your overall grade in the class either comes from your attendance score OR your Final Exam score – **whichever is higher**. This policy is designed to encourage you to come to lecture as often as you can. We will do our best to make lectures engaging, active, and well worth your time.
-
-We will use [PollEverywhere](https://pollev.com/rampure) to take attendance. **It is an academic integrity violation to check into attendance if you are not physically present in lecture**, so please do not consider doing that! If you have a regularly scheduled conflicting class, let Suraj know and we can discuss alternatives.
+If you have a documented class conflict, please let us know and we’ll make an alternative arrangement. We will do our best to make lectures engaging, active, and well worth your time.
 
 ---
 
 ## Labs
 
-Labs will be held in-person on Wednesdays at several times. **You can attend any lab section on any given week, regardless of which section you're enrolled in.** Exact times and rooms will be posted on the [Calendar](../calendar) page.
+Labs will be held in-person on Wednesdays at several times, starting January 20 (Week 2). **You can attend any lab section on any given week, regardless of which section you're enrolled in.** Exact times and rooms will be posted on the [Calendar](../calendar) page.
 
 Labs are meant to provide hands-on practice with the recent lecture material and preparation for the upcoming homeworks and exams. 
 
@@ -178,7 +182,7 @@ Each lab session will have an accompanying **physical worksheet** that is distri
 
 To earn credit for a lab, you must make an effort to attempt all "required" activities and **show the lab TA an almost completed worksheet** by the end of the lab session. **This means that there is no option to receive credit for labs remotely.** Worksheets will usually include additional practice problems for you to work through after lab.
 
-There will be 12 labs in total, and labs are worth 10% of your grade. Each week you attend and submit the lab will earn you 1 "lab point", up to a maximum of 9 lab points. Your lab score will be the number of lab points you earn out of 9. This means **you can miss up to 3 labs for any reason** (late add, extenuating circumstances, etc.) and still earn a full lab score. This flexibility is provided in lieu of allowing for remote submissions, since we really believe in the power of working on problems in-person and on-paper with other students. Details can be found in the [Grades](#grades) section below.
+There will be 13 labs in total, and labs are worth 9% of your grade. Each week you attend and submit the lab will earn you 1 "lab point", up to a maximum of 9 lab points. Your lab score will be the number of lab points you earn out of 9. This means **you can miss up to 4 labs for any reason** (late add, extenuating circumstances, etc.) and still earn a full lab score. This flexibility is provided in lieu of allowing for remote submissions, since we really believe in the power of working on problems in-person and on-paper with other students. Details can be found in the [Grades](#grades) section below.
 
 Lab worksheets and solutions will be posted on the course website after all lab sessions have concluded.
 
@@ -186,9 +190,13 @@ Lab worksheets and solutions will be posted on the course website after all lab 
 
 ## Homeworks
 
-This class will have ~~12~~ 11 **weekly** homework assignments, which are to be completed **individually**; homeworks are worth 15% of your grade. Homeworks will usually be released on Fridays and be due on **~~Fridays~~ Sundays at 11:59PM**. See the [course homepage](../) for the most up-to-date deadline schedule.
+This class will have 11 **weekly** homework assignments, which are to be completed **individually**; homeworks are worth 10% of your grade. Homeworks will usually be released on Fridays and be due on **Sundays at 11:59PM**. See the [course homepage](../) for the most up-to-date deadline schedule.
 
 Homeworks must be handwritten on paper or tablet by each student individually, scanned into a single PDF, and submitted to Pensive. That is, no typing and no LaTeX, unless you have accommodations specifying otherwise. We believe that handwriting the material helps you learn it better, better prepares you for exams, and frankly is harder to cheat with AI.
+
+### Homework Videos
+
+Each homework has an accompanying video reflection, due at the same time as the homework. Homework videos are worth 5% of your overall grade. Your lowest 2 of the 11 video scores will be dropped separately from your lowest 2 homework scores.
 
 ### Collaboration and Generative AI Policy
 
@@ -255,9 +263,36 @@ To summarize the details above, here's what a typical week looks like in EECS 24
 
 ## Office Hours
 
+Coming to office hours is worth **1%** of your overall grade. Come to Suraj’s office hours at least once before spring break (through Friday, March 5th) and at least once after spring break (starting Monday, March 15th). Each of these visits is worth 0.5% of your overall grade.
+
 To get help on assignments and concepts, course staff will be hosting several office hours per week. The vast majority of office hours will be held in-person on North Campus, though we may hold a few remote office hours, depending on staff availability. See the [Calendar](../calendar) tab of the course website for the most up-to-date schedule and directions. If you aren't able to consistently attend at least one office hours slot a week, please email the instructor – we will try our best to move things around to get you the support you need.
 
 In a theoretical class such as this one, it's important to make good use of office hours. Homework assignments will be challenging, so you should plan to attend office hours at least once a week. Even if you don’t have specific questions, you will likely get a lot out of conversing about the material and hearing others' questions. **And even if you've mastered the material, still come and say hi – take advantage of the fact that this is a relatively small class!**
+
+---
+
+## Quizzes
+
+There are five quizzes this semester, worth a total of **15%** of your overall grade. Your lowest quiz score is dropped.
+
+Quizzes are meant to be checks of your understanding of the basic computational ideas introduced in the class, while exams assess your deeper theoretical understanding of the ideas and problem-solving skills.
+
+Quizzes are administered in person, but in the College of Engineering's [Engineering Testing Facility (ETF)](https://etf.engin.umich.edu/) on North Campus. Here are the key ideas:
+
+- You will take each quiz on a computer in the facility, rather than writing your work out on paper.
+- Quizzes are run on [PrairieLearn](https://us.prairielearn.com/), a website that allows us to provide randomized assessments.
+- Each quiz is open for a five-day window, and it is your responsibility to schedule one 50-minute slot in which you will take the quiz, using [PrairieTest](https://us.prairietest.com).
+- You can only take each quiz once, but as we describe in the [Practice Quizzes](../quiz-logistics/#practice-quizzes) section of the [Quiz Logistics](../quiz-logistics) page, you can take unlimited practice quizzes from home to prepare.
+
+| Quiz | Open From | Content |
+| --- | --- | --- |
+| Quiz 1 | Jan 25–29 | Lectures 1–3 |
+| Quiz 2 | Feb 15–19 | Lectures 4–9 |
+| Quiz 3 | Mar 15–19 | Lectures 10–14 |
+| Quiz 4 | Mar 29–Apr 2 | Lectures 15–18 |
+| Quiz 5 | Apr 19–23 | Lectures 19–23 |
+
+See the [Quiz Logistics](../quiz-logistics/) page for specific topics, scheduling instructions, and practice quizzes.
 
 ---
 
@@ -265,11 +300,11 @@ In a theoretical class such as this one, it's important to make good use of offi
 
 This class has two Midterm Exams and one Final Exam, all of which will be administered in-person and on paper. You can view past exams at [exams.eecs245.org](https://exams.eecs245.org).
 
-| Exam | Date and Time | Content | Weight |
+| Exam | Date, Time, and Location | Content | Weight |
 | --- | --- | --- | --- |
-| Midterm 1 | Tuesday, October 6th, 7-9PM | Lectures 1-10, Chapters 1-4 only | 20% |
-| Midterm 2 | Tuesday, November 17th, 7-9PM | Lectures 11-19, Chapters 5-8 only | 20% |
-| Final Exam | Wednesday, December 16th, 1:30-3:30PM | ~30% Lectures 1-10<br>~30% Lectures 11-19<br>~40% Lectures 20-26 | 30% or 35% |
+| Midterm 1 | Tuesday, February 23rd, 7-9PM (1109 FXB) | Lectures 1-9, Chapters 1-4 only | 15% |
+| Midterm 2 | Tuesday, April 6th, 7-9PM (2365 Leinweber) | Lectures 10-18, Chapters 5-8 only | 15% |
+| Final Exam | Thursday, April 29th, 1:30-3:30PM | ~30% Lectures 1-9<br>~30% Lectures 10-18<br>~40% Lectures 19-25 | 25% |
 
 The specific lecture numbers above are subject to change slightly. Midterm 2 is not cumulative. The Final Exam will be cumulative, and broken into three parts:
 
@@ -281,7 +316,7 @@ The specific lecture numbers above are subject to change slightly. Midterm 2 is 
 
 This "redemption policy" for Parts 1 and 2 is designed to help you boost your Midterm 1 and Midterm 2 scores if you didn't do as well as you'd hoped. This policy can only help your grade; it can't hurt. To be clear, all three parts of the Final Exam are required and part of your Final Exam score.
 
-If you have conflicts with any of the exams, please let us know on the [Welcome Survey](https://docs.google.com/forms/d/e/1FAIpQLSeqYNWlMgbaSvRbkASe719Eh7-wwAL_CbKmV9loAGkEXRn9uQ/viewform?usp=header). We may provide alternate exam times for students with a valid, documented conflict with a required activity in another course or official university-affiliated activity, or to help students avoid negative academic consequences when their religious obligations conflict with academic requirements.
+If you have conflicts with any of the exams, please let us know on the Welcome Survey. We may provide alternate exam times for students with a valid, documented conflict with a required activity in another course or official university-affiliated activity, or to help students avoid negative academic consequences when their religious obligations conflict with academic requirements.
 
 Exams are to be completed individually, with absolutely no collaboration allowed. Any suspected violations will be reported to the [Honor Council](https://ecas.engin.umich.edu/honor-council/).
 
@@ -293,13 +328,15 @@ Exams are to be completed individually, with absolutely no collaboration allowed
 
 | Component                               | Weight              | Notes                           |
 | --------------------------------------- | ------------------- | ------------------------------- |
-| Midterm 1                                    | 20% | see [Exams](#exams) section above |
-| Midterm 2                                    | 20% | see [Exams](#exams) section above  |
-| Final Exam                                   | 30%                 |  |
-| Homeworks | 15% | • ~~12~~ 11 total; 2 lowest scores dropped <br> • 8 slip days available to use with a max of 2 per homework  |
-| Labs | 10% | 12 total; 3 lowest scores dropped  |
-| max(Lecture Attendance, Final Exam) | 5% | Lecture Attendance score: 26 total; 4 lowest dropped |
-
+| Midterm 1 | 15% | see [Exams](#exams) section above |
+| Midterm 2 | 15% | see [Exams](#exams) section above |
+| Final Exam | 25% | see [redemption policy](#exams) above |
+| Quizzes | 15% | 5 total, lowest score dropped |
+| Lecture Attendance | 5% | 26 total, 6 lowest scores dropped |
+| Homework Videos | 5% | 11 total, 2 lowest scores dropped |
+| Homeworks | 10% | • 11 total, 2 lowest scores dropped <br> • 8 slip days available to use with a max of 2 per homework |
+| Labs | 9% | 13 total, 4 lowest scores dropped |
+| Office Hours | 1% | 0.5% before spring break and 0.5% after spring break |
 
 ### Letter Grades
 
@@ -361,16 +398,6 @@ confidential resources to all enrolled students, many of which are listed [here]
 
 ---
 
-## Acknowledgements
-
-This course is new at the University of Michigan. With that said, many of the materials we will use are adopted from content created by countless other instructors for courses at other institutions.
-
-- In particular, some materials are adopted from [EECS 398: Practical Data Science](https://practicaldsc.org), which itself was based on content from DSC 10, DSC 40A, and DSC 80 at the University of California, San Diego; and Data 6 and Data 100 at the University of California, Berkeley.
-- Some homework problems have been adapted from various linear algebra courses and textbooks online and at other institutions. Some of these sources are listed at the bottom of the introduction to the [course notes](https://notes.eecs245.org/) and on the [resources](https://eecs245.org/resources/) page.
-- Language in this syllabus has been adopted from other courses as well, including EECS 203, EECS 280, EECS 376, and EECS 485 here at the University of Michigan, and CSE 160 at the University of Washington.
-
----
-
 ## Disclaimer
 
 While we try to do our best to plan ahead, unfortunately, sometimes circumstances do arise that necessitate a policy change. When this happens, the change will be announced, and this document will be updated with the new policy.
@@ -380,3 +407,5 @@ We appreciate any and all feedback, given that this course is new and evolving. 
 {: .yellow}
 > <b>Note about Accessibility</b><br>
 > It's important to us that all students are able to fully engage with our course content. We're working to ensure that all digital materials – the website, course notes, homework and lab PDFs, supplemental videos, etc. – meet [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) accessibility standards, as mandated by the federal government of all public universities in the United States. If you find any accessibility issues (hard-to-read colors, missing alt text, videos with missing captions, or anything else that makes the content difficult to access), please let Suraj know as soon as possible at rampure@umich.edu.
+
+{% endcomment %}

@@ -1,43 +1,33 @@
 ---
-title: "Week 7: Rank and Inverses"
+title: 'Week 7: Midterm 1; Null Space'
 weekNumber: 7
 days:
-  - date: "2026-10-13"
-    events:
-      - name: LEC 12
-        type: lecture
-        live_notes: resources/lecture-pdfs/lec12-filled.pdf
-        title: Rank and Column Space
-        recording: https://leccap.engin.umich.edu/leccap/player/r/CBFPLW
-        reading: https://notes.eecs245.org/matrices/special-matrices/
-        reading_text: Ch. 5.2
-        reading2: https://notes.eecs245.org/matrices/rank-and-column-space/
-        reading2_text: Ch. 5.3
-        reading3: https://notes.eecs245.org/matrices/null-space-rank-nullity/
-        reading3_text: Ch. 5.4
-  - date: "2026-10-14"
-    events:
-      - name: LAB 6
-        type: lab
-        title: Rank and Column Space
-        problems: ../resources/labs/lab06/
-  - date: "2026-10-15"
-    events:
-      - name: LEC 13
-        type: lecture
-        live_notes: resources/lecture-pdfs/lec13-filled.pdf
-        videos: https://www.youtube.com/playlist?list=PLEFTQpsm47qTw4_nsPMtpDG34ugpPlFkx
-        title: Null Space and the Rank-Nullity Theorem
-        recording: https://leccap.engin.umich.edu/leccap/player/r/grOzS3
-        reading: https://notes.eecs245.org/matrices/null-space-rank-nullity/
-        reading_text: Ch. 5.4
-        reading2: https://notes.eecs245.org/linear-transformations-and-projections/inverses/
-        reading2_text: Ch. 6.2
-  - date: "2026-10-18"
-    events:
-      - name: HW 5
-        problems: ../resources/homeworks/hw05/
-        solutions: true
-        type: hw
-        title: <b>Matrices</b>
+- date: '2027-02-23'
+  events:
+  - name: OH
+    type: lecture
+    title: Office Hours in Lecture
+  - name: EXAM
+    type: exam
+    title: <b>Midterm 1 (7-9PM; 1109 FXB)</b>
+    # logistics: /syllabus/#exams
+- date: '2027-02-24'
+  events:
+  - name: LAB 6
+    type: lab
+    title: Rank and Column Space
+- date: '2027-02-25'
+  events:
+  - name: LEC 12
+    type: lecture
+    title: Null Space and the Rank-Nullity Theorem
+    reading: https://notes.eecs245.org/matrices/null-space-rank-nullity/
+    reading_text: Ch. 5.4
+    reading2: https://notes.eecs245.org/linear-transformations-and-projections/inverses/
+    reading2_text: Ch. 6.2
+- date: '2027-02-28'
+  events:
+  - name: HW 5
+    type: hw
+    title: <b>Matrices, Rank, and Null Space</b>
 ---

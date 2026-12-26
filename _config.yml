@@ -14,8 +14,8 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: EECS 245
-tagline: Mathematics for Machine Learning, Fall 2026 at the University of Michigan
-description: "Information about EECS 245: Mathematics for Machine Learning in Fall 2026 at the University of Michigan."
+tagline: Mathematics for Machine Learning, Winter 2027 at the University of Michigan
+description: "Information about EECS 245: Mathematics for Machine Learning in Winter 2027 at the University of Michigan."
 author: EECS 245 course staff
 baseurl: '' # the subpath of your site, e.g. /blog
 url: 'https://eecs245.org' # the base hostname & protocol for your site, e.g. http://example.com
@@ -23,6 +23,7 @@ repository: eecs245/eecs245.github.io
 
 exclude:
   - tools
+  - scripts
   - _site
   - Gemfile
   - Gemfile.lock
@@ -56,11 +57,12 @@ aux_links:
   📝 Exams:
     - 'https://exams.eecs245.org/'
   Ed:
-    - 'https://edstem.org/us/courses/101561/discussion'
+    - 'https://edstem.org/us/courses/109300/discussion'
+  # TODO (WN27) Pregenerate all Pensive assignment links and add each student link to the top of its assignment page.
   Pensive:
-    - 'https://www.pensive.com/student/classes/umich_eecs245_fa26'
-  ✋ Attendance:
-    - 'https://docs.google.com/forms/d/e/1FAIpQLSekbTTo75uI_ARKunXTEX4vwZQxy7QF2pQMsLh3ynyvVNUvdw/viewform?usp=dialog'
+    - 'https://www.pensive.com/student/classes/umich_eecs245_wi27'
+  PrairieLearn:
+    - 'https://us.prairielearn.com/'
   YouTube:
     - 'https://www.youtube.com/@rampureatumich/videos'
 footer_content:

@@ -2,33 +2,68 @@
 layout: default
 title: "⚙️ Environment Setup"
 nav_order: 4
-description: Instructions on how to set up your programming environment.
+description: Run EECS 245 notebooks in Google Colab or with Jupyter on your computer.
 ---
+
+# {{ page.title }}
+
+Environment setup coming soon!
+
+{% comment %}
 
 # {{ page.title }}
 {:.no_toc}
 
-{% include floating-toc.html %}
+In EECS 245, we’ll use Python in [Jupyter Notebooks](https://jupyter.org/) to explore machine learning. A notebook combines code, explanations, and plots in one document. You can work in your browser or on your own computer.
+
+<link rel="stylesheet" href="{{ '/assets/setup-tabs.css' | relative_url }}">
+<div class="setup-tabs" aria-label="Choose a notebook environment">
+  <a href="#colab" id="tab-colab">Google Colab</a>
+  <a href="#local" id="tab-local">Local setup</a>
+</div>
+
+<section id="colab" markdown="1">
+
+[Google Colab](https://colab.research.google.com/) runs notebooks in your browser. There’s nothing to install. Sign in with your **`@umich.edu` account**.
+
+## Opening a Notebook
+
+For assignments with a **🪄 magic link 🪄**, click the link on the [course homepage](../) or in the assignment writeup. It opens a template in Colab. Let’s use `lab01.ipynb` as an example.
+
+1. Check the account in the top-right corner. If you’re signed in with a personal Google account, switch to your `@umich.edu` account.
+2. Click **Copy to Drive** to create your own editable copy.
+3. Rename `Copy of lab01.ipynb` to `yourlastname-lab01.ipynb`, e.g. `rampure-lab01.ipynb`. Save your changes.
+
+{: .blue }
+**Coming back to an assignment?** Open your renamed copy in the `Colab Notebooks` folder in [Google Drive](https://drive.google.com/). Clicking the magic link again opens the original template.
+
+Use **File → Locate in Drive** to find the copy you’re working on. You can star the folder using **Organize → Add to starred**. Save your notebook frequently!
 
 ---
 
-## Where Will We Write Code?
+## Running Code in a Notebook
 
-In this class, we'll be writing Python code, specifically in the context of machine learning. Instead of using a more traditional IDE or text editor + Terminal setup, where you write your code in one window and run it in a separate command-line, we will be using [Jupyter](https://jupyter.org), which allows us to write and run code within a single document. Within a _Jupyter Notebook_, not only can you run code and see its results in-line (from the results of `print` statements to interactive visualizations), but you can also write text and include images, which will be useful when communicating the results of data analyses to others.
+A **cell** is the basic building block of a Jupyter Notebook. Cells can contain either code or writing (called Markdown, which is a language for formatting text). Run a code cell by pressing `Shift` + `Enter`, or by pressing the play button next to a cell.
 
-In this class, labs and homeworks will involve writing some code in Python, using the Jupyter Notebook interface and some very specific versions of Python packages. There are two ways you can write code in this class:
-- **Option 1 (strongly preferred)**: By setting up Jupyter Notebooks and the correct package versions on your computer, and using Git to pull the latest versions of assignments.
-- **Option 2 (only as a backup)**: Using the **EECS 245 DataHub**, a web-based environment that allows you to access and run all necessary code directly in your browser by clicking a single link.
+The first few cells may download assignment files, import Python packages, or perform additional setup. Run these cells in order from the top of the notebook and wait for each to finish.
 
-Option 1 – setting up Jupyter Notebooks on your computer – requires a bit of setup time (which we'll help you with in Lab 1), but once you have it set up, it's robust, reliable, and you can work on assignments on your own computer without needing to use the internet. At some point in a future course or in industry, you'll need to do this anyways. Option 2 – using our server – can be easy to get started but is much less reliable, and is prone to crashing.
+The notebook remembers the results of cells you have already run during the current session, so the order in which you run cells matters! If you close the notebook or reconnect after being idle, follow these steps.
+1. Click the triangle dropdown next to `Run all`, and click `Restart session`.
+1. Manually re-run all of the cells in the notebook, starting with the first code cell and stopping at the point you are currently working on.
 
----
+</section>
 
-## Option 1: Local Setup
+<section id="local" markdown="1">
+
+Set up Jupyter on your computer once, then use Git to get new assignments. You’ll need a terminal and the course [environment file](../resources/environment.yml){:download="environment.yml"}.
+
+[Installation](#step-0-if-using-windows-install-wsl) • [Getting assignments](#course-git) • [Quick reference](#local-summary) • [Troubleshooting](#local-faqs)
+
+## Local Setup
 
 [This video](https://www.loom.com/share/b74ed3c77fe74ef4a4fa4fcc2b247699) walks through most of the steps here, but it’s not a substitute for reading this page carefully. (The video was originally recorded for a different class, which is why some of the names are different than what we're using here.)
 
-<div style="position: relative; padding-bottom: 56.25%; height: 0;"><iframe src="https://www.loom.com/embed/b74ed3c77fe74ef4a4fa4fcc2b247699?sid=15db74ca-5f63-401a-bdac-a86ef00ecab5" title="Environment setup walkthrough video" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
+<div style="position: relative; padding-bottom: 56.25%; height: 0;"><iframe loading="lazy" src="https://www.loom.com/embed/b74ed3c77fe74ef4a4fa4fcc2b247699?sid=15db74ca-5f63-401a-bdac-a86ef00ecab5" title="Environment setup walkthrough video" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
 
 It's a long, but useful video. In addition to walking you through the setup stages, it gives you some command-line tips and tricks, and shows you the various Jupyter Notebook interfaces you can choose between (JupyterLab, Notebook, Notebook Classic, VSCode). Here are some relevant timestamps:
 
@@ -53,6 +88,7 @@ If you're using macOS or Linux, you can skip to Step 1.
 If you're using a Windows machine, you'll need to install the Windows Subsystem for Linux (WSL). This will run an Ubuntu Linux guest virtual machine on your Windows computer, giving you access to a Terminal that behaves the same way as on macOS and Linux. Follow the [EECS 280 tutorial on how to install and use it](https://eecs280staff.github.io/tutorials/setup_wsl.html) then come back here.
 
 ### Step 1: Install `mamba`
+{: #install-mamba }
     
 1. Download the `mamba` installer. To do this, open your Terminal and run:
 
@@ -75,9 +111,9 @@ Now, if you restart your Terminal, it should show `(base)` at the start of each 
 {: .yellow }
 Run into an error saying `ERROR: File or directory already exists: /Users/<username>/miniforge3`? Check out [the Troubleshooting section below](#issue-error-file-or-directory-already-exists-usersusernameminiforge3-when-setting-up-environment).
 
-### Step 2: Download [`environment.yml`](https://github.com/eecs245/eecs245.github.io/blob/main/resources/environment.yml)
+### Step 2: Download [`environment.yml`](../resources/environment.yml)
 
-[This file](https://github.com/eecs245/eecs245.github.io/blob/main/resources/environment.yml) contains the necessary details to configure your environment. If you take a look at it, you'll see that it contains a specific Python version (`python=3.10`) along with specific package versions (like `pandas==2.1.0` and `scikit-learn==1.5.1`, for example).
+[Download environment.yml](../resources/environment.yml){:download="environment.yml"} before continuing. This file contains the necessary details to configure your environment. If you take a look at it, you'll see that it contains a specific Python version (`python=3.10`) along with specific package versions (like `pandas==2.1.4` and `scikit-learn==1.5.1`, for example).
 
 ### Step 3: Create a new `conda` environment
 
@@ -110,7 +146,7 @@ If you get an error saying `mamba` isn't defined, try closing and reopening your
 **The four steps above only need to be run once!**
 
 
-Now, every time you work on assignments for this class, to active your environment, just run:
+Now, every time you work on assignments for this class, to activate your environment, just run:
 
 ```
 mamba activate eecs245
@@ -132,19 +168,15 @@ In some cases, launching a Jupyter notebook from the integrated VSCode Terminal 
 You can launch the other two interfaces from JupyterLab, by clicking "Open In" in the top right corner of the screen. Suraj personally uses Jupyter Notebook Classic out of habit, but you're encouraged to try out all three and decide which one works best for you.
 
 You can also use [VSCode](https://code.visualstudio.com/) (not the same as Visual Studio) to access your Jupyter Notebooks. If you'd like to do this, then **you’ll need to make sure to activate your `eecs245` conda environment within your notebook in VSCode**. Here’s how to do that.
-1. Open a Juypter Notebook in VSCode.
+1. Open a Jupyter Notebook in VSCode.
 2. Click "Select Kernel" in the top right corner of the window.
 3. Click "Python Environments" in the toolbar that appears in the middle.
 4. Finally, click "eecs245 (Python 3.10.14)".
 
 ### Accessing assignments using Git
-{:.no_toc}
+{: #course-git }
 
-All of our course materials, including your assignments, are hosted on
-GitHub in [this Git repository](https://github.com/eecs245/fa26-code). (If you follow Option 2 and use DataHub, the magic links we provide automatically pull from this repository.)
-
-If following Option 1 and using your own computer, you'll need to pull from this repository any time we release a new assignment. This means that you'll need to download and use Git in order to work with the course
-materials. You can do so [here](https://git-scm.com/).
+Install [Git](https://git-scm.com/) to download assignments and pull updates.
 
 Git is a *version control system*. In short, it is used to keep track of
 the history of a project. With Git, you can go back in time to any
@@ -154,9 +186,9 @@ in the future. We\'ll stick to using the basic features of Git in EECS 245.
 
 There are Git GUIs, and you can use them for this class. You can also
 use the command-line version of Git. To get started, you\'ll need to
-\"clone\" the course repository. The command to do this is:
+"clone" the [Winter 2027 course repository](https://github.com/eecs245/wn27-code).
 
-    git clone https://github.com/eecs245/fa26-code
+    git clone https://github.com/eecs245/wn27-code.git eecs245-code
 
 This will copy the repository to a directory on your computer. You should only need to do this once. (If you're doing this before the first lab, the repository will be pretty empty, and that's fine.)
 
@@ -170,37 +202,22 @@ This will **not** overwrite your work. In fact, Git is designed to make it very 
 to lose work (although it\'s still possible!).
 
 ### Summary
+{: #local-summary }
 
 After setting up your environment and running `git clone` once, here's all you need to do to get started on an assignment if using Jupyter Notebooks/JupyterLab:
 
 1. Open your Terminal.
 2. Run `mamba activate eecs245` to activate your environment.
-3. `cd` to the directory where your local copy of the course repository is stored. The course repository is called `fa26-code`, so you might run something like `cd Desktop/EECS245/fa26-code` if you made an `EECS245` folder on your Desktop to store course materials.
-4. Once you're in `fa26-code`, run `git pull` to get the latest version of the course materials.
+3. `cd` to the directory where your local copy of the course repository is stored. The command above names your local folder `eecs245-code`, so you might run something like `cd Desktop/EECS245/eecs245-code` if you made an `EECS245` folder on your Desktop to store course materials.
+4. Once you're in `eecs245-code`, run `git pull` to get the latest version of the course materials.
 5. Open a Jupyter Notebook/JupyterLab instance by running `jupyter notebook` or `jupyter lab` in your Terminal, or open in VSCode.
 
 If using VSCode, you activate your environment directly in VSCode as we described above (so steps 1-3 aren't necessary), but you still need to run `git pull` in your Terminal. (The VSCode integrated Terminal works too.)
 
 ---
 
-## Option 2: Using the EECS 245 DataHub
-
-The EECS 245 DataHub can be found at [datahub.eecs245.org](https://datahub.eecs245.org). Only students enrolled in EECS 245 have access to the server.
-
-The **first time** you access DataHub, your username will be your uniqname (**without** `@umich.edu`). The password you enter will become your password for accessing DataHub. If you ever forget or need to reset your password, email `rampure@umich.edu` and we'll trigger a password reset.
-
-You'll never really need to go to [datahub.eecs245.org](https://datahub.eecs245.org) directly. Instead, for labs, homeworks, or lectures that have programming components, we'll give you a **magic link** that will automatically open the relevant code notebook on your DataHub. Clicking a magic link **does not** delete any of your work – all it does is pull the latest versions of our assignment skeletons onto your DataHub.
-
-To submit your Jupyter Notebooks to Pensive, you'll need to first download them to your computer, and then upload them to Pensive.
-
-{: .yellow }
-> As mentioned above, DataHub has the potential of being slow and unreliable, so if you're comfortable with the local steps, we recommend following Option 1.
->
-> Another note: You should not store any sensitive information on DataHub, as the instructors have access to your files for debugging purposes. The server is limited in its storage capacity, so you should only use it to work on course materials for this class, nothing else.
-
----
-
 ## FAQs: Local Setup
+{: #local-faqs }
 
 ### Issue: `ERROR: File or directory already exists: /Users/<username>/miniforge3` when setting up environment
 {:.no_toc}
@@ -316,4 +333,10 @@ Aborting
 This happens when we've made changes to assignments after we've released them. We only do this in rare situations, since we want to avoid these merge conflicts. But, there are a few ways you can fix them.
 
 - One solution: Rename the conflicting files. In the above example, you could rename `hw01.ipynb` to `hw01-old.ipynb`. Then, once you `git pull`, `hw01.ipynb` will contain the "new" version of Homework 1. You could either copy your work over to the new version, or check Ed/the course website for any clarifications on the differences.
-- Another solution: If (and only if!) you don't have any important changes locally, and are okay with replacing the version of the conflicting file with our new version, run `git stash`, then `git pull`. 
+- Another solution: If (and only if!) you don't have any important changes locally, and are okay with replacing the version of the conflicting file with our new version, run `git stash`, then `git pull`.
+
+</section>
+
+<script defer src="{{ '/assets/js/setup-tabs.js' | relative_url }}"></script>
+
+{% endcomment %}

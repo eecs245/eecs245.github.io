@@ -1,0 +1,12 @@
+#next-oh{width:12rem;max-width:calc(100% - 48px);margin:16px 24px 10px;box-sizing:border-box;font-size:.875rem;color:var(--reading-ink)}
+#next-oh a{display:flex;align-items:flex-start;gap:6px;line-height:1.45;text-decoration:none}
+#next-oh a:hover strong{text-decoration:underline}
+#next-oh svg{flex:none;width:17px;height:17px;margin-top:2px}
+#next-oh .oh-info{display:grid;gap:3px}
+#next-oh strong{font-weight:600}
+#next-oh .oh-details{white-space:pre-line;color:var(--reading-ink);font-size:.93em;line-height:1.5}
+#next-oh .second{transform-origin:20px 20px;animation:oh-clock 60s steps(60,end) infinite}
+@keyframes oh-clock{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){
+ #next-oh .second{display:none;animation:none}
+}
